@@ -1,0 +1,1035 @@
+[2026-05-04 00:01:54] [INFO] Config loaded successfully
+[2026-05-04 00:01:55] [INFO] Config loaded successfully
+[2026-05-04 00:01:57] [INFO] Config loaded successfully
+[2026-05-04 00:02:00] [INFO] Config loaded successfully
+[2026-05-04 00:02:03] [INFO] Config loaded successfully
+[2026-05-04 00:02:03] [INFO] Fetching completed tasks for user 1842
+[2026-05-04 00:02:03] [INFO] Found 1 completed tasks for user 1842 today
+[2026-05-04 00:02:03] [INFO] Task details: [{"id":1821,"user_id":1842,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-05-03 23:22:27","completion_date":"2026-05-03","completed_time":"11:22 PM"}]
+[2026-05-04 00:02:03] [INFO] Config loaded successfully
+[2026-05-04 00:02:09] [INFO] Config loaded successfully
+[2026-05-04 00:02:13] [INFO] Config loaded successfully
+[2026-05-04 00:02:16] [INFO] Config loaded successfully
+[2026-05-04 00:02:16] [INFO] Fetching completed tasks for user 1842
+[2026-05-04 00:02:16] [INFO] Found 1 completed tasks for user 1842 today
+[2026-05-04 00:02:16] [INFO] Task details: [{"id":1821,"user_id":1842,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-05-03 23:22:27","completion_date":"2026-05-03","completed_time":"11:22 PM"}]
+[2026-05-04 00:02:16] [INFO] Config loaded successfully
+[2026-05-04 00:11:14] [INFO] Config loaded successfully
+[2026-05-04 00:11:20] [INFO] Config loaded successfully
+[2026-05-04 00:11:26] [INFO] Config loaded successfully
+[2026-05-04 00:14:06] [INFO] Config loaded successfully
+[2026-05-04 00:14:10] [INFO] Config loaded successfully
+[2026-05-04 00:14:13] [INFO] Config loaded successfully
+[2026-05-04 00:14:13] [INFO] Fetching completed tasks for user 1842
+[2026-05-04 00:14:13] [INFO] Found 1 completed tasks for user 1842 today
+[2026-05-04 00:14:13] [INFO] Task details: [{"id":1821,"user_id":1842,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-05-03 23:22:27","completion_date":"2026-05-03","completed_time":"11:22 PM"}]
+[2026-05-04 00:14:13] [INFO] Config loaded successfully
+[2026-05-04 00:14:43] [INFO] Config loaded successfully
+[2026-05-04 00:14:47] [INFO] Config loaded successfully
+[2026-05-04 00:14:47] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:14:47] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:14:47] [INFO] get_deposit_address: Creating new permanent address for user 1842, network TRON
+[2026-05-04 00:14:47] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_TRON_1777853687","description":"Permanent deposit address for User ID: 1842 - USDT on TRON"}
+[2026-05-04 00:14:47] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:14:47] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:14:55] [INFO] Config loaded successfully
+[2026-05-04 00:14:56] [INFO] Config loaded successfully
+[2026-05-04 00:14:56] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:14:56] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:14:56] [INFO] get_deposit_address: Creating new permanent address for user 1842, network TRON
+[2026-05-04 00:14:56] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_TRON_1777853696","description":"Permanent deposit address for User ID: 1842 - USDT on TRON"}
+[2026-05-04 00:14:56] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:14:56] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:18:02] [INFO] Config loaded successfully
+[2026-05-04 00:18:04] [INFO] Config loaded successfully
+[2026-05-04 00:20:19] [INFO] Config loaded successfully
+[2026-05-04 00:20:55] [INFO] Config loaded successfully
+[2026-05-04 00:21:07] [INFO] Config loaded successfully
+[2026-05-04 00:24:51] [INFO] Config loaded successfully
+[2026-05-04 00:24:51] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:24:51] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:24:51] [INFO] get_deposit_address: Creating new permanent address for user 1842, network TRON
+[2026-05-04 00:24:51] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_TRON_1777854291","description":"Permanent deposit address for User ID: 1842 - USDT on TRON"}
+[2026-05-04 00:24:51] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:24:51] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:24:58] [INFO] Config loaded successfully
+[2026-05-04 00:24:58] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:24:58] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:24:58] [INFO] get_deposit_address: Creating new permanent address for user 1842, network TRON
+[2026-05-04 00:24:58] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_TRON_1777854298","description":"Permanent deposit address for User ID: 1842 - USDT on TRON"}
+[2026-05-04 00:24:58] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:24:58] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:25:05] [INFO] Config loaded successfully
+[2026-05-04 00:25:05] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:25:05] [INFO] get_deposit_address: Requested currency=USDT, network=ETH
+[2026-05-04 00:25:05] [INFO] get_deposit_address: Creating new permanent address for user 1842, network ETH
+[2026-05-04 00:25:05] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"ETH","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_ETH_1777854305","description":"Permanent deposit address for User ID: 1842 - USDT on ETH"}
+[2026-05-04 00:25:05] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:25:05] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:25:08] [INFO] Config loaded successfully
+[2026-05-04 00:25:08] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:25:08] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-05-04 00:25:08] [INFO] get_deposit_address: Creating new permanent address for user 1842, network BSC
+[2026-05-04 00:25:08] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"BSC","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_BSC_1777854308","description":"Permanent deposit address for User ID: 1842 - USDT on BSC"}
+[2026-05-04 00:25:08] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:25:08] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:25:14] [INFO] Config loaded successfully
+[2026-05-04 00:25:14] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:25:14] [INFO] get_deposit_address: Requested currency=USDT, network=POLYGON
+[2026-05-04 00:25:14] [INFO] get_deposit_address: Creating new permanent address for user 1842, network POLYGON
+[2026-05-04 00:25:14] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"POLYGON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_POLYGON_1777854314","description":"Permanent deposit address for User ID: 1842 - USDT on POLYGON"}
+[2026-05-04 00:25:14] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:25:14] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:26:32] [INFO] Config loaded successfully
+[2026-05-04 00:26:44] [INFO] Config loaded successfully
+[2026-05-04 00:26:56] [INFO] Config loaded successfully
+[2026-05-04 00:27:55] [INFO] Config loaded successfully
+[2026-05-04 00:28:31] [INFO] Config loaded successfully
+[2026-05-04 00:29:18] [INFO] Config loaded successfully
+[2026-05-04 00:29:25] [INFO] Config loaded successfully
+[2026-05-04 00:29:28] [INFO] Config loaded successfully
+[2026-05-04 00:29:40] [INFO] Config loaded successfully
+[2026-05-04 00:40:39] [INFO] Config loaded successfully
+[2026-05-04 00:40:47] [INFO] Config loaded successfully
+[2026-05-04 00:40:50] [INFO] Config loaded successfully
+[2026-05-04 00:44:42] [INFO] Config loaded successfully
+[2026-05-04 00:49:29] [INFO] Config loaded successfully
+[2026-05-04 00:49:34] [INFO] Config loaded successfully
+[2026-05-04 00:50:05] [INFO] Config loaded successfully
+[2026-05-04 00:50:05] [INFO] Registration attempt: method=email, email=test@gmail.com, phone=
+[2026-05-04 00:50:05] [INFO] ✅ User created successfully: ID=1843, username=test@gmail.com, referral_code=O547GF
+[2026-05-04 00:50:07] [INFO] Config loaded successfully
+[2026-05-04 00:50:13] [INFO] Config loaded successfully
+[2026-05-04 00:50:13] [INFO] Config loaded successfully
+[2026-05-04 00:50:17] [INFO] Config loaded successfully
+[2026-05-04 00:50:17] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 00:50:17] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 00:50:17] [INFO] Config loaded successfully
+[2026-05-04 00:50:25] [INFO] Config loaded successfully
+[2026-05-04 00:50:29] [INFO] Config loaded successfully
+[2026-05-04 00:50:31] [INFO] Config loaded successfully
+[2026-05-04 00:50:31] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 00:50:31] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 00:50:31] [INFO] Config loaded successfully
+[2026-05-04 00:50:45] [INFO] Config loaded successfully
+[2026-05-04 00:50:58] [INFO] Config loaded successfully
+[2026-05-04 00:51:01] [INFO] Config loaded successfully
+[2026-05-04 00:51:01] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 00:51:01] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:51:01] [INFO] get_deposit_address: Creating new permanent address for user 1843, network TRON
+[2026-05-04 00:51:01] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_TRON_1777855861","description":"Permanent deposit address for User ID: 1843 - USDT on TRON"}
+[2026-05-04 00:51:01] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:51:01] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:51:13] [INFO] Config loaded successfully
+[2026-05-04 00:51:13] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 00:51:13] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-05-04 00:51:13] [INFO] get_deposit_address: Creating new permanent address for user 1843, network BSC
+[2026-05-04 00:51:13] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"BSC","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_BSC_1777855873","description":"Permanent deposit address for User ID: 1843 - USDT on BSC"}
+[2026-05-04 00:51:13] [INFO] get_deposit_address: OxaPay response (HTTP 400): {"data":{},"message":"There was an issue with the submitted data. Please verify your input and try again.","error":{"type":"invalid_param","key":"callback_url","message":"The callback url field must be a valid URL."},"status":400,"version":"1.0.0"}
+[2026-05-04 00:51:13] [INFO] get_deposit_address: OxaPay error: There was an issue with the submitted data. Please verify your input and try again.
+[2026-05-04 00:52:53] [INFO] Config loaded successfully
+[2026-05-04 00:54:06] [INFO] Config loaded successfully
+[2026-05-04 00:54:11] [INFO] Config loaded successfully
+[2026-05-04 00:54:14] [INFO] Config loaded successfully
+[2026-05-04 00:54:16] [INFO] Config loaded successfully
+[2026-05-04 00:54:16] [INFO] get_deposit_address: Authenticated user_id=1842
+[2026-05-04 00:54:16] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 00:54:16] [INFO] get_deposit_address: Creating new permanent address for user 1842, network TRON
+[2026-05-04 00:54:16] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"test11@gmail.com","order_id":"USER_1842_TRON_1777856056","description":"Permanent deposit address for User ID: 1842 - USDT on TRON"}
+[2026-05-04 00:54:17] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"155493263","network":"Tron Network","address":"TDsnTT3E1u4Bs7focq8mVyd5XQX6gMXLDq","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=tron:TDsnTT3E1u4Bs7focq8mVyd5XQX6gMXLDq&size=150x150","date":1777856057},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 00:54:17] [INFO] get_deposit_address: Saved permanent address - ID: 428, Address: TDsnTT3E1u4Bs7focq8mVyd5XQX6gMXLDq
+[2026-05-04 00:55:38] [INFO] Config loaded successfully
+[2026-05-04 00:55:47] [INFO] Config loaded successfully
+[2026-05-04 00:55:51] [INFO] Config loaded successfully
+[2026-05-04 00:55:53] [INFO] Config loaded successfully
+[2026-05-04 00:56:04] [INFO] Config loaded successfully
+[2026-05-04 01:00:06] [INFO] Config loaded successfully
+[2026-05-04 01:00:54] [INFO] Config loaded successfully
+[2026-05-04 01:03:17] [INFO] Config loaded successfully
+[2026-05-04 01:04:12] [INFO] Config loaded successfully
+[2026-05-04 01:04:23] [INFO] Config loaded successfully
+[2026-05-04 01:06:32] [INFO] Config loaded successfully
+[2026-05-04 01:06:40] [INFO] Config loaded successfully
+[2026-05-04 01:07:28] [INFO] Config loaded successfully
+[2026-05-04 01:09:20] [INFO] Config loaded successfully
+[2026-05-04 01:12:27] [INFO] Config loaded successfully
+[2026-05-04 01:13:00] [INFO] Config loaded successfully
+[2026-05-04 01:14:06] [INFO] Config loaded successfully
+[2026-05-04 01:27:20] [INFO] Config loaded successfully
+[2026-05-04 01:27:23] [INFO] Config loaded successfully
+[2026-05-04 01:29:47] [INFO] Config loaded successfully
+[2026-05-04 01:33:27] [INFO] Config loaded successfully
+[2026-05-04 02:03:10] [INFO] Config loaded successfully
+[2026-05-04 02:26:23] [INFO] Config loaded successfully
+[2026-05-04 02:30:09] [INFO] Config loaded successfully
+[2026-05-04 02:34:51] [INFO] Config loaded successfully
+[2026-05-04 02:47:20] [INFO] Config loaded successfully
+[2026-05-04 02:47:28] [INFO] Config loaded successfully
+[2026-05-04 03:09:36] [INFO] Config loaded successfully
+[2026-05-04 03:24:48] [INFO] Config loaded successfully
+[2026-05-04 05:00:42] [INFO] Config loaded successfully
+[2026-05-04 05:00:56] [INFO] Config loaded successfully
+[2026-05-04 05:05:43] [INFO] Config loaded successfully
+[2026-05-04 05:05:56] [INFO] Config loaded successfully
+[2026-05-04 05:10:49] [INFO] Config loaded successfully
+[2026-05-04 05:11:51] [INFO] Config loaded successfully
+[2026-05-04 05:13:18] [INFO] Config loaded successfully
+[2026-05-04 05:13:36] [INFO] Config loaded successfully
+[2026-05-04 05:15:04] [INFO] Config loaded successfully
+[2026-05-04 05:15:04] [INFO] Config loaded successfully
+[2026-05-04 05:15:04] [INFO] Config loaded successfully
+[2026-05-04 05:15:04] [INFO] Config loaded successfully
+[2026-05-04 05:55:08] [INFO] Config loaded successfully
+[2026-05-04 05:55:15] [INFO] Config loaded successfully
+[2026-05-04 05:55:16] [INFO] Config loaded successfully
+[2026-05-04 05:55:16] [INFO] Config loaded successfully
+[2026-05-04 05:55:27] [INFO] Config loaded successfully
+[2026-05-04 05:55:31] [INFO] Config loaded successfully
+[2026-05-04 05:59:11] [INFO] Config loaded successfully
+[2026-05-04 05:59:20] [INFO] Config loaded successfully
+[2026-05-04 05:59:21] [INFO] Config loaded successfully
+[2026-05-04 05:59:23] [INFO] Config loaded successfully
+[2026-05-04 05:59:30] [INFO] Config loaded successfully
+[2026-05-04 05:59:32] [INFO] Config loaded successfully
+[2026-05-04 06:00:23] [INFO] Config loaded successfully
+[2026-05-04 06:00:56] [INFO] Config loaded successfully
+[2026-05-04 06:01:00] [INFO] Config loaded successfully
+[2026-05-04 06:02:36] [INFO] Config loaded successfully
+[2026-05-04 06:02:46] [INFO] Config loaded successfully
+[2026-05-04 06:02:50] [INFO] Config loaded successfully
+[2026-05-04 06:05:08] [INFO] Config loaded successfully
+[2026-05-04 06:05:14] [INFO] Config loaded successfully
+[2026-05-04 06:05:46] [INFO] Config loaded successfully
+[2026-05-04 06:05:52] [INFO] Config loaded successfully
+[2026-05-04 06:05:53] [INFO] Config loaded successfully
+[2026-05-04 06:05:54] [INFO] Config loaded successfully
+[2026-05-04 06:05:54] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 06:05:54] [INFO] Found 6 completed tasks for user 1237 today
+[2026-05-04 06:05:54] [INFO] Task details: [{"id":1278,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-16 07:13:21","completion_date":"2026-04-16","completed_time":"07:13 AM"},{"id":1276,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-15 10:09:22","completion_date":"2026-04-15","completed_time":"10:09 AM"},{"id":1275,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-14 13:01:14","completion_date":"2026-04-14","completed_time":"01:01 PM"},{"id":1274,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-13 18:39:40","completion_date":"2026-04-13","completed_time":"06:39 PM"},{"id":1272,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":1271,"user_id":1237,"task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-05-04 06:05:54] [INFO] Config loaded successfully
+[2026-05-04 06:06:27] [INFO] Config loaded successfully
+[2026-05-04 06:06:40] [INFO] Config loaded successfully
+[2026-05-04 06:06:40] [INFO] Config loaded successfully
+[2026-05-04 06:06:47] [INFO] Config loaded successfully
+[2026-05-04 06:07:09] [INFO] Config loaded successfully
+[2026-05-04 06:07:15] [INFO] Config loaded successfully
+[2026-05-04 06:07:58] [INFO] Config loaded successfully
+[2026-05-04 06:08:00] [INFO] Config loaded successfully
+[2026-05-04 06:08:07] [INFO] Config loaded successfully
+[2026-05-04 06:08:12] [INFO] Config loaded successfully
+[2026-05-04 06:08:15] [INFO] Config loaded successfully
+[2026-05-04 06:08:15] [INFO] Config loaded successfully
+[2026-05-04 06:08:15] [INFO] Config loaded successfully
+[2026-05-04 06:08:15] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 06:08:15] [INFO] Found 6 completed tasks for user 1237 today
+[2026-05-04 06:08:15] [INFO] Task details: [{"id":1278,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-16 07:13:21","completion_date":"2026-04-16","completed_time":"07:13 AM"},{"id":1276,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-15 10:09:22","completion_date":"2026-04-15","completed_time":"10:09 AM"},{"id":1275,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-14 13:01:14","completion_date":"2026-04-14","completed_time":"01:01 PM"},{"id":1274,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-13 18:39:40","completion_date":"2026-04-13","completed_time":"06:39 PM"},{"id":1272,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":1271,"user_id":1237,"task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-05-04 06:08:15] [INFO] Config loaded successfully
+[2026-05-04 06:08:19] [INFO] Config loaded successfully
+[2026-05-04 06:08:24] [INFO] Config loaded successfully
+[2026-05-04 06:08:25] [INFO] Config loaded successfully
+[2026-05-04 06:08:28] [INFO] Config loaded successfully
+[2026-05-04 06:08:33] [INFO] Config loaded successfully
+[2026-05-04 06:08:33] [INFO] Config loaded successfully
+[2026-05-04 06:08:39] [INFO] Config loaded successfully
+[2026-05-04 06:08:42] [INFO] Config loaded successfully
+[2026-05-04 06:08:48] [INFO] Config loaded successfully
+[2026-05-04 06:08:49] [INFO] Config loaded successfully
+[2026-05-04 06:08:49] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 06:08:49] [INFO] Found 6 completed tasks for user 1237 today
+[2026-05-04 06:08:49] [INFO] Task details: [{"id":1278,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-16 07:13:21","completion_date":"2026-04-16","completed_time":"07:13 AM"},{"id":1276,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-15 10:09:22","completion_date":"2026-04-15","completed_time":"10:09 AM"},{"id":1275,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-14 13:01:14","completion_date":"2026-04-14","completed_time":"01:01 PM"},{"id":1274,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-13 18:39:40","completion_date":"2026-04-13","completed_time":"06:39 PM"},{"id":1272,"user_id":1237,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":1271,"user_id":1237,"task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-05-04 06:08:50] [INFO] Config loaded successfully
+[2026-05-04 06:08:55] [INFO] Config loaded successfully
+[2026-05-04 06:09:20] [INFO] Config loaded successfully
+[2026-05-04 06:12:27] [INFO] Config loaded successfully
+[2026-05-04 06:12:33] [INFO] Config loaded successfully
+[2026-05-04 06:19:05] [INFO] Config loaded successfully
+[2026-05-04 06:19:33] [INFO] Config loaded successfully
+[2026-05-04 06:20:02] [INFO] Config loaded successfully
+[2026-05-04 06:21:09] [INFO] Config loaded successfully
+[2026-05-04 06:22:15] [INFO] Config loaded successfully
+[2026-05-04 06:23:24] [INFO] Config loaded successfully
+[2026-05-04 06:23:47] [INFO] Config loaded successfully
+[2026-05-04 06:23:59] [INFO] Config loaded successfully
+[2026-05-04 06:24:13] [INFO] Config loaded successfully
+[2026-05-04 06:24:27] [INFO] Config loaded successfully
+[2026-05-04 06:25:41] [INFO] Config loaded successfully
+[2026-05-04 06:25:45] [INFO] Config loaded successfully
+[2026-05-04 06:26:24] [INFO] Config loaded successfully
+[2026-05-04 06:26:28] [INFO] Config loaded successfully
+[2026-05-04 06:26:33] [INFO] Config loaded successfully
+[2026-05-04 06:26:40] [INFO] Config loaded successfully
+[2026-05-04 06:30:36] [INFO] Config loaded successfully
+[2026-05-04 06:30:51] [INFO] Config loaded successfully
+[2026-05-04 06:30:54] [INFO] Config loaded successfully
+[2026-05-04 06:31:02] [INFO] Config loaded successfully
+[2026-05-04 06:31:41] [INFO] Config loaded successfully
+[2026-05-04 06:31:52] [INFO] Config loaded successfully
+[2026-05-04 06:32:02] [INFO] Config loaded successfully
+[2026-05-04 06:32:11] [INFO] Config loaded successfully
+[2026-05-04 06:32:36] [INFO] Config loaded successfully
+[2026-05-04 06:32:36] [INFO] Registration attempt: method=email, email=test@Gmail.com, phone=
+[2026-05-04 06:32:48] [INFO] Config loaded successfully
+[2026-05-04 06:33:12] [INFO] Config loaded successfully
+[2026-05-04 06:33:17] [INFO] Config loaded successfully
+[2026-05-04 06:33:17] [INFO] Config loaded successfully
+[2026-05-04 06:33:18] [INFO] Config loaded successfully
+[2026-05-04 06:33:21] [INFO] Config loaded successfully
+[2026-05-04 06:33:21] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 06:33:21] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 06:33:22] [INFO] Config loaded successfully
+[2026-05-04 06:33:34] [INFO] Config loaded successfully
+[2026-05-04 06:33:39] [INFO] Config loaded successfully
+[2026-05-04 06:33:39] [INFO] complete_task: User 1843 attempting to complete task
+[2026-05-04 06:33:39] [INFO] Created new task record for user 1843, date 2026-05-04
+[2026-05-04 06:33:39] [INFO] ✅ Task completed: User 1843, Earnings: 1.30
+[2026-05-04 06:33:42] [INFO] Config loaded successfully
+[2026-05-04 06:33:43] [INFO] Config loaded successfully
+[2026-05-04 06:33:43] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 06:33:43] [INFO] Found 1 completed tasks for user 1843 today
+[2026-05-04 06:33:43] [INFO] Task details: [{"id":1822,"user_id":1843,"task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-05-04 06:33:39","completion_date":"2026-05-04","completed_time":"06:33 AM"}]
+[2026-05-04 06:33:44] [INFO] Config loaded successfully
+[2026-05-04 06:47:12] [INFO] Config loaded successfully
+[2026-05-04 06:55:43] [INFO] Config loaded successfully
+[2026-05-04 06:55:50] [INFO] Config loaded successfully
+[2026-05-04 06:55:54] [INFO] Config loaded successfully
+[2026-05-04 06:55:54] [INFO] Config loaded successfully
+[2026-05-04 06:56:13] [INFO] Config loaded successfully
+[2026-05-04 06:56:13] [INFO] Config loaded successfully
+[2026-05-04 06:56:13] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 06:56:13] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 07:01:53] [INFO] Config loaded successfully
+[2026-05-04 07:04:58] [INFO] Config loaded successfully
+[2026-05-04 07:05:01] [INFO] Config loaded successfully
+[2026-05-04 07:05:01] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 07:05:01] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 07:05:01] [INFO] Config loaded successfully
+[2026-05-04 07:06:36] [INFO] Config loaded successfully
+[2026-05-04 07:06:38] [INFO] Config loaded successfully
+[2026-05-04 07:06:38] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 07:06:38] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 07:06:38] [INFO] Config loaded successfully
+[2026-05-04 07:06:40] [INFO] Config loaded successfully
+[2026-05-04 07:06:50] [INFO] Config loaded successfully
+[2026-05-04 07:06:55] [INFO] Config loaded successfully
+[2026-05-04 07:06:55] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 07:06:55] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 07:06:55] [INFO] get_deposit_address: Creating new permanent address for user 1843, network TRON
+[2026-05-04 07:06:55] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_TRON_1777878415","description":"Permanent deposit address for User ID: 1843 - USDT on TRON"}
+[2026-05-04 07:06:55] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"140640705","network":"Tron Network","address":"THfTKfvqdzvayhoL1TrbBgkGcxbxgF5Z9N","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=tron:THfTKfvqdzvayhoL1TrbBgkGcxbxgF5Z9N&size=150x150","date":1777878415},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:06:55] [INFO] get_deposit_address: Saved permanent address - ID: 429, Address: THfTKfvqdzvayhoL1TrbBgkGcxbxgF5Z9N
+[2026-05-04 07:07:00] [INFO] Config loaded successfully
+[2026-05-04 07:07:00] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 07:07:00] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-05-04 07:07:00] [INFO] get_deposit_address: Creating new permanent address for user 1843, network BSC
+[2026-05-04 07:07:00] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"BSC","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_BSC_1777878420","description":"Permanent deposit address for User ID: 1843 - USDT on BSC"}
+[2026-05-04 07:07:02] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"180594976","network":"Binance Smart Chain","address":"0x3Fab69c306E518B4e4BD4651b5Aa56134cbcb0B3","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0x3Fab69c306E518B4e4BD4651b5Aa56134cbcb0B3@56&size=150x150","date":1777878421},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:07:02] [INFO] get_deposit_address: Saved permanent address - ID: 430, Address: 0x3Fab69c306E518B4e4BD4651b5Aa56134cbcb0B3
+[2026-05-04 07:07:08] [INFO] Config loaded successfully
+[2026-05-04 07:07:10] [INFO] Config loaded successfully
+[2026-05-04 07:07:10] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 07:07:10] [INFO] get_deposit_address: Requested currency=USDT, network=POLYGON
+[2026-05-04 07:07:10] [INFO] get_deposit_address: Creating new permanent address for user 1843, network POLYGON
+[2026-05-04 07:07:10] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"POLYGON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_POLYGON_1777878430","description":"Permanent deposit address for User ID: 1843 - USDT on POLYGON"}
+[2026-05-04 07:07:10] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"109563241","network":"Polygon Network","address":"0x6bE902eD2742a35d16D8BfD29cfe6D1e6661e770","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0x6bE902eD2742a35d16D8BfD29cfe6D1e6661e770@137&size=150x150","date":1777878430},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:07:10] [INFO] get_deposit_address: Saved permanent address - ID: 431, Address: 0x6bE902eD2742a35d16D8BfD29cfe6D1e6661e770
+[2026-05-04 07:07:14] [INFO] Config loaded successfully
+[2026-05-04 07:07:14] [INFO] get_deposit_address: Authenticated user_id=1843
+[2026-05-04 07:07:14] [INFO] get_deposit_address: Requested currency=USDT, network=ETH
+[2026-05-04 07:07:14] [INFO] get_deposit_address: Creating new permanent address for user 1843, network ETH
+[2026-05-04 07:07:14] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"ETH","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"test@gmail.com","order_id":"USER_1843_ETH_1777878434","description":"Permanent deposit address for User ID: 1843 - USDT on ETH"}
+[2026-05-04 07:07:14] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"166271640","network":"Ethereum Network","address":"0x2c702131aCA3bc9B9DE8F0A6680AaB559253F692","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0x2c702131aCA3bc9B9DE8F0A6680AaB559253F692&size=150x150","date":1777878434},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:07:14] [INFO] get_deposit_address: Saved permanent address - ID: 432, Address: 0x2c702131aCA3bc9B9DE8F0A6680AaB559253F692
+[2026-05-04 07:07:20] [INFO] Config loaded successfully
+[2026-05-04 07:07:25] [INFO] Config loaded successfully
+[2026-05-04 07:07:30] [INFO] Config loaded successfully
+[2026-05-04 07:07:35] [INFO] Config loaded successfully
+[2026-05-04 07:07:40] [INFO] Config loaded successfully
+[2026-05-04 07:07:47] [INFO] Config loaded successfully
+[2026-05-04 07:07:52] [INFO] Config loaded successfully
+[2026-05-04 07:07:57] [INFO] Config loaded successfully
+[2026-05-04 07:08:02] [INFO] Config loaded successfully
+[2026-05-04 07:08:07] [INFO] Config loaded successfully
+[2026-05-04 07:08:12] [INFO] Config loaded successfully
+[2026-05-04 07:08:17] [INFO] Config loaded successfully
+[2026-05-04 07:08:22] [INFO] Config loaded successfully
+[2026-05-04 07:08:27] [INFO] Config loaded successfully
+[2026-05-04 07:08:32] [INFO] Config loaded successfully
+[2026-05-04 07:08:37] [INFO] Config loaded successfully
+[2026-05-04 07:08:43] [INFO] Config loaded successfully
+[2026-05-04 07:08:48] [INFO] Config loaded successfully
+[2026-05-04 07:08:53] [INFO] Config loaded successfully
+[2026-05-04 07:08:58] [INFO] Config loaded successfully
+[2026-05-04 07:09:03] [INFO] Config loaded successfully
+[2026-05-04 07:09:08] [INFO] Config loaded successfully
+[2026-05-04 07:09:14] [INFO] Config loaded successfully
+[2026-05-04 07:09:17] [INFO] Config loaded successfully
+[2026-05-04 07:09:17] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-05-04 07:09:17] [INFO] Callback data: 
+[2026-05-04 07:09:17] [ERROR] ERROR: Invalid JSON in callback
+[2026-05-04 07:09:19] [INFO] Config loaded successfully
+[2026-05-04 07:09:24] [INFO] Config loaded successfully
+[2026-05-04 07:09:30] [INFO] Config loaded successfully
+[2026-05-04 07:09:35] [INFO] Config loaded successfully
+[2026-05-04 07:09:40] [INFO] Config loaded successfully
+[2026-05-04 07:09:45] [INFO] Config loaded successfully
+[2026-05-04 07:09:50] [INFO] Config loaded successfully
+[2026-05-04 07:09:55] [INFO] Config loaded successfully
+[2026-05-04 07:10:01] [INFO] Config loaded successfully
+[2026-05-04 07:10:06] [INFO] Config loaded successfully
+[2026-05-04 07:10:11] [INFO] Config loaded successfully
+[2026-05-04 07:10:16] [INFO] Config loaded successfully
+[2026-05-04 07:10:21] [INFO] Config loaded successfully
+[2026-05-04 07:10:27] [INFO] Config loaded successfully
+[2026-05-04 07:10:31] [INFO] Config loaded successfully
+[2026-05-04 07:10:37] [INFO] Config loaded successfully
+[2026-05-04 07:10:42] [INFO] Config loaded successfully
+[2026-05-04 07:10:47] [INFO] Config loaded successfully
+[2026-05-04 07:10:52] [INFO] Config loaded successfully
+[2026-05-04 07:10:57] [INFO] Config loaded successfully
+[2026-05-04 07:11:02] [INFO] Config loaded successfully
+[2026-05-04 07:11:07] [INFO] Config loaded successfully
+[2026-05-04 07:11:12] [INFO] Config loaded successfully
+[2026-05-04 07:11:17] [INFO] Config loaded successfully
+[2026-05-04 07:11:22] [INFO] Config loaded successfully
+[2026-05-04 07:11:27] [INFO] Config loaded successfully
+[2026-05-04 07:11:32] [INFO] Config loaded successfully
+[2026-05-04 07:11:38] [INFO] Config loaded successfully
+[2026-05-04 07:11:42] [INFO] Config loaded successfully
+[2026-05-04 07:11:48] [INFO] Config loaded successfully
+[2026-05-04 07:11:53] [INFO] Config loaded successfully
+[2026-05-04 07:11:59] [INFO] Config loaded successfully
+[2026-05-04 07:12:03] [INFO] Config loaded successfully
+[2026-05-04 07:12:08] [INFO] Config loaded successfully
+[2026-05-04 07:12:14] [INFO] Config loaded successfully
+[2026-05-04 07:12:19] [INFO] Config loaded successfully
+[2026-05-04 07:12:24] [INFO] Config loaded successfully
+[2026-05-04 07:12:29] [INFO] Config loaded successfully
+[2026-05-04 07:12:34] [INFO] Config loaded successfully
+[2026-05-04 07:12:39] [INFO] Config loaded successfully
+[2026-05-04 07:12:44] [INFO] Config loaded successfully
+[2026-05-04 07:12:49] [INFO] Config loaded successfully
+[2026-05-04 07:12:54] [INFO] Config loaded successfully
+[2026-05-04 07:12:59] [INFO] Config loaded successfully
+[2026-05-04 07:13:04] [INFO] Config loaded successfully
+[2026-05-04 07:13:09] [INFO] Config loaded successfully
+[2026-05-04 07:13:14] [INFO] Config loaded successfully
+[2026-05-04 07:13:19] [INFO] Config loaded successfully
+[2026-05-04 07:13:24] [INFO] Config loaded successfully
+[2026-05-04 07:13:29] [INFO] Config loaded successfully
+[2026-05-04 07:13:34] [INFO] Config loaded successfully
+[2026-05-04 07:13:39] [INFO] Config loaded successfully
+[2026-05-04 07:13:44] [INFO] Config loaded successfully
+[2026-05-04 07:13:49] [INFO] Config loaded successfully
+[2026-05-04 07:13:54] [INFO] Config loaded successfully
+[2026-05-04 07:13:59] [INFO] Config loaded successfully
+[2026-05-04 07:14:04] [INFO] Config loaded successfully
+[2026-05-04 07:14:09] [INFO] Config loaded successfully
+[2026-05-04 07:14:14] [INFO] Config loaded successfully
+[2026-05-04 07:14:19] [INFO] Config loaded successfully
+[2026-05-04 07:14:24] [INFO] Config loaded successfully
+[2026-05-04 07:14:29] [INFO] Config loaded successfully
+[2026-05-04 07:14:34] [INFO] Config loaded successfully
+[2026-05-04 07:14:39] [INFO] Config loaded successfully
+[2026-05-04 07:14:44] [INFO] Config loaded successfully
+[2026-05-04 07:14:50] [INFO] Config loaded successfully
+[2026-05-04 07:14:55] [INFO] Config loaded successfully
+[2026-05-04 07:15:00] [INFO] Config loaded successfully
+[2026-05-04 07:15:05] [INFO] Config loaded successfully
+[2026-05-04 07:15:10] [INFO] Config loaded successfully
+[2026-05-04 07:15:15] [INFO] Config loaded successfully
+[2026-05-04 07:15:20] [INFO] Config loaded successfully
+[2026-05-04 07:15:25] [INFO] Config loaded successfully
+[2026-05-04 07:15:50] [INFO] Config loaded successfully
+[2026-05-04 07:15:50] [INFO] Config loaded successfully
+[2026-05-04 07:15:50] [INFO] Config loaded successfully
+[2026-05-04 07:15:50] [INFO] Config loaded successfully
+[2026-05-04 07:15:55] [INFO] Config loaded successfully
+[2026-05-04 07:16:00] [INFO] Config loaded successfully
+[2026-05-04 07:16:05] [INFO] Config loaded successfully
+[2026-05-04 07:16:10] [INFO] Config loaded successfully
+[2026-05-04 07:16:15] [INFO] Config loaded successfully
+[2026-05-04 07:16:20] [INFO] Config loaded successfully
+[2026-05-04 07:16:25] [INFO] Config loaded successfully
+[2026-05-04 07:16:30] [INFO] Config loaded successfully
+[2026-05-04 07:16:35] [INFO] Config loaded successfully
+[2026-05-04 07:16:40] [INFO] Config loaded successfully
+[2026-05-04 07:16:45] [INFO] Config loaded successfully
+[2026-05-04 07:16:50] [INFO] Config loaded successfully
+[2026-05-04 07:16:55] [INFO] Config loaded successfully
+[2026-05-04 07:17:00] [INFO] Config loaded successfully
+[2026-05-04 07:17:05] [INFO] Config loaded successfully
+[2026-05-04 07:17:11] [INFO] Config loaded successfully
+[2026-05-04 07:17:16] [INFO] Config loaded successfully
+[2026-05-04 07:17:21] [INFO] Config loaded successfully
+[2026-05-04 07:17:26] [INFO] Config loaded successfully
+[2026-05-04 07:17:31] [INFO] Config loaded successfully
+[2026-05-04 07:17:36] [INFO] Config loaded successfully
+[2026-05-04 07:17:41] [INFO] Config loaded successfully
+[2026-05-04 07:17:46] [INFO] Config loaded successfully
+[2026-05-04 07:17:51] [INFO] Config loaded successfully
+[2026-05-04 07:17:56] [INFO] Config loaded successfully
+[2026-05-04 07:18:01] [INFO] Config loaded successfully
+[2026-05-04 07:18:06] [INFO] Config loaded successfully
+[2026-05-04 07:18:11] [INFO] Config loaded successfully
+[2026-05-04 07:18:16] [INFO] Config loaded successfully
+[2026-05-04 07:18:21] [INFO] Config loaded successfully
+[2026-05-04 07:18:26] [INFO] Config loaded successfully
+[2026-05-04 07:18:42] [INFO] Config loaded successfully
+[2026-05-04 07:18:42] [INFO] Config loaded successfully
+[2026-05-04 07:18:42] [INFO] Config loaded successfully
+[2026-05-04 07:18:47] [INFO] Config loaded successfully
+[2026-05-04 07:18:52] [INFO] Config loaded successfully
+[2026-05-04 07:18:56] [INFO] Config loaded successfully
+[2026-05-04 07:19:01] [INFO] Config loaded successfully
+[2026-05-04 07:19:05] [INFO] Config loaded successfully
+[2026-05-04 07:19:07] [INFO] Config loaded successfully
+[2026-05-04 07:19:07] [INFO] Config loaded successfully
+[2026-05-04 07:19:12] [INFO] Config loaded successfully
+[2026-05-04 07:19:17] [INFO] Config loaded successfully
+[2026-05-04 07:19:22] [INFO] Config loaded successfully
+[2026-05-04 07:19:27] [INFO] Config loaded successfully
+[2026-05-04 07:19:32] [INFO] Config loaded successfully
+[2026-05-04 07:19:38] [INFO] Config loaded successfully
+[2026-05-04 07:19:43] [INFO] Config loaded successfully
+[2026-05-04 07:19:48] [INFO] Config loaded successfully
+[2026-05-04 07:19:53] [INFO] Config loaded successfully
+[2026-05-04 07:19:58] [INFO] Config loaded successfully
+[2026-05-04 07:20:03] [INFO] Config loaded successfully
+[2026-05-04 07:20:08] [INFO] Config loaded successfully
+[2026-05-04 07:20:13] [INFO] Config loaded successfully
+[2026-05-04 07:20:18] [INFO] Config loaded successfully
+[2026-05-04 07:20:23] [INFO] Config loaded successfully
+[2026-05-04 07:20:28] [INFO] Config loaded successfully
+[2026-05-04 07:20:33] [INFO] Config loaded successfully
+[2026-05-04 07:20:38] [INFO] Config loaded successfully
+[2026-05-04 07:20:43] [INFO] Config loaded successfully
+[2026-05-04 07:20:49] [INFO] Config loaded successfully
+[2026-05-04 07:20:55] [INFO] Config loaded successfully
+[2026-05-04 07:21:01] [INFO] Config loaded successfully
+[2026-05-04 07:21:04] [INFO] Config loaded successfully
+[2026-05-04 07:21:09] [INFO] Config loaded successfully
+[2026-05-04 07:21:14] [INFO] Config loaded successfully
+[2026-05-04 07:21:19] [INFO] Config loaded successfully
+[2026-05-04 07:21:24] [INFO] Config loaded successfully
+[2026-05-04 07:21:29] [INFO] Config loaded successfully
+[2026-05-04 07:21:34] [INFO] Config loaded successfully
+[2026-05-04 07:21:39] [INFO] Config loaded successfully
+[2026-05-04 07:21:44] [INFO] Config loaded successfully
+[2026-05-04 07:21:49] [INFO] Config loaded successfully
+[2026-05-04 07:21:54] [INFO] Config loaded successfully
+[2026-05-04 07:21:59] [INFO] Config loaded successfully
+[2026-05-04 07:22:04] [INFO] Config loaded successfully
+[2026-05-04 07:22:09] [INFO] Config loaded successfully
+[2026-05-04 07:22:14] [INFO] Config loaded successfully
+[2026-05-04 07:22:19] [INFO] Config loaded successfully
+[2026-05-04 07:22:24] [INFO] Config loaded successfully
+[2026-05-04 07:22:29] [INFO] Config loaded successfully
+[2026-05-04 07:22:34] [INFO] Config loaded successfully
+[2026-05-04 07:22:39] [INFO] Config loaded successfully
+[2026-05-04 07:22:45] [INFO] Config loaded successfully
+[2026-05-04 07:22:49] [INFO] Config loaded successfully
+[2026-05-04 07:22:54] [INFO] Config loaded successfully
+[2026-05-04 07:22:59] [INFO] Config loaded successfully
+[2026-05-04 07:23:04] [INFO] Config loaded successfully
+[2026-05-04 07:23:09] [INFO] Config loaded successfully
+[2026-05-04 07:23:14] [INFO] Config loaded successfully
+[2026-05-04 07:23:20] [INFO] Config loaded successfully
+[2026-05-04 07:23:25] [INFO] Config loaded successfully
+[2026-05-04 07:23:30] [INFO] Config loaded successfully
+[2026-05-04 07:23:35] [INFO] Config loaded successfully
+[2026-05-04 07:23:40] [INFO] Config loaded successfully
+[2026-05-04 07:23:46] [INFO] Config loaded successfully
+[2026-05-04 07:23:51] [INFO] Config loaded successfully
+[2026-05-04 07:23:57] [INFO] Config loaded successfully
+[2026-05-04 07:24:02] [INFO] Config loaded successfully
+[2026-05-04 07:24:07] [INFO] Config loaded successfully
+[2026-05-04 07:24:12] [INFO] Config loaded successfully
+[2026-05-04 07:24:17] [INFO] Config loaded successfully
+[2026-05-04 07:24:22] [INFO] Config loaded successfully
+[2026-05-04 07:24:27] [INFO] Config loaded successfully
+[2026-05-04 07:24:32] [INFO] Config loaded successfully
+[2026-05-04 07:24:37] [INFO] Config loaded successfully
+[2026-05-04 07:24:42] [INFO] Config loaded successfully
+[2026-05-04 07:24:47] [INFO] Config loaded successfully
+[2026-05-04 07:24:52] [INFO] Config loaded successfully
+[2026-05-04 07:25:04] [INFO] Config loaded successfully
+[2026-05-04 07:25:04] [INFO] Config loaded successfully
+[2026-05-04 07:25:08] [INFO] Config loaded successfully
+[2026-05-04 07:25:13] [INFO] Config loaded successfully
+[2026-05-04 07:25:18] [INFO] Config loaded successfully
+[2026-05-04 07:25:23] [INFO] Config loaded successfully
+[2026-05-04 07:25:28] [INFO] Config loaded successfully
+[2026-05-04 07:25:33] [INFO] Config loaded successfully
+[2026-05-04 07:25:38] [INFO] Config loaded successfully
+[2026-05-04 07:25:44] [INFO] Config loaded successfully
+[2026-05-04 07:39:57] [INFO] Config loaded successfully
+[2026-05-04 07:47:15] [INFO] Config loaded successfully
+[2026-05-04 07:47:16] [INFO] Config loaded successfully
+[2026-05-04 07:47:17] [INFO] Config loaded successfully
+[2026-05-04 07:47:17] [INFO] Config loaded successfully
+[2026-05-04 07:48:58] [INFO] Config loaded successfully
+[2026-05-04 07:49:04] [INFO] Config loaded successfully
+[2026-05-04 07:49:11] [INFO] Config loaded successfully
+[2026-05-04 07:49:33] [INFO] Config loaded successfully
+[2026-05-04 07:49:34] [INFO] Config loaded successfully
+[2026-05-04 07:49:35] [INFO] Config loaded successfully
+[2026-05-04 07:49:35] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 07:49:35] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 07:49:36] [INFO] Config loaded successfully
+[2026-05-04 07:50:12] [INFO] Config loaded successfully
+[2026-05-04 07:50:51] [INFO] Config loaded successfully
+[2026-05-04 07:50:57] [INFO] Config loaded successfully
+[2026-05-04 07:50:57] [INFO] Config loaded successfully
+[2026-05-04 07:51:04] [INFO] Config loaded successfully
+[2026-05-04 07:51:23] [INFO] Config loaded successfully
+[2026-05-04 07:51:38] [INFO] Config loaded successfully
+[2026-05-04 07:51:41] [INFO] Config loaded successfully
+[2026-05-04 07:51:43] [INFO] Config loaded successfully
+[2026-05-04 07:51:46] [INFO] Config loaded successfully
+[2026-05-04 07:51:48] [INFO] Config loaded successfully
+[2026-05-04 07:51:51] [INFO] Config loaded successfully
+[2026-05-04 07:51:51] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 07:51:51] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 07:51:51] [INFO] get_deposit_address: Creating new permanent address for user 1237, network TRON
+[2026-05-04 07:51:51] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"Silver@gmail.com","order_id":"USER_1237_TRON_1777881111","description":"Permanent deposit address for User ID: 1237 - USDT on TRON"}
+[2026-05-04 07:51:51] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"128751743","network":"Tron Network","address":"TTrsAeDWBgdeJpyBtAE9RK3FSr9iQsn7pm","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=tron:TTrsAeDWBgdeJpyBtAE9RK3FSr9iQsn7pm&size=150x150","date":1777881111},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:51:51] [INFO] get_deposit_address: Saved permanent address - ID: 433, Address: TTrsAeDWBgdeJpyBtAE9RK3FSr9iQsn7pm
+[2026-05-04 07:51:56] [INFO] Config loaded successfully
+[2026-05-04 07:51:56] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 07:51:56] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-05-04 07:51:56] [INFO] get_deposit_address: Creating new permanent address for user 1237, network BSC
+[2026-05-04 07:51:56] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"BSC","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"Silver@gmail.com","order_id":"USER_1237_BSC_1777881116","description":"Permanent deposit address for User ID: 1237 - USDT on BSC"}
+[2026-05-04 07:51:57] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"193284118","network":"Binance Smart Chain","address":"0x6ca51aB95e56d9Ce876bf4835b341A04Ad6130Bf","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0x6ca51aB95e56d9Ce876bf4835b341A04Ad6130Bf@56&size=150x150","date":1777881117},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:51:57] [INFO] get_deposit_address: Saved permanent address - ID: 434, Address: 0x6ca51aB95e56d9Ce876bf4835b341A04Ad6130Bf
+[2026-05-04 07:51:58] [INFO] Config loaded successfully
+[2026-05-04 07:51:58] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 07:51:58] [INFO] get_deposit_address: Requested currency=USDT, network=ETH
+[2026-05-04 07:51:58] [INFO] get_deposit_address: Creating new permanent address for user 1237, network ETH
+[2026-05-04 07:51:58] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"ETH","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"Silver@gmail.com","order_id":"USER_1237_ETH_1777881118","description":"Permanent deposit address for User ID: 1237 - USDT on ETH"}
+[2026-05-04 07:51:58] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"194666551","network":"Ethereum Network","address":"0x4FC4034be33867b09093cac21539869E55863421","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0x4FC4034be33867b09093cac21539869E55863421&size=150x150","date":1777881118},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:51:58] [INFO] get_deposit_address: Saved permanent address - ID: 435, Address: 0x4FC4034be33867b09093cac21539869E55863421
+[2026-05-04 07:51:59] [INFO] Config loaded successfully
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Requested currency=USDT, network=ETH
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Returning existing address for user 1237, network ETH
+[2026-05-04 07:51:59] [INFO] Config loaded successfully
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Requested currency=USDT, network=POLYGON
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Creating new permanent address for user 1237, network POLYGON
+[2026-05-04 07:51:59] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"POLYGON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/allycooperation.xyz\/api\/deposit_callback.php","email":"Silver@gmail.com","order_id":"USER_1237_POLYGON_1777881119","description":"Permanent deposit address for User ID: 1237 - USDT on POLYGON"}
+[2026-05-04 07:52:02] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"164157674","network":"Polygon Network","address":"0xb9672F25EAF97012efb3161373EF65a788a94BFF","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0xb9672F25EAF97012efb3161373EF65a788a94BFF@137&size=150x150","date":1777881122},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-05-04 07:52:02] [INFO] get_deposit_address: Saved permanent address - ID: 436, Address: 0xb9672F25EAF97012efb3161373EF65a788a94BFF
+[2026-05-04 07:52:08] [INFO] Config loaded successfully
+[2026-05-04 07:52:13] [INFO] Config loaded successfully
+[2026-05-04 07:52:17] [INFO] Config loaded successfully
+[2026-05-04 07:52:18] [INFO] Config loaded successfully
+[2026-05-04 07:52:18] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 07:52:18] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 07:52:18] [INFO] Config loaded successfully
+[2026-05-04 07:52:20] [INFO] Config loaded successfully
+[2026-05-04 07:54:26] [INFO] Config loaded successfully
+[2026-05-04 07:54:35] [INFO] Config loaded successfully
+[2026-05-04 07:54:36] [INFO] Config loaded successfully
+[2026-05-04 07:54:36] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 07:54:36] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 07:54:36] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Config loaded successfully
+[2026-05-04 07:58:45] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 07:58:45] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 07:58:52] [INFO] Config loaded successfully
+[2026-05-04 07:58:53] [INFO] Config loaded successfully
+[2026-05-04 07:58:53] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 07:58:53] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 07:58:54] [INFO] Config loaded successfully
+[2026-05-04 08:02:31] [INFO] Config loaded successfully
+[2026-05-04 08:27:59] [INFO] Config loaded successfully
+[2026-05-04 09:03:24] [INFO] Config loaded successfully
+[2026-05-04 09:43:32] [INFO] Config loaded successfully
+[2026-05-04 10:36:19] [INFO] Config loaded successfully
+[2026-05-04 10:36:30] [INFO] Config loaded successfully
+[2026-05-04 11:14:56] [INFO] Config loaded successfully
+[2026-05-04 11:15:32] [INFO] Config loaded successfully
+[2026-05-04 11:18:02] [INFO] Config loaded successfully
+[2026-05-04 11:18:03] [INFO] Config loaded successfully
+[2026-05-04 11:34:53] [INFO] Config loaded successfully
+[2026-05-04 11:34:54] [INFO] Config loaded successfully
+[2026-05-04 11:34:59] [INFO] Config loaded successfully
+[2026-05-04 11:35:04] [INFO] Config loaded successfully
+[2026-05-04 11:35:10] [INFO] Config loaded successfully
+[2026-05-04 11:35:15] [INFO] Config loaded successfully
+[2026-05-04 11:35:20] [INFO] Config loaded successfully
+[2026-05-04 11:35:25] [INFO] Config loaded successfully
+[2026-05-04 11:35:30] [INFO] Config loaded successfully
+[2026-05-04 11:35:35] [INFO] Config loaded successfully
+[2026-05-04 11:35:40] [INFO] Config loaded successfully
+[2026-05-04 11:35:45] [INFO] Config loaded successfully
+[2026-05-04 11:35:50] [INFO] Config loaded successfully
+[2026-05-04 11:35:59] [INFO] Config loaded successfully
+[2026-05-04 11:36:03] [INFO] Config loaded successfully
+[2026-05-04 11:36:08] [INFO] Config loaded successfully
+[2026-05-04 11:36:13] [INFO] Config loaded successfully
+[2026-05-04 11:36:18] [INFO] Config loaded successfully
+[2026-05-04 11:36:23] [INFO] Config loaded successfully
+[2026-05-04 11:36:28] [INFO] Config loaded successfully
+[2026-05-04 11:36:33] [INFO] Config loaded successfully
+[2026-05-04 11:36:41] [INFO] Config loaded successfully
+[2026-05-04 11:36:43] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:18] [INFO] Config loaded successfully
+[2026-05-04 11:38:20] [INFO] Config loaded successfully
+[2026-05-04 11:38:20] [INFO] Config loaded successfully
+[2026-05-04 11:38:20] [INFO] Config loaded successfully
+[2026-05-04 11:38:20] [INFO] Config loaded successfully
+[2026-05-04 11:38:21] [INFO] Config loaded successfully
+[2026-05-04 11:38:21] [INFO] Config loaded successfully
+[2026-05-04 11:38:27] [INFO] Config loaded successfully
+[2026-05-04 11:38:31] [INFO] Config loaded successfully
+[2026-05-04 11:38:36] [INFO] Config loaded successfully
+[2026-05-04 11:38:41] [INFO] Config loaded successfully
+[2026-05-04 11:38:49] [INFO] Config loaded successfully
+[2026-05-04 11:38:51] [INFO] Config loaded successfully
+[2026-05-04 11:38:57] [INFO] Config loaded successfully
+[2026-05-04 11:39:01] [INFO] Config loaded successfully
+[2026-05-04 11:39:07] [INFO] Config loaded successfully
+[2026-05-04 11:39:15] [INFO] Config loaded successfully
+[2026-05-04 11:39:19] [INFO] Config loaded successfully
+[2026-05-04 11:39:24] [INFO] Config loaded successfully
+[2026-05-04 11:39:27] [INFO] Config loaded successfully
+[2026-05-04 11:39:48] [INFO] Config loaded successfully
+[2026-05-04 11:39:52] [INFO] Config loaded successfully
+[2026-05-04 11:39:55] [INFO] Config loaded successfully
+[2026-05-04 11:39:55] [INFO] Config loaded successfully
+[2026-05-04 11:39:55] [INFO] Config loaded successfully
+[2026-05-04 11:40:01] [INFO] Config loaded successfully
+[2026-05-04 11:40:14] [INFO] Config loaded successfully
+[2026-05-04 11:40:14] [INFO] Config loaded successfully
+[2026-05-04 11:40:15] [INFO] Config loaded successfully
+[2026-05-04 11:40:22] [INFO] Config loaded successfully
+[2026-05-04 11:40:26] [INFO] Config loaded successfully
+[2026-05-04 11:40:32] [INFO] Config loaded successfully
+[2026-05-04 11:40:36] [INFO] Config loaded successfully
+[2026-05-04 11:40:41] [INFO] Config loaded successfully
+[2026-05-04 11:40:46] [INFO] Config loaded successfully
+[2026-05-04 11:40:51] [INFO] Config loaded successfully
+[2026-05-04 11:40:57] [INFO] Config loaded successfully
+[2026-05-04 11:41:01] [INFO] Config loaded successfully
+[2026-05-04 11:41:06] [INFO] Config loaded successfully
+[2026-05-04 11:41:20] [INFO] Config loaded successfully
+[2026-05-04 11:41:20] [INFO] Config loaded successfully
+[2026-05-04 11:41:27] [INFO] Config loaded successfully
+[2026-05-04 11:41:28] [INFO] Config loaded successfully
+[2026-05-04 11:41:31] [INFO] Config loaded successfully
+[2026-05-04 11:41:37] [INFO] Config loaded successfully
+[2026-05-04 11:41:44] [INFO] Config loaded successfully
+[2026-05-04 11:41:47] [INFO] Config loaded successfully
+[2026-05-04 11:41:52] [INFO] Config loaded successfully
+[2026-05-04 11:41:57] [INFO] Config loaded successfully
+[2026-05-04 11:42:03] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:38] [INFO] Config loaded successfully
+[2026-05-04 11:42:45] [INFO] Config loaded successfully
+[2026-05-04 11:42:48] [INFO] Config loaded successfully
+[2026-05-04 11:42:53] [INFO] Config loaded successfully
+[2026-05-04 11:42:58] [INFO] Config loaded successfully
+[2026-05-04 11:43:03] [INFO] Config loaded successfully
+[2026-05-04 11:43:09] [INFO] Config loaded successfully
+[2026-05-04 11:43:14] [INFO] Config loaded successfully
+[2026-05-04 11:43:19] [INFO] Config loaded successfully
+[2026-05-04 11:43:24] [INFO] Config loaded successfully
+[2026-05-04 11:43:30] [INFO] Config loaded successfully
+[2026-05-04 11:43:47] [INFO] Config loaded successfully
+[2026-05-04 11:43:47] [INFO] Config loaded successfully
+[2026-05-04 11:43:47] [INFO] Config loaded successfully
+[2026-05-04 11:43:50] [INFO] Config loaded successfully
+[2026-05-04 11:43:55] [INFO] Config loaded successfully
+[2026-05-04 11:44:00] [INFO] Config loaded successfully
+[2026-05-04 11:44:05] [INFO] Config loaded successfully
+[2026-05-04 11:44:11] [INFO] Config loaded successfully
+[2026-05-04 11:44:17] [INFO] Config loaded successfully
+[2026-05-04 11:44:22] [INFO] Config loaded successfully
+[2026-05-04 11:44:27] [INFO] Config loaded successfully
+[2026-05-04 11:44:32] [INFO] Config loaded successfully
+[2026-05-04 11:44:37] [INFO] Config loaded successfully
+[2026-05-04 11:44:42] [INFO] Config loaded successfully
+[2026-05-04 11:44:48] [INFO] Config loaded successfully
+[2026-05-04 11:44:54] [INFO] Config loaded successfully
+[2026-05-04 11:44:59] [INFO] Config loaded successfully
+[2026-05-04 11:45:14] [INFO] Config loaded successfully
+[2026-05-04 11:45:15] [INFO] Config loaded successfully
+[2026-05-04 11:45:58] [INFO] Config loaded successfully
+[2026-05-04 11:46:14] [INFO] Config loaded successfully
+[2026-05-04 11:46:27] [INFO] Config loaded successfully
+[2026-05-04 11:47:42] [INFO] Config loaded successfully
+[2026-05-04 11:47:47] [INFO] Config loaded successfully
+[2026-05-04 11:49:11] [INFO] Config loaded successfully
+[2026-05-04 11:58:47] [INFO] Config loaded successfully
+[2026-05-04 11:58:56] [INFO] Config loaded successfully
+[2026-05-04 11:58:56] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 11:58:56] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 11:58:57] [INFO] Config loaded successfully
+[2026-05-04 12:02:43] [INFO] Config loaded successfully
+[2026-05-04 12:02:52] [INFO] Config loaded successfully
+[2026-05-04 12:03:18] [INFO] Config loaded successfully
+[2026-05-04 12:03:47] [INFO] Config loaded successfully
+[2026-05-04 12:03:47] [INFO] Config loaded successfully
+[2026-05-04 12:03:50] [INFO] Config loaded successfully
+[2026-05-04 12:03:50] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 12:03:50] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 12:03:50] [INFO] Config loaded successfully
+[2026-05-04 12:04:02] [INFO] Config loaded successfully
+[2026-05-04 12:05:49] [INFO] Config loaded successfully
+[2026-05-04 12:05:52] [INFO] Config loaded successfully
+[2026-05-04 12:05:53] [INFO] Config loaded successfully
+[2026-05-04 12:05:53] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 12:05:53] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 12:05:54] [INFO] Config loaded successfully
+[2026-05-04 12:06:43] [INFO] Config loaded successfully
+[2026-05-04 12:13:04] [INFO] Config loaded successfully
+[2026-05-04 12:13:21] [INFO] Config loaded successfully
+[2026-05-04 12:13:35] [INFO] Config loaded successfully
+[2026-05-04 12:13:35] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 12:13:35] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 12:13:36] [INFO] Config loaded successfully
+[2026-05-04 12:13:41] [INFO] Config loaded successfully
+[2026-05-04 12:13:58] [INFO] Config loaded successfully
+[2026-05-04 12:14:01] [INFO] Config loaded successfully
+[2026-05-04 12:14:04] [INFO] Config loaded successfully
+[2026-05-04 12:14:04] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 12:14:04] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 12:14:04] [INFO] Config loaded successfully
+[2026-05-04 12:14:13] [INFO] Config loaded successfully
+[2026-05-04 12:14:31] [INFO] Config loaded successfully
+[2026-05-04 12:14:31] [INFO] No upline found for user 1843
+[2026-05-04 12:14:31] [INFO] ✅ User 1843 unlocked SVIP 1
+[2026-05-04 12:14:34] [INFO] Config loaded successfully
+[2026-05-04 12:15:30] [INFO] Config loaded successfully
+[2026-05-04 12:15:55] [INFO] Config loaded successfully
+[2026-05-04 12:39:51] [INFO] Config loaded successfully
+[2026-05-04 12:39:51] [INFO] CRAW MODE ENTERED: user=1843, snapshot=74.3, gap=6, date=2026-05-04
+[2026-05-04 12:39:56] [INFO] Config loaded successfully
+[2026-05-04 12:40:48] [INFO] Config loaded successfully
+[2026-05-04 12:40:56] [INFO] Config loaded successfully
+[2026-05-04 12:41:07] [INFO] Config loaded successfully
+[2026-05-04 12:41:08] [INFO] Config loaded successfully
+[2026-05-04 12:41:09] [INFO] Config loaded successfully
+[2026-05-04 12:41:09] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 12:41:09] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 12:41:10] [INFO] Config loaded successfully
+[2026-05-04 12:41:12] [INFO] Config loaded successfully
+[2026-05-04 12:41:35] [INFO] Config loaded successfully
+[2026-05-04 12:41:35] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-05-04 12:41:35] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-05-04 12:41:35] [INFO] get_deposit_address: Returning existing address for user 1237, network TRON
+[2026-05-04 12:41:39] [INFO] Config loaded successfully
+[2026-05-04 12:41:40] [INFO] Config loaded successfully
+[2026-05-04 12:41:40] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 12:41:40] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 12:41:40] [INFO] Config loaded successfully
+[2026-05-04 12:41:43] [INFO] Config loaded successfully
+[2026-05-04 12:41:46] [INFO] Config loaded successfully
+[2026-05-04 12:41:47] [INFO] Config loaded successfully
+[2026-05-04 12:41:47] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 12:41:47] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 12:41:47] [INFO] Config loaded successfully
+[2026-05-04 12:41:51] [INFO] Config loaded successfully
+[2026-05-04 12:41:51] [INFO] Config loaded successfully
+[2026-05-04 12:41:53] [INFO] Config loaded successfully
+[2026-05-04 12:41:54] [INFO] Config loaded successfully
+[2026-05-04 12:41:54] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 12:41:54] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 12:41:54] [INFO] Config loaded successfully
+[2026-05-04 12:41:55] [INFO] Config loaded successfully
+[2026-05-04 12:42:00] [INFO] Config loaded successfully
+[2026-05-04 12:42:01] [INFO] Config loaded successfully
+[2026-05-04 12:42:01] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 12:42:01] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 12:42:01] [INFO] Config loaded successfully
+[2026-05-04 13:02:56] [INFO] Config loaded successfully
+[2026-05-04 13:05:12] [INFO] Config loaded successfully
+[2026-05-04 13:08:59] [INFO] Config loaded successfully
+[2026-05-04 13:11:08] [INFO] Config loaded successfully
+[2026-05-04 13:13:02] [INFO] Config loaded successfully
+[2026-05-04 13:13:02] [INFO] CRAW T1 DONE: user=1843, earn=22.29, new_bal=96.59, locked_t2_price=113.59
+[2026-05-04 13:13:11] [INFO] Config loaded successfully
+[2026-05-04 13:14:59] [INFO] Config loaded successfully
+[2026-05-04 13:15:02] [INFO] Config loaded successfully
+[2026-05-04 13:15:16] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:16:52] [INFO] Config loaded successfully
+[2026-05-04 13:17:12] [INFO] Config loaded successfully
+[2026-05-04 13:17:13] [INFO] Config loaded successfully
+[2026-05-04 13:17:13] [INFO] Config loaded successfully
+[2026-05-04 13:17:17] [INFO] Config loaded successfully
+[2026-05-04 13:17:17] [INFO] Config loaded successfully
+[2026-05-04 13:17:53] [INFO] Config loaded successfully
+[2026-05-04 13:17:53] [INFO] Config loaded successfully
+[2026-05-04 13:17:53] [INFO] Config loaded successfully
+[2026-05-04 13:17:55] [INFO] Config loaded successfully
+[2026-05-04 13:19:31] [INFO] Config loaded successfully
+[2026-05-04 13:25:24] [INFO] Config loaded successfully
+[2026-05-04 13:25:26] [INFO] Config loaded successfully
+[2026-05-04 13:25:26] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 13:25:26] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 13:25:26] [INFO] Config loaded successfully
+[2026-05-04 13:41:21] [INFO] Config loaded successfully
+[2026-05-04 13:41:42] [INFO] Config loaded successfully
+[2026-05-04 13:42:14] [INFO] Config loaded successfully
+[2026-05-04 13:42:57] [INFO] Config loaded successfully
+[2026-05-04 13:43:31] [INFO] Config loaded successfully
+[2026-05-04 13:43:45] [INFO] Config loaded successfully
+[2026-05-04 13:54:59] [INFO] Config loaded successfully
+[2026-05-04 13:54:59] [INFO] Config loaded successfully
+[2026-05-04 13:54:59] [INFO] Config loaded successfully
+[2026-05-04 13:54:59] [INFO] Config loaded successfully
+[2026-05-04 14:04:01] [INFO] Config loaded successfully
+[2026-05-04 14:14:58] [INFO] Config loaded successfully
+[2026-05-04 14:17:27] [INFO] Config loaded successfully
+[2026-05-04 14:17:51] [INFO] Config loaded successfully
+[2026-05-04 14:18:03] [INFO] Config loaded successfully
+[2026-05-04 14:18:04] [INFO] Config loaded successfully
+[2026-05-04 14:18:07] [INFO] Config loaded successfully
+[2026-05-04 14:18:07] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:18:07] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:18:07] [INFO] Config loaded successfully
+[2026-05-04 14:23:03] [INFO] Config loaded successfully
+[2026-05-04 14:23:05] [INFO] Config loaded successfully
+[2026-05-04 14:23:05] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:23:05] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:23:05] [INFO] Config loaded successfully
+[2026-05-04 14:23:53] [INFO] Config loaded successfully
+[2026-05-04 14:24:00] [INFO] Config loaded successfully
+[2026-05-04 14:24:00] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:24:00] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:24:02] [INFO] Config loaded successfully
+[2026-05-04 14:24:25] [INFO] Config loaded successfully
+[2026-05-04 14:24:25] [INFO] No upline found for user 1843
+[2026-05-04 14:24:25] [INFO] ✅ User 1843 unlocked SVIP 2
+[2026-05-04 14:24:27] [INFO] Config loaded successfully
+[2026-05-04 14:24:28] [INFO] Config loaded successfully
+[2026-05-04 14:24:28] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:24:28] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:24:29] [INFO] Config loaded successfully
+[2026-05-04 14:24:39] [INFO] Config loaded successfully
+[2026-05-04 14:24:46] [INFO] Config loaded successfully
+[2026-05-04 14:24:46] [INFO] CRAW T2 DONE: user=1843, earn=28.98, new_bal=900025.57, locked_t3_price=1619972.77
+[2026-05-04 14:24:48] [INFO] Config loaded successfully
+[2026-05-04 14:26:00] [INFO] Config loaded successfully
+[2026-05-04 14:26:03] [INFO] Config loaded successfully
+[2026-05-04 14:26:03] [INFO] CRAW T3 DONE: user=1843, earn=450012.79, new_bal=9.000000004501E+14, new_gap=9
+[2026-05-04 14:26:18] [INFO] Config loaded successfully
+[2026-05-04 14:26:25] [INFO] Config loaded successfully
+[2026-05-04 14:26:49] [INFO] Config loaded successfully
+[2026-05-04 14:27:01] [INFO] Config loaded successfully
+[2026-05-04 14:27:01] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:27:01] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:27:02] [INFO] Config loaded successfully
+[2026-05-04 14:28:24] [INFO] Config loaded successfully
+[2026-05-04 14:28:25] [INFO] Config loaded successfully
+[2026-05-04 14:28:25] [INFO] Fetching completed tasks for user 1843
+[2026-05-04 14:28:25] [INFO] Found 0 completed tasks for user 1843 today
+[2026-05-04 14:28:25] [INFO] Config loaded successfully
+[2026-05-04 14:30:33] [INFO] Config loaded successfully
+[2026-05-04 14:38:41] [INFO] Config loaded successfully
+[2026-05-04 14:38:41] [INFO] Config loaded successfully
+[2026-05-04 14:45:36] [INFO] Config loaded successfully
+[2026-05-04 15:04:03] [INFO] Config loaded successfully
+[2026-05-04 15:04:10] [INFO] Config loaded successfully
+[2026-05-04 15:04:11] [INFO] Config loaded successfully
+[2026-05-04 15:04:12] [INFO] Config loaded successfully
+[2026-05-04 15:04:12] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 15:04:12] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 15:04:12] [INFO] Config loaded successfully
+[2026-05-04 15:04:17] [INFO] Config loaded successfully
+[2026-05-04 15:04:33] [INFO] Config loaded successfully
+[2026-05-04 15:05:02] [INFO] Config loaded successfully
+[2026-05-04 15:47:43] [INFO] Config loaded successfully
+[2026-05-04 15:52:30] [INFO] Config loaded successfully
+[2026-05-04 15:52:31] [INFO] Config loaded successfully
+[2026-05-04 15:52:32] [INFO] Config loaded successfully
+[2026-05-04 16:00:35] [INFO] Config loaded successfully
+[2026-05-04 16:00:37] [INFO] Config loaded successfully
+[2026-05-04 16:03:07] [INFO] Config loaded successfully
+[2026-05-04 16:04:27] [INFO] Config loaded successfully
+[2026-05-04 16:12:16] [INFO] Config loaded successfully
+[2026-05-04 16:12:16] [INFO] Config loaded successfully
+[2026-05-04 16:12:17] [INFO] Config loaded successfully
+[2026-05-04 16:17:43] [INFO] Config loaded successfully
+[2026-05-04 16:21:02] [INFO] Config loaded successfully
+[2026-05-04 16:23:16] [INFO] Config loaded successfully
+[2026-05-04 16:23:33] [INFO] Config loaded successfully
+[2026-05-04 16:33:16] [INFO] Config loaded successfully
+[2026-05-04 16:33:39] [INFO] Config loaded successfully
+[2026-05-04 16:33:45] [INFO] Config loaded successfully
+[2026-05-04 16:33:47] [INFO] Config loaded successfully
+[2026-05-04 16:48:29] [INFO] Config loaded successfully
+[2026-05-04 16:48:29] [INFO] Config loaded successfully
+[2026-05-04 16:49:26] [INFO] Config loaded successfully
+[2026-05-04 16:51:53] [INFO] Config loaded successfully
+[2026-05-04 16:52:11] [INFO] Config loaded successfully
+[2026-05-04 16:52:12] [INFO] Config loaded successfully
+[2026-05-04 16:52:13] [INFO] Config loaded successfully
+[2026-05-04 16:52:13] [INFO] Fetching completed tasks for user 1237
+[2026-05-04 16:52:13] [INFO] Found 0 completed tasks for user 1237 today
+[2026-05-04 16:52:13] [INFO] Config loaded successfully
+[2026-05-04 16:52:21] [INFO] Config loaded successfully
+[2026-05-04 16:52:21] [INFO] Config loaded successfully
+[2026-05-04 16:52:22] [INFO] Config loaded successfully
+[2026-05-04 16:52:24] [INFO] Config loaded successfully
+[2026-05-04 17:00:30] [INFO] Config loaded successfully
+[2026-05-04 17:01:20] [INFO] Config loaded successfully
+[2026-05-04 17:01:25] [INFO] Config loaded successfully
+[2026-05-04 17:01:25] [INFO] Config loaded successfully
+[2026-05-04 17:01:25] [INFO] Config loaded successfully
+[2026-05-04 17:01:25] [INFO] Config loaded successfully
+[2026-05-04 17:01:25] [INFO] Config loaded successfully
+[2026-05-04 17:01:26] [INFO] Config loaded successfully
+[2026-05-04 17:01:28] [INFO] Config loaded successfully
+[2026-05-04 17:01:35] [INFO] Config loaded successfully
+[2026-05-04 17:01:35] [INFO] Config loaded successfully
+[2026-05-04 17:01:50] [INFO] Config loaded successfully
+[2026-05-04 17:02:56] [INFO] Config loaded successfully
+[2026-05-04 17:03:14] [INFO] Config loaded successfully
+[2026-05-04 17:03:23] [INFO] Config loaded successfully
+[2026-05-04 17:07:05] [INFO] Config loaded successfully
+[2026-05-04 17:14:04] [INFO] Config loaded successfully
+[2026-05-04 17:15:33] [INFO] Config loaded successfully
+[2026-05-04 17:15:41] [INFO] Config loaded successfully
+[2026-05-04 17:24:51] [INFO] Config loaded successfully
+[2026-05-04 17:45:35] [INFO] Config loaded successfully
+[2026-05-04 17:51:31] [INFO] Config loaded successfully
+[2026-05-04 18:01:24] [INFO] Config loaded successfully
+[2026-05-04 18:02:48] [INFO] Config loaded successfully
+[2026-05-04 18:07:30] [INFO] Config loaded successfully
+[2026-05-04 18:08:23] [INFO] Config loaded successfully
+[2026-05-04 18:08:53] [INFO] Config loaded successfully
+[2026-05-04 18:09:35] [INFO] Config loaded successfully
+[2026-05-04 18:12:12] [INFO] Config loaded successfully
+[2026-05-04 19:05:51] [INFO] Config loaded successfully
+[2026-05-04 19:05:52] [INFO] Config loaded successfully
+[2026-05-04 19:11:33] [INFO] Config loaded successfully
+[2026-05-04 19:51:57] [INFO] Config loaded successfully
+[2026-05-04 19:51:58] [INFO] Config loaded successfully

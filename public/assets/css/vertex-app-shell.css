@@ -1,0 +1,161 @@
+/*
+ * public/assets/css/vertex-app-shell.css
+ *
+ * Global Layout Consistency & Shared UI Standardization pass.
+ *
+ * Single source of truth for the design language every authenticated
+ * app page shares (Home/dashboard, Activity/tasks, Team, VIP,
+ * Account/profile, and — lighter-touch — Deposit/Withdraw), so every
+ * page reads as one application. UI/UX only: nothing here touches
+ * business logic, API calls, or calculations — purely presentational.
+ *
+ * Brand standard: BLUE (--blue/--hero/--ink), matching the palette
+ * already used across dashboard.php/tasks.php/team.php/profile.php.
+ * index.php previously carried a separate orange/graphite palette;
+ * that was corrected to blue rather than propagated (see project
+ * memory "brand-color-standard" for why).
+ *
+ * Load order on a page: this file loads AFTER user-navigation.css and
+ * BEFORE the page's own <style> block, and BEFORE vertex-design-system.css.
+ * That lets a page's own inline <style> still override specific spots
+ * if it genuinely needs to, while this file supplies the shared
+ * defaults (tokens, header, card/button system, typography scale).
+ */
+
+:root {
+  /* ── Brand palette (blue) ── */
+  --ink:      #0f172a;
+  --ink-2:    #475569;
+  --muted:    #64748b;
+  --border:   #e2e8f0;
+  --border-2: #eef2f7;
+  --bg:       #f5f7fb;
+  --surface:  #ffffff;
+  --blue:     #2563eb;
+  --blue-dk:  #1d4ed8;
+  --hero:     #0f2a63;
+
+  /* ── Functional semantics (gain/lock/error) ── */
+  --green:    #15803d;
+  --green-bg: #ecfdf3;
+  --amber:    #b45309;
+  --amber-bg: #fffbeb;
+  --red:      #b91c1c;
+  --red-bg:   #fef2f2;
+
+  --ease:     cubic-bezier(.25,1,.5,1);
+  --spring:   cubic-bezier(.34,1.56,.64,1);
+  --sh-sm:    0 1px 2px rgba(15,23,42,.06);
+  --sh:       0 10px 28px rgba(15,23,42,.08);
+  --sh-lg:    0 22px 50px rgba(15,23,42,.12);
+
+  /* ── Shared layout metrics ── */
+  --nav-h: 70px;
+  --top-h: 68px;
+  --pad:   16px;
+
+  /* ── Legacy variable aliases ──
+     public/assets/css/user-navigation.css (the shared bottom-nav
+     stylesheet) was authored against the original AliCore variable
+     names (--rp, --white, --dp) and is intentionally left unmodified.
+     Pages that migrated to the blue palette never redefined those
+     exact names, so the nav's active-tab indicator bar
+     (.nav-item.active::before, background:var(--rp)) silently had no
+     value on those pages — while pages still on the legacy palette
+     (which do define --rp locally) rendered it in orange. That gap is
+     the concrete cause of "different navigation icon styles" across
+     pages. Aliasing here — once, in the one file every page now loads
+     — makes every page resolve the exact same (blue) color, with zero
+     per-page edits and zero changes to user-navigation.css itself. */
+  --rp: var(--blue);
+  --dp: var(--ink);
+  --white: var(--surface);
+  --tl: var(--muted);
+  --bd: var(--border);
+}
+
+/* ── Floating "live activity" popups — hidden everywhere, not deleted.
+   live-feed.php's own markup/JS keeps running harmlessly in the
+   background (nothing is removed), it just never renders visually.
+   Re-enabling later is a one-line revert of this single rule. ── */
+#lf-container { display: none !important; }
+
+/* ── SHARED HEADER ── */
+.navbar {
+  position: fixed; top:0; left:0; right:0; z-index:100;
+  background: rgba(245,247,251,0.92);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  height: var(--top-h);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 24px;
+  box-shadow: var(--sh-sm);
+  overflow: hidden;
+  gap: 10px;
+  font-family: 'Barlow',sans-serif;
+}
+.nav-brand { display:flex; align-items:center; gap:8px; min-width:0; flex-shrink:1; overflow:hidden; }
+.nav-brand .vg-wordmark { flex-shrink:0; white-space:nowrap; font-size:17px; }
+.nav-page-tag { font-size:12px; font-weight:700; color:var(--ink-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
+.nav-active-badge {
+  flex-shrink:0; display:inline-flex; align-items:center; gap:6px;
+  background:var(--green-bg); color:var(--green);
+  font-size:11px; font-weight:800; padding:6px 12px; border-radius:100px;
+  text-transform:uppercase; letter-spacing:.04em;
+}
+@media (max-width:600px) { .navbar { padding: 0 16px; } }
+@media (max-width:374px) { .nav-page-tag { display:none; } }
+
+/* ── STANDARDIZED CONTENT WIDTH ──
+   Mobile is intentionally left alone (100% width, page-level padding
+   only) — only desktop was reported as inconsistent (600/640/720/900/
+   920px depending on page). 640px is used as the one deliberate
+   anchor across every page. ── */
+.vx-shell { max-width: 100%; margin: 0 auto; }
+@media (min-width:641px) { .vx-shell { max-width: 640px; } }
+
+/* ── SHARED CARD SYSTEM ── */
+.vx-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: var(--sh-sm);
+}
+.vx-card-title { font-size: 15.5px; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
+.vx-card-subtitle { font-size: 12.5px; color: var(--ink-2); line-height: 1.5; }
+
+/* ── SHARED BUTTON SYSTEM ── */
+.vx-btn {
+  width: 100%; border: none; border-radius: 12px; padding: 15px;
+  font-size: 14.5px; font-weight: 800; cursor: pointer;
+  transition: all .18s var(--ease);
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  text-decoration: none;
+}
+.vx-btn:active { transform: scale(.97); }
+.vx-btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 24px rgba(37,99,235,.32); }
+.vx-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(37,99,235,.4); }
+.vx-btn-primary:disabled { background: var(--border); color: var(--muted); box-shadow: none; cursor: not-allowed; transform: none; }
+.vx-btn-outline { background: var(--surface); border: 1.5px solid var(--border); color: var(--ink); }
+.vx-btn-outline:hover { border-color: var(--ink); }
+.vx-btn-loading { opacity: .7; pointer-events: none; }
+
+/* ── SHARED TYPOGRAPHY SCALE ── */
+.vx-page-title   { font-size: 26px; font-weight: 900; color: var(--ink); letter-spacing: -.03em; }
+.vx-section-title{ font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.vx-eyebrow       { font-size: 12px; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: .08em; }
+.vx-desc          { font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.vx-label         { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+.vx-num           { font-family: 'Barlow',sans-serif; font-weight: 900; color: var(--ink); letter-spacing: -.02em; }
+
+/* ── SHARED BADGE SYSTEM ── */
+.vx-badge { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; padding: 5px 11px; border-radius: 100px; white-space: nowrap; display:inline-flex; align-items:center; gap:5px; }
+.vx-badge.available   { background: var(--green-bg); color: var(--green); }
+.vx-badge.current     { background: #eff6ff; color: var(--blue-dk); }
+.vx-badge.locked      { background: var(--bg); color: var(--muted); }
+.vx-badge.coming-next { background: var(--amber-bg); color: var(--amber); }
+
+@media(prefers-reduced-motion:reduce){
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

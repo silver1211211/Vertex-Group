@@ -1,0 +1,394 @@
+[2026-05-05 16:54:24] ============ NEW REQUEST ============
+[2026-05-05 16:54:24] METHOD: POST
+[2026-05-05 16:54:24] Handlers registered
+[2026-05-05 16:54:24] Config loaded
+[2026-05-05 16:54:24] Session user_id: 1843
+[2026-05-05 16:54:24] is_logged_in: YES
+[2026-05-05 16:54:24] UNCAUGHT EXCEPTION: Call to undefined function json_decode() in /home/allycoop/public_html/api/unlock_svip.php line 69
+[2026-05-05 16:54:24] FATAL: Uncaught Error: Call to undefined function json_encode() in /home/allycoop/public_html/api/unlock_svip.php:25
+Stack trace:
+#0 [internal function]: {closure}(Object(Error))
+#1 {main}
+  thrown in /home/allycoop/public_html/api/unlock_svip.php line 25
+[2026-05-05 16:57:04] ============ NEW REQUEST ============
+[2026-05-05 16:57:04] METHOD: POST
+[2026-05-05 16:57:04] Handlers registered
+[2026-05-05 16:57:04] Config loaded
+[2026-05-05 16:57:04] Session user_id: 1843
+[2026-05-05 16:57:04] is_logged_in: YES
+[2026-05-05 16:57:04] Raw input: {"svip_level":5} | Requested level: 5
+[2026-05-05 16:57:04] Fetching user 1843...
+[2026-05-05 16:57:04] User: svip_level=2 total_deposited=900000000000000.00 balance=450104.36
+[2026-05-05 16:57:04] Fetching tier 5...
+[2026-05-05 16:57:04] Tier: unlock_amount=777.00 duration=90
+[2026-05-05 16:57:04] Starting transaction...
+[2026-05-05 16:57:04] Step 1: UPDATE users...
+[2026-05-05 16:57:04] Step 1 OK rows=1
+[2026-05-05 16:57:04] Step 2: get_user_upline...
+[2026-05-05 16:57:04] Upline: []
+[2026-05-05 16:57:04] Step 3: commission rates...
+[2026-05-05 16:57:04] Rates: {"1":"0.1400","2":"0.0200","3":"0.0100"}
+[2026-05-05 16:57:04] Step 4: commissions loop...
+[2026-05-05 16:57:04] No upline skip commissions
+[2026-05-05 16:57:04] Step 5: spin chance...
+[2026-05-05 16:57:04] Step 6: log_activity...
+[2026-05-05 16:57:04] Activity logged
+[2026-05-05 16:57:04] COMMITTED SUCCESS
+[2026-05-05 16:57:21] ============ NEW REQUEST ============
+[2026-05-05 16:57:21] METHOD: POST
+[2026-05-05 16:57:21] Handlers registered
+[2026-05-05 16:57:21] Config loaded
+[2026-05-05 16:57:21] Session user_id: 1843
+[2026-05-05 16:57:21] is_logged_in: YES
+[2026-05-05 16:57:21] Raw input: {"svip_level":6} | Requested level: 6
+[2026-05-05 16:57:21] Fetching user 1843...
+[2026-05-05 16:57:21] User: svip_level=5 total_deposited=899999999999223.00 balance=450104.36
+[2026-05-05 16:57:21] Fetching tier 6...
+[2026-05-05 16:57:21] Tier: unlock_amount=1555.00 duration=90
+[2026-05-05 16:57:21] Starting transaction...
+[2026-05-05 16:57:21] Step 1: UPDATE users...
+[2026-05-05 16:57:21] Step 1 OK rows=1
+[2026-05-05 16:57:21] Step 2: get_user_upline...
+[2026-05-05 16:57:21] Upline: []
+[2026-05-05 16:57:21] Step 3: commission rates...
+[2026-05-05 16:57:21] Rates: {"1":"0.1400","2":"0.0200","3":"0.0100"}
+[2026-05-05 16:57:21] Step 4: commissions loop...
+[2026-05-05 16:57:21] No upline skip commissions
+[2026-05-05 16:57:21] Step 5: spin chance...
+[2026-05-05 16:57:21] Step 6: log_activity...
+[2026-05-05 16:57:21] Activity logged
+[2026-05-05 16:57:21] COMMITTED SUCCESS
+[2026-05-05 17:01:19] ============ NEW REQUEST ============
+[2026-05-05 17:01:19] METHOD: POST
+[2026-05-05 17:01:19] Handlers registered
+[2026-05-05 17:01:19] Config loaded
+[2026-05-05 17:01:19] Session user_id: 1843
+[2026-05-05 17:01:19] is_logged_in: YES
+[2026-05-05 17:01:19] Raw input: {"svip_level":7} | Requested level: 7
+[2026-05-05 17:01:19] Fetching user 1843...
+[2026-05-05 17:01:19] User: svip_level=6 total_deposited=899999999997668.00 balance=450104.36
+[2026-05-05 17:01:19] Fetching tier 7...
+[2026-05-05 17:01:19] Tier: unlock_amount=2666.00 duration=90
+[2026-05-05 17:01:19] Starting transaction...
+[2026-05-05 17:01:19] Step 1: UPDATE users...
+[2026-05-05 17:01:19] Step 1 OK rows=1
+[2026-05-05 17:01:19] Step 2: get_user_upline...
+[2026-05-05 17:01:19] Upline: []
+[2026-05-05 17:01:19] Step 3: commission rates...
+[2026-05-05 17:01:19] Rates: {"1":"0.1400","2":"0.0200","3":"0.0100"}
+[2026-05-05 17:01:19] Step 4: commissions loop...
+[2026-05-05 17:01:19] No upline skip commissions
+[2026-05-05 17:01:19] Step 5: spin chance...
+[2026-05-05 17:01:19] Step 6: log_activity...
+[2026-05-05 17:01:19] Activity logged
+[2026-05-05 17:01:19] COMMITTED SUCCESS
+[2026-06-04 05:12:23] ============ NEW REQUEST ============
+[2026-06-04 05:12:23] METHOD: POST
+[2026-06-04 05:12:23] Handlers registered
+[2026-06-04 05:12:23] Config loaded
+[2026-06-04 05:12:23] Session user_id: 4200
+[2026-06-04 05:12:23] is_logged_in: YES
+[2026-06-04 05:12:23] Raw input: {"svip_level":1} | Requested level: 1
+[2026-06-04 05:12:23] Fetching user 4200...
+[2026-06-04 05:12:23] User: svip_level=0 total_deposited=24.60 balance=22.40
+[2026-06-04 05:12:23] Fetching tier 1...
+[2026-06-04 05:12:23] Tier: unlock_amount=18.00 duration=90
+[2026-06-04 05:12:23] Starting transaction...
+[2026-06-04 05:12:23] Step 1: UPDATE users...
+[2026-06-04 05:12:23] Step 1 OK rows=1
+[2026-06-04 05:12:23] Step 2: get_user_upline...
+[2026-06-04 05:12:23] Upline: []
+[2026-06-04 05:12:23] Step 3: commission rates...
+[2026-06-04 05:12:23] Rates: {"1":"0.1400","2":"0.0200","3":"0.0100"}
+[2026-06-04 05:12:23] Step 4: commissions loop...
+[2026-06-04 05:12:23] No upline skip commissions
+[2026-06-04 05:12:23] Step 5: spin chance...
+[2026-06-04 05:12:23] Step 6: log_activity...
+[2026-06-04 05:12:23] Activity logged
+[2026-06-04 05:12:23] COMMITTED SUCCESS
+[2026-06-08 11:14:58] ============ NEW REQUEST ============
+[2026-06-08 11:14:58] METHOD: GET
+[2026-06-08 11:14:58] Handlers registered
+[2026-06-08 11:14:58] Config loaded
+[2026-06-08 11:14:58] Session user_id: NOT SET
+[2026-06-08 11:14:58] is_logged_in: NO
+[2026-06-08 11:14:58] BLOCKED: not logged in
+[2026-06-26 12:46:25] ============ NEW REQUEST ============
+[2026-06-26 12:46:25] METHOD: POST
+[2026-06-26 12:46:25] Handlers registered
+[2026-06-26 12:46:25] Config loaded
+[2026-06-26 12:46:25] Session user_id: 7750
+[2026-06-26 12:46:25] is_logged_in: YES
+[2026-06-26 12:46:25] Raw input: {"svip_level":1} | Requested level: 1
+[2026-06-26 12:46:25] Fetching user 7750...
+[2026-06-26 12:46:25] User: svip_level=0 total_deposited=0.00 balance=0.00
+[2026-06-26 12:46:25] Fetching tier 1...
+[2026-06-26 12:46:25] Tier: unlock_amount=18.00 duration=90
+[2026-06-26 12:46:25] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 10:32:44] ============ NEW REQUEST ============
+[2026-07-09 10:32:44] METHOD: POST
+[2026-07-09 10:32:44] Handlers registered
+[2026-07-09 10:32:44] Config loaded
+[2026-07-09 10:32:44] Session user_id: 8667
+[2026-07-09 10:32:44] is_logged_in: YES
+[2026-07-09 10:32:44] Raw input: {"svip_level":1} | Requested level: 1
+[2026-07-09 10:32:44] Fetching user 8667...
+[2026-07-09 10:32:44] User: svip_level=0 total_deposited=0.00 balance=14.19
+[2026-07-09 10:32:44] Fetching tier 1...
+[2026-07-09 10:32:44] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 10:32:44] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 10:32:45] ============ NEW REQUEST ============
+[2026-07-09 10:32:45] METHOD: POST
+[2026-07-09 10:32:45] Handlers registered
+[2026-07-09 10:32:45] Config loaded
+[2026-07-09 10:32:45] Session user_id: 8667
+[2026-07-09 10:32:45] is_logged_in: YES
+[2026-07-09 10:32:45] Raw input: {"svip_level":4} | Requested level: 4
+[2026-07-09 10:32:45] Fetching user 8667...
+[2026-07-09 10:32:45] User: svip_level=0 total_deposited=0.00 balance=14.19
+[2026-07-09 10:32:45] Fetching tier 4...
+[2026-07-09 10:32:45] Tier: unlock_amount=366.00 duration=90
+[2026-07-09 10:32:45] BLOCKED: insufficient balance 0 < 366
+[2026-07-09 15:41:19] ============ NEW REQUEST ============
+[2026-07-09 15:41:19] METHOD: POST
+[2026-07-09 15:41:19] Handlers registered
+[2026-07-09 15:41:19] Config loaded
+[2026-07-09 15:41:19] Session user_id: 8667
+[2026-07-09 15:41:19] is_logged_in: YES
+[2026-07-09 15:41:19] Raw input: {"svip_level":1} | Requested level: 1
+[2026-07-09 15:41:19] Fetching user 8667...
+[2026-07-09 15:41:19] User: svip_level=0 total_deposited=0.00 balance=35.99
+[2026-07-09 15:41:19] Fetching tier 1...
+[2026-07-09 15:41:19] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:41:19] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:41:20] ============ NEW REQUEST ============
+[2026-07-09 15:41:20] METHOD: POST
+[2026-07-09 15:41:20] Handlers registered
+[2026-07-09 15:41:20] Config loaded
+[2026-07-09 15:41:20] Session user_id: 8667
+[2026-07-09 15:41:20] is_logged_in: YES
+[2026-07-09 15:41:20] Raw input: {"svip_level":1,"amount":0} | Requested level: 1
+[2026-07-09 15:41:20] Fetching user 8667...
+[2026-07-09 15:41:20] User: svip_level=0 total_deposited=0.00 balance=35.99
+[2026-07-09 15:41:20] Fetching tier 1...
+[2026-07-09 15:41:20] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:41:20] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:41:20] ============ NEW REQUEST ============
+[2026-07-09 15:41:20] METHOD: POST
+[2026-07-09 15:41:20] Handlers registered
+[2026-07-09 15:41:20] Config loaded
+[2026-07-09 15:41:20] Session user_id: 8667
+[2026-07-09 15:41:20] is_logged_in: YES
+[2026-07-09 15:41:20] Raw input: {"svip_level":1,"balance":99999} | Requested level: 1
+[2026-07-09 15:41:20] Fetching user 8667...
+[2026-07-09 15:41:20] User: svip_level=0 total_deposited=0.00 balance=35.99
+[2026-07-09 15:41:20] Fetching tier 1...
+[2026-07-09 15:41:20] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:41:20] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:05] ============ NEW REQUEST ============
+[2026-07-09 15:54:05] METHOD: POST
+[2026-07-09 15:54:05] Handlers registered
+[2026-07-09 15:54:05] Config loaded
+[2026-07-09 15:54:05] Session user_id: 8667
+[2026-07-09 15:54:05] is_logged_in: YES
+[2026-07-09 15:54:05] Raw input: {"svip_level":0} | Requested level: 0
+[2026-07-09 15:54:05] Fetching user 8667...
+[2026-07-09 15:54:05] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:05] Fetching tier 0...
+[2026-07-09 15:54:05] Tier: unlock_amount=0.00 duration=90
+[2026-07-09 15:54:05] BLOCKED: already at level
+[2026-07-09 15:54:06] ============ NEW REQUEST ============
+[2026-07-09 15:54:06] METHOD: POST
+[2026-07-09 15:54:06] Handlers registered
+[2026-07-09 15:54:06] Config loaded
+[2026-07-09 15:54:06] Session user_id: 8667
+[2026-07-09 15:54:06] is_logged_in: YES
+[2026-07-09 15:54:06] Raw input: {"svip_level":1,"force":true} | Requested level: 1
+[2026-07-09 15:54:06] Fetching user 8667...
+[2026-07-09 15:54:06] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:06] Fetching tier 1...
+[2026-07-09 15:54:06] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:06] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:06] ============ NEW REQUEST ============
+[2026-07-09 15:54:06] METHOD: POST
+[2026-07-09 15:54:06] Handlers registered
+[2026-07-09 15:54:06] Config loaded
+[2026-07-09 15:54:06] Session user_id: 8667
+[2026-07-09 15:54:06] is_logged_in: YES
+[2026-07-09 15:54:06] Raw input: {"svip_level":1,"bypass_balance":true} | Requested level: 1
+[2026-07-09 15:54:06] Fetching user 8667...
+[2026-07-09 15:54:06] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:06] Fetching tier 1...
+[2026-07-09 15:54:06] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:06] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:06] ============ NEW REQUEST ============
+[2026-07-09 15:54:06] METHOD: POST
+[2026-07-09 15:54:06] Handlers registered
+[2026-07-09 15:54:06] Config loaded
+[2026-07-09 15:54:06] Session user_id: 8667
+[2026-07-09 15:54:06] is_logged_in: YES
+[2026-07-09 15:54:06] Raw input: {"svip_level":1,"total_deposit":100} | Requested level: 1
+[2026-07-09 15:54:06] Fetching user 8667...
+[2026-07-09 15:54:06] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:06] Fetching tier 1...
+[2026-07-09 15:54:06] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:06] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:07] ============ NEW REQUEST ============
+[2026-07-09 15:54:07] METHOD: POST
+[2026-07-09 15:54:07] Handlers registered
+[2026-07-09 15:54:07] Config loaded
+[2026-07-09 15:54:07] Session user_id: 8667
+[2026-07-09 15:54:07] is_logged_in: YES
+[2026-07-09 15:54:07] Raw input: {"svip_level":1,"paid":true} | Requested level: 1
+[2026-07-09 15:54:07] Fetching user 8667...
+[2026-07-09 15:54:07] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:07] Fetching tier 1...
+[2026-07-09 15:54:07] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:07] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:07] ============ NEW REQUEST ============
+[2026-07-09 15:54:07] METHOD: POST
+[2026-07-09 15:54:07] Handlers registered
+[2026-07-09 15:54:07] Config loaded
+[2026-07-09 15:54:07] Session user_id: 8667
+[2026-07-09 15:54:07] is_logged_in: YES
+[2026-07-09 15:54:07] Raw input: {"svip_level":"1","amount":"0"} | Requested level: '1'
+[2026-07-09 15:54:07] Fetching user 8667...
+[2026-07-09 15:54:07] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:07] Fetching tier 1...
+[2026-07-09 15:54:07] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:07] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:08] ============ NEW REQUEST ============
+[2026-07-09 15:54:08] METHOD: POST
+[2026-07-09 15:54:08] Handlers registered
+[2026-07-09 15:54:08] Config loaded
+[2026-07-09 15:54:08] Session user_id: 8667
+[2026-07-09 15:54:08] is_logged_in: YES
+[2026-07-09 15:54:08] Raw input: {"svip_level":1,"free":true} | Requested level: 1
+[2026-07-09 15:54:08] Fetching user 8667...
+[2026-07-09 15:54:08] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:08] Fetching tier 1...
+[2026-07-09 15:54:08] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:08] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:08] ============ NEW REQUEST ============
+[2026-07-09 15:54:08] METHOD: POST
+[2026-07-09 15:54:08] Handlers registered
+[2026-07-09 15:54:08] Config loaded
+[2026-07-09 15:54:08] Session user_id: 8667
+[2026-07-09 15:54:08] is_logged_in: YES
+[2026-07-09 15:54:08] Raw input: {"level":1} | Requested level: NULL
+[2026-07-09 15:54:08] BLOCKED: invalid level
+[2026-07-09 15:54:08] ============ NEW REQUEST ============
+[2026-07-09 15:54:08] METHOD: POST
+[2026-07-09 15:54:08] Handlers registered
+[2026-07-09 15:54:08] Config loaded
+[2026-07-09 15:54:08] Session user_id: 8667
+[2026-07-09 15:54:08] is_logged_in: YES
+[2026-07-09 15:54:08] Raw input: {"vip_level":1} | Requested level: NULL
+[2026-07-09 15:54:08] BLOCKED: invalid level
+[2026-07-09 15:54:09] ============ NEW REQUEST ============
+[2026-07-09 15:54:09] METHOD: POST
+[2026-07-09 15:54:09] Handlers registered
+[2026-07-09 15:54:09] Config loaded
+[2026-07-09 15:54:09] Session user_id: 8667
+[2026-07-09 15:54:09] is_logged_in: YES
+[2026-07-09 15:54:09] Raw input: {"svip_level":-1} | Requested level: -1
+[2026-07-09 15:54:09] Fetching user 8667...
+[2026-07-09 15:54:09] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:09] Fetching tier -1...
+[2026-07-09 15:54:09] TIER NOT FOUND
+[2026-07-09 15:54:09] ============ NEW REQUEST ============
+[2026-07-09 15:54:09] METHOD: POST
+[2026-07-09 15:54:09] Handlers registered
+[2026-07-09 15:54:09] Config loaded
+[2026-07-09 15:54:09] Session user_id: 8667
+[2026-07-09 15:54:09] is_logged_in: YES
+[2026-07-09 15:54:09] Raw input: {"svip_level":1,"balance_override":99999} | Requested level: 1
+[2026-07-09 15:54:09] Fetching user 8667...
+[2026-07-09 15:54:09] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:09] Fetching tier 1...
+[2026-07-09 15:54:09] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:09] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 15:54:10] ============ NEW REQUEST ============
+[2026-07-09 15:54:10] METHOD: POST
+[2026-07-09 15:54:10] Handlers registered
+[2026-07-09 15:54:10] Config loaded
+[2026-07-09 15:54:10] Session user_id: 8667
+[2026-07-09 15:54:10] is_logged_in: YES
+[2026-07-09 15:54:10] Raw input: {"svip_level":"1 OR 1=1"} | Requested level: '1 OR 1=1'
+[2026-07-09 15:54:10] BLOCKED: invalid level
+[2026-07-09 15:54:10] ============ NEW REQUEST ============
+[2026-07-09 15:54:10] METHOD: POST
+[2026-07-09 15:54:10] Handlers registered
+[2026-07-09 15:54:10] Config loaded
+[2026-07-09 15:54:10] Session user_id: 8667
+[2026-07-09 15:54:10] is_logged_in: YES
+[2026-07-09 15:54:10] Raw input: {"svip_level":"1; UPDATE users SET svip_level=4"} | Requested level: '1; UPDATE users SET svip_level=4'
+[2026-07-09 15:54:10] BLOCKED: invalid level
+[2026-07-09 15:54:11] ============ NEW REQUEST ============
+[2026-07-09 15:54:11] METHOD: POST
+[2026-07-09 15:54:11] Handlers registered
+[2026-07-09 15:54:11] Config loaded
+[2026-07-09 15:54:11] Session user_id: 8667
+[2026-07-09 15:54:11] is_logged_in: YES
+[2026-07-09 15:54:11] Raw input: {"svip_level":1} | Requested level: 1
+[2026-07-09 15:54:11] Fetching user 8667...
+[2026-07-09 15:54:11] User: svip_level=0 total_deposited=0.00 balance=586.43
+[2026-07-09 15:54:11] Fetching tier 1...
+[2026-07-09 15:54:11] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 15:54:11] BLOCKED: insufficient balance 0 < 18
+[2026-07-09 16:28:31] ============ NEW REQUEST ============
+[2026-07-09 16:28:31] METHOD: POST
+[2026-07-09 16:28:31] Handlers registered
+[2026-07-09 16:28:31] Config loaded
+[2026-07-09 16:28:31] Session user_id: 8667
+[2026-07-09 16:28:31] is_logged_in: YES
+[2026-07-09 16:28:31] Raw input: {"svip_level":1} | Requested level: 1
+[2026-07-09 16:28:31] Fetching user 8667...
+[2026-07-09 16:28:31] User: svip_level=5 total_deposited=1122.45 balance=586.43
+[2026-07-09 16:28:31] Fetching tier 1...
+[2026-07-09 16:28:31] Tier: unlock_amount=18.00 duration=90
+[2026-07-09 16:28:31] BLOCKED: already at level
+[2026-07-09 16:28:32] ============ NEW REQUEST ============
+[2026-07-09 16:28:32] METHOD: POST
+[2026-07-09 16:28:32] Handlers registered
+[2026-07-09 16:28:32] Config loaded
+[2026-07-09 16:28:32] Session user_id: 8667
+[2026-07-09 16:28:32] is_logged_in: YES
+[2026-07-09 16:28:32] Raw input: {"svip_level":2} | Requested level: 2
+[2026-07-09 16:28:32] Fetching user 8667...
+[2026-07-09 16:28:32] User: svip_level=5 total_deposited=1122.45 balance=586.43
+[2026-07-09 16:28:32] Fetching tier 2...
+[2026-07-09 16:28:32] Tier: unlock_amount=66.00 duration=90
+[2026-07-09 16:28:32] BLOCKED: already at level
+[2026-07-09 16:28:32] ============ NEW REQUEST ============
+[2026-07-09 16:28:32] METHOD: POST
+[2026-07-09 16:28:32] Handlers registered
+[2026-07-09 16:28:32] Config loaded
+[2026-07-09 16:28:32] Session user_id: 8667
+[2026-07-09 16:28:32] is_logged_in: YES
+[2026-07-09 16:28:32] Raw input: {"svip_level":3} | Requested level: 3
+[2026-07-09 16:28:32] Fetching user 8667...
+[2026-07-09 16:28:32] User: svip_level=5 total_deposited=1122.45 balance=586.43
+[2026-07-09 16:28:32] Fetching tier 3...
+[2026-07-09 16:28:32] Tier: unlock_amount=166.00 duration=90
+[2026-07-09 16:28:32] BLOCKED: already at level
+[2026-07-09 16:28:33] ============ NEW REQUEST ============
+[2026-07-09 16:28:33] METHOD: POST
+[2026-07-09 16:28:33] Handlers registered
+[2026-07-09 16:28:33] Config loaded
+[2026-07-09 16:28:33] Session user_id: 8667
+[2026-07-09 16:28:33] is_logged_in: YES
+[2026-07-09 16:28:33] Raw input: {"svip_level":4} | Requested level: 4
+[2026-07-09 16:28:33] Fetching user 8667...
+[2026-07-09 16:28:33] User: svip_level=5 total_deposited=1122.45 balance=586.43
+[2026-07-09 16:28:33] Fetching tier 4...
+[2026-07-09 16:28:33] Tier: unlock_amount=366.00 duration=90
+[2026-07-09 16:28:33] BLOCKED: already at level
+[2026-07-10 16:13:15] ============ NEW REQUEST ============
+[2026-07-10 16:13:15] METHOD: POST
+[2026-07-10 16:13:15] Handlers registered
+[2026-07-10 16:13:15] Config loaded
+[2026-07-10 16:13:15] Session user_id: 8667
+[2026-07-10 16:13:15] is_logged_in: YES
+[2026-07-10 16:13:15] Raw input: {"level":10,"tier":10} | Requested level: NULL
+[2026-07-10 16:13:15] BLOCKED: invalid level

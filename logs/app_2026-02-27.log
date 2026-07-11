@@ -1,0 +1,806 @@
+[2026-02-27 00:12:06] [INFO] Config loaded successfully
+[2026-02-27 00:12:06] [INFO] Config loaded successfully
+[2026-02-27 00:25:25] [INFO] Config loaded successfully
+[2026-02-27 00:25:25] [INFO] Config loaded successfully
+[2026-02-27 00:25:35] [INFO] Config loaded successfully
+[2026-02-27 00:25:39] [INFO] Config loaded successfully
+[2026-02-27 00:25:41] [INFO] Config loaded successfully
+[2026-02-27 00:25:41] [INFO] Config loaded successfully
+[2026-02-27 00:25:41] [INFO] get_deposit_address: Authenticated user_id=3
+[2026-02-27 00:25:41] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 00:25:41] [INFO] get_deposit_address: Returning existing address for user 3, network TRON
+[2026-02-27 00:25:47] [INFO] Config loaded successfully
+[2026-02-27 00:25:52] [INFO] Config loaded successfully
+[2026-02-27 00:26:16] [INFO] Config loaded successfully
+[2026-02-27 00:26:33] [INFO] Config loaded successfully
+[2026-02-27 00:26:46] [INFO] Config loaded successfully
+[2026-02-27 00:26:54] [INFO] Config loaded successfully
+[2026-02-27 00:27:12] [INFO] Config loaded successfully
+[2026-02-27 00:27:25] [INFO] Config loaded successfully
+[2026-02-27 00:27:25] [INFO] Config loaded successfully
+[2026-02-27 00:27:25] [INFO] get_deposit_address: Authenticated user_id=3
+[2026-02-27 00:27:25] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 00:27:25] [INFO] get_deposit_address: Returning existing address for user 3, network TRON
+[2026-02-27 00:27:31] [INFO] Config loaded successfully
+[2026-02-27 00:27:36] [INFO] Config loaded successfully
+[2026-02-27 00:27:42] [INFO] Config loaded successfully
+[2026-02-27 00:27:51] [INFO] Config loaded successfully
+[2026-02-27 00:28:08] [INFO] Config loaded successfully
+[2026-02-27 00:28:09] [INFO] Config loaded successfully
+[2026-02-27 00:29:25] [INFO] Config loaded successfully
+[2026-02-27 00:29:41] [INFO] Config loaded successfully
+[2026-02-27 00:29:41] [ERROR] SVIP unlock error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'kkiqkkiu_dollar_tree_db.transactions' doesn't exist
+[2026-02-27 00:48:25] [INFO] Config loaded successfully
+[2026-02-27 00:50:06] [INFO] Config loaded successfully
+[2026-02-27 00:51:16] [INFO] Config loaded successfully
+[2026-02-27 00:51:25] [INFO] Config loaded successfully
+[2026-02-27 00:51:34] [INFO] Config loaded successfully
+[2026-02-27 00:51:35] [INFO] Config loaded successfully
+[2026-02-27 00:51:41] [INFO] Config loaded successfully
+[2026-02-27 00:51:42] [INFO] Config loaded successfully
+[2026-02-27 00:52:20] [INFO] Config loaded successfully
+[2026-02-27 00:56:51] [INFO] Config loaded successfully
+[2026-02-27 00:57:12] [INFO] Config loaded successfully
+[2026-02-27 00:58:33] [INFO] Config loaded successfully
+[2026-02-27 00:58:38] [INFO] Config loaded successfully
+[2026-02-27 00:59:01] [INFO] Config loaded successfully
+[2026-02-27 00:59:01] [INFO] No upline found for user 3
+[2026-02-27 00:59:01] [INFO] ✅ User 3 unlocked SVIP 3
+[2026-02-27 00:59:10] [INFO] Config loaded successfully
+[2026-02-27 00:59:30] [INFO] Config loaded successfully
+[2026-02-27 00:59:40] [INFO] Config loaded successfully
+[2026-02-27 01:02:41] [INFO] Config loaded successfully
+[2026-02-27 01:02:47] [INFO] Config loaded successfully
+[2026-02-27 01:02:58] [INFO] Config loaded successfully
+[2026-02-27 01:06:15] [INFO] Config loaded successfully
+[2026-02-27 01:06:25] [INFO] Config loaded successfully
+[2026-02-27 01:06:25] [WARNING] Admin login failed: admin
+[2026-02-27 01:06:33] [INFO] Config loaded successfully
+[2026-02-27 01:06:33] [INFO] Config loaded successfully
+[2026-02-27 01:06:57] [INFO] Config loaded successfully
+[2026-02-27 01:07:16] [INFO] Config loaded successfully
+[2026-02-27 01:07:16] [INFO] Config loaded successfully
+[2026-02-27 01:07:18] [INFO] Config loaded successfully
+[2026-02-27 01:07:18] [INFO] Config loaded successfully
+[2026-02-27 01:07:29] [INFO] Config loaded successfully
+[2026-02-27 01:11:33] [INFO] Config loaded successfully
+[2026-02-27 01:14:09] [INFO] Config loaded successfully
+[2026-02-27 01:16:21] [INFO] Config loaded successfully
+[2026-02-27 01:23:13] [INFO] Config loaded successfully
+[2026-02-27 01:27:35] [INFO] Config loaded successfully
+[2026-02-27 01:32:21] [INFO] Config loaded successfully
+[2026-02-27 01:33:00] [INFO] Config loaded successfully
+[2026-02-27 01:38:35] [INFO] Config loaded successfully
+[2026-02-27 01:40:15] [INFO] Config loaded successfully
+[2026-02-27 01:40:15] [INFO] Config loaded successfully
+[2026-02-27 01:40:24] [INFO] Config loaded successfully
+[2026-02-27 01:40:25] [INFO] Config loaded successfully
+[2026-02-27 01:43:50] [INFO] Config loaded successfully
+[2026-02-27 01:44:53] [INFO] Config loaded successfully
+[2026-02-27 01:45:41] [INFO] Config loaded successfully
+[2026-02-27 01:48:52] [INFO] Config loaded successfully
+[2026-02-27 01:49:18] [INFO] Config loaded successfully
+[2026-02-27 01:50:36] [INFO] Config loaded successfully
+[2026-02-27 01:51:03] [INFO] Config loaded successfully
+[2026-02-27 01:51:28] [INFO] Config loaded successfully
+[2026-02-27 01:53:19] [INFO] Config loaded successfully
+[2026-02-27 01:54:12] [INFO] Config loaded successfully
+[2026-02-27 01:54:24] [INFO] Config loaded successfully
+[2026-02-27 01:55:19] [INFO] Config loaded successfully
+[2026-02-27 01:56:41] [INFO] Config loaded successfully
+[2026-02-27 01:57:13] [INFO] Config loaded successfully
+[2026-02-27 01:57:19] [INFO] Config loaded successfully
+[2026-02-27 01:58:54] [INFO] Config loaded successfully
+[2026-02-27 01:59:50] [INFO] Config loaded successfully
+[2026-02-27 01:59:51] [INFO] Config loaded successfully
+[2026-02-27 01:59:54] [INFO] Config loaded successfully
+[2026-02-27 01:59:54] [INFO] Config loaded successfully
+[2026-02-27 02:01:14] [INFO] Config loaded successfully
+[2026-02-27 02:01:15] [INFO] Config loaded successfully
+[2026-02-27 02:01:24] [INFO] Config loaded successfully
+[2026-02-27 02:01:26] [INFO] Config loaded successfully
+[2026-02-27 02:01:28] [INFO] Config loaded successfully
+[2026-02-27 02:01:29] [INFO] Config loaded successfully
+[2026-02-27 02:01:30] [INFO] Config loaded successfully
+[2026-02-27 02:01:32] [INFO] Config loaded successfully
+[2026-02-27 02:01:36] [INFO] Config loaded successfully
+[2026-02-27 02:01:38] [INFO] Config loaded successfully
+[2026-02-27 02:01:39] [INFO] Config loaded successfully
+[2026-02-27 02:01:42] [INFO] Config loaded successfully
+[2026-02-27 02:01:42] [INFO] Config loaded successfully
+[2026-02-27 02:01:46] [INFO] Config loaded successfully
+[2026-02-27 02:01:49] [INFO] Config loaded successfully
+[2026-02-27 02:03:01] [INFO] Config loaded successfully
+[2026-02-27 02:03:10] [INFO] Config loaded successfully
+[2026-02-27 02:03:12] [INFO] Config loaded successfully
+[2026-02-27 02:03:20] [INFO] Config loaded successfully
+[2026-02-27 02:04:00] [INFO] Config loaded successfully
+[2026-02-27 02:04:05] [INFO] Config loaded successfully
+[2026-02-27 02:04:05] [INFO] Config loaded successfully
+[2026-02-27 02:04:07] [INFO] Config loaded successfully
+[2026-02-27 02:04:13] [INFO] Config loaded successfully
+[2026-02-27 02:04:13] [INFO] Config loaded successfully
+[2026-02-27 02:04:18] [INFO] Config loaded successfully
+[2026-02-27 02:04:32] [INFO] Config loaded successfully
+[2026-02-27 02:04:37] [INFO] Config loaded successfully
+[2026-02-27 02:07:19] [INFO] Config loaded successfully
+[2026-02-27 02:07:23] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:24] [INFO] Config loaded successfully
+[2026-02-27 02:07:39] [INFO] Config loaded successfully
+[2026-02-27 02:07:43] [INFO] Config loaded successfully
+[2026-02-27 02:09:14] [INFO] Config loaded successfully
+[2026-02-27 02:09:19] [INFO] Config loaded successfully
+[2026-02-27 02:09:31] [INFO] Config loaded successfully
+[2026-02-27 02:09:35] [INFO] Config loaded successfully
+[2026-02-27 02:09:40] [INFO] Config loaded successfully
+[2026-02-27 02:11:22] [INFO] Config loaded successfully
+[2026-02-27 02:11:29] [INFO] Config loaded successfully
+[2026-02-27 02:12:43] [INFO] Config loaded successfully
+[2026-02-27 02:12:43] [INFO] Fetching completed tasks for user 5
+[2026-02-27 02:12:43] [INFO] Found 0 completed tasks for user 5 today
+[2026-02-27 02:12:57] [INFO] Config loaded successfully
+[2026-02-27 02:12:57] [INFO] complete_task: User 5 attempting to complete task
+[2026-02-27 02:12:57] [INFO] Created new task record for user 5, date 2026-02-27
+[2026-02-27 02:12:57] [INFO] Commission paid: Level 1, Referrer 3, Amount: 0.182
+[2026-02-27 02:12:57] [INFO] ✅ Task completed: User 5, Earnings: 1.30
+[2026-02-27 02:13:00] [INFO] Config loaded successfully
+[2026-02-27 02:13:00] [INFO] Fetching completed tasks for user 5
+[2026-02-27 02:13:00] [INFO] Found 1 completed tasks for user 5 today
+[2026-02-27 02:13:00] [INFO] Task details: [{"id":"15","user_id":"5","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 07:42:57","completion_date":"2026-02-27","completed_time":"07:42 AM"}]
+[2026-02-27 02:13:17] [INFO] Config loaded successfully
+[2026-02-27 02:13:19] [INFO] Config loaded successfully
+[2026-02-27 02:14:06] [INFO] Config loaded successfully
+[2026-02-27 02:14:07] [INFO] Config loaded successfully
+[2026-02-27 02:15:20] [INFO] Config loaded successfully
+[2026-02-27 02:15:20] [INFO] Config loaded successfully
+[2026-02-27 02:15:42] [INFO] Config loaded successfully
+[2026-02-27 02:15:42] [INFO] Config loaded successfully
+[2026-02-27 02:15:45] [INFO] Config loaded successfully
+[2026-02-27 02:15:47] [INFO] Config loaded successfully
+[2026-02-27 02:15:49] [INFO] Config loaded successfully
+[2026-02-27 02:15:49] [INFO] Config loaded successfully
+[2026-02-27 02:15:51] [INFO] Config loaded successfully
+[2026-02-27 02:15:53] [INFO] Config loaded successfully
+[2026-02-27 02:15:53] [INFO] Config loaded successfully
+[2026-02-27 02:17:02] [INFO] Config loaded successfully
+[2026-02-27 02:17:03] [INFO] Config loaded successfully
+[2026-02-27 02:17:11] [INFO] Config loaded successfully
+[2026-02-27 02:23:48] [INFO] Config loaded successfully
+[2026-02-27 02:25:14] [INFO] Config loaded successfully
+[2026-02-27 02:25:24] [INFO] Config loaded successfully
+[2026-02-27 02:25:33] [INFO] Config loaded successfully
+[2026-02-27 02:26:48] [INFO] Config loaded successfully
+[2026-02-27 02:27:55] [INFO] Config loaded successfully
+[2026-02-27 02:28:03] [INFO] Config loaded successfully
+[2026-02-27 02:32:11] [INFO] Config loaded successfully
+[2026-02-27 02:32:14] [INFO] Config loaded successfully
+[2026-02-27 02:32:14] [INFO] Config loaded successfully
+[2026-02-27 02:32:15] [INFO] Config loaded successfully
+[2026-02-27 02:32:20] [INFO] Config loaded successfully
+[2026-02-27 02:32:20] [INFO] Fetching completed tasks for user 5
+[2026-02-27 02:32:20] [INFO] Found 1 completed tasks for user 5 today
+[2026-02-27 02:32:20] [INFO] Task details: [{"id":"15","user_id":"5","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 07:42:57","completion_date":"2026-02-27","completed_time":"07:42 AM"}]
+[2026-02-27 02:32:25] [INFO] Config loaded successfully
+[2026-02-27 02:32:34] [INFO] Config loaded successfully
+[2026-02-27 02:38:51] [INFO] Config loaded successfully
+[2026-02-27 02:44:08] [INFO] Config loaded successfully
+[2026-02-27 02:44:48] [INFO] Config loaded successfully
+[2026-02-27 02:44:56] [INFO] Config loaded successfully
+[2026-02-27 02:45:12] [INFO] Config loaded successfully
+[2026-02-27 02:45:28] [INFO] Config loaded successfully
+[2026-02-27 02:45:37] [INFO] Config loaded successfully
+[2026-02-27 02:45:56] [INFO] Config loaded successfully
+[2026-02-27 02:46:02] [INFO] Config loaded successfully
+[2026-02-27 02:46:19] [INFO] Config loaded successfully
+[2026-02-27 02:47:13] [INFO] Config loaded successfully
+[2026-02-27 02:47:34] [INFO] Config loaded successfully
+[2026-02-27 02:47:40] [INFO] Config loaded successfully
+[2026-02-27 02:48:14] [INFO] Config loaded successfully
+[2026-02-27 02:49:05] [INFO] Config loaded successfully
+[2026-02-27 02:49:12] [INFO] Config loaded successfully
+[2026-02-27 02:49:29] [INFO] Config loaded successfully
+[2026-02-27 02:49:33] [INFO] Config loaded successfully
+[2026-02-27 02:49:42] [INFO] Config loaded successfully
+[2026-02-27 02:49:47] [INFO] Config loaded successfully
+[2026-02-27 02:49:49] [INFO] Config loaded successfully
+[2026-02-27 02:49:54] [INFO] Config loaded successfully
+[2026-02-27 02:49:59] [INFO] Config loaded successfully
+[2026-02-27 02:50:01] [INFO] Config loaded successfully
+[2026-02-27 02:50:11] [INFO] Config loaded successfully
+[2026-02-27 02:50:11] [INFO] Config loaded successfully
+[2026-02-27 02:50:53] [INFO] Config loaded successfully
+[2026-02-27 02:50:54] [INFO] Config loaded successfully
+[2026-02-27 02:51:18] [INFO] Config loaded successfully
+[2026-02-27 02:51:21] [INFO] Config loaded successfully
+[2026-02-27 02:51:22] [INFO] Config loaded successfully
+[2026-02-27 02:52:27] [INFO] Config loaded successfully
+[2026-02-27 02:52:56] [INFO] Config loaded successfully
+[2026-02-27 02:53:04] [INFO] Config loaded successfully
+[2026-02-27 02:53:13] [INFO] Config loaded successfully
+[2026-02-27 02:53:14] [INFO] Config loaded successfully
+[2026-02-27 02:53:16] [INFO] Config loaded successfully
+[2026-02-27 02:53:19] [INFO] Config loaded successfully
+[2026-02-27 02:53:23] [INFO] Config loaded successfully
+[2026-02-27 02:53:24] [INFO] Config loaded successfully
+[2026-02-27 02:53:27] [INFO] Config loaded successfully
+[2026-02-27 02:53:33] [INFO] Config loaded successfully
+[2026-02-27 02:54:13] [INFO] Config loaded successfully
+[2026-02-27 02:54:23] [INFO] Config loaded successfully
+[2026-02-27 02:54:27] [INFO] Config loaded successfully
+[2026-02-27 02:54:30] [INFO] Config loaded successfully
+[2026-02-27 02:57:25] [INFO] Config loaded successfully
+[2026-02-27 02:57:27] [INFO] Config loaded successfully
+[2026-02-27 02:57:31] [INFO] Config loaded successfully
+[2026-02-27 02:57:34] [INFO] Config loaded successfully
+[2026-02-27 02:57:37] [INFO] Config loaded successfully
+[2026-02-27 02:57:39] [INFO] Config loaded successfully
+[2026-02-27 02:57:41] [INFO] Config loaded successfully
+[2026-02-27 02:57:43] [INFO] Config loaded successfully
+[2026-02-27 02:57:45] [INFO] Config loaded successfully
+[2026-02-27 02:57:47] [INFO] Config loaded successfully
+[2026-02-27 02:57:55] [INFO] Config loaded successfully
+[2026-02-27 02:58:07] [INFO] Config loaded successfully
+[2026-02-27 02:58:15] [INFO] Config loaded successfully
+[2026-02-27 02:58:18] [INFO] Config loaded successfully
+[2026-02-27 02:58:56] [INFO] Config loaded successfully
+[2026-02-27 02:59:11] [INFO] Config loaded successfully
+[2026-02-27 02:59:31] [INFO] Config loaded successfully
+[2026-02-27 02:59:44] [INFO] Config loaded successfully
+[2026-02-27 02:59:46] [INFO] Config loaded successfully
+[2026-02-27 02:59:47] [INFO] Config loaded successfully
+[2026-02-27 02:59:48] [INFO] Config loaded successfully
+[2026-02-27 02:59:50] [INFO] Config loaded successfully
+[2026-02-27 03:07:06] [INFO] Config loaded successfully
+[2026-02-27 03:17:31] [INFO] Config loaded successfully
+[2026-02-27 03:17:35] [INFO] Config loaded successfully
+[2026-02-27 03:17:38] [INFO] Config loaded successfully
+[2026-02-27 03:17:39] [INFO] Config loaded successfully
+[2026-02-27 03:17:42] [INFO] Config loaded successfully
+[2026-02-27 03:18:36] [INFO] Config loaded successfully
+[2026-02-27 03:19:44] [INFO] Config loaded successfully
+[2026-02-27 03:19:58] [INFO] Config loaded successfully
+[2026-02-27 03:20:05] [INFO] Config loaded successfully
+[2026-02-27 03:20:31] [INFO] Config loaded successfully
+[2026-02-27 03:20:35] [INFO] Config loaded successfully
+[2026-02-27 03:20:36] [INFO] Config loaded successfully
+[2026-02-27 03:20:55] [INFO] Config loaded successfully
+[2026-02-27 03:20:58] [INFO] Config loaded successfully
+[2026-02-27 03:21:17] [INFO] Config loaded successfully
+[2026-02-27 03:22:30] [INFO] Config loaded successfully
+[2026-02-27 03:22:33] [INFO] Config loaded successfully
+[2026-02-27 03:32:21] [INFO] Config loaded successfully
+[2026-02-27 03:32:49] [INFO] Config loaded successfully
+[2026-02-27 03:32:52] [INFO] Config loaded successfully
+[2026-02-27 03:32:53] [INFO] Config loaded successfully
+[2026-02-27 03:33:01] [INFO] Config loaded successfully
+[2026-02-27 03:33:01] [INFO] Commission paid: Level 1, Referrer 3, Amount: 0.14
+[2026-02-27 03:33:01] [INFO] ✅ User 5 unlocked SVIP 1
+[2026-02-27 03:33:03] [INFO] Config loaded successfully
+[2026-02-27 03:33:16] [INFO] Config loaded successfully
+[2026-02-27 03:33:49] [INFO] Config loaded successfully
+[2026-02-27 03:34:40] [INFO] Config loaded successfully
+[2026-02-27 03:34:40] [INFO] Commission paid: Level 1, Referrer 3, Amount: 0.28
+[2026-02-27 03:34:40] [INFO] ✅ User 5 unlocked SVIP 2
+[2026-02-27 03:34:42] [INFO] Config loaded successfully
+[2026-02-27 03:34:53] [INFO] Config loaded successfully
+[2026-02-27 03:35:28] [INFO] Config loaded successfully
+[2026-02-27 03:35:45] [INFO] Config loaded successfully
+[2026-02-27 05:14:30] [INFO] Config loaded successfully
+[2026-02-27 05:14:42] [INFO] Config loaded successfully
+[2026-02-27 05:14:42] [INFO] Config loaded successfully
+[2026-02-27 05:16:00] [INFO] Config loaded successfully
+[2026-02-27 05:16:04] [INFO] Config loaded successfully
+[2026-02-27 05:16:05] [INFO] Config loaded successfully
+[2026-02-27 05:16:05] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 05:16:05] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 05:16:05] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 05:16:10] [INFO] Config loaded successfully
+[2026-02-27 05:16:12] [INFO] Config loaded successfully
+[2026-02-27 05:16:18] [INFO] Config loaded successfully
+[2026-02-27 05:16:20] [INFO] Config loaded successfully
+[2026-02-27 05:16:23] [INFO] Config loaded successfully
+[2026-02-27 05:16:23] [INFO] complete_task: User 4 attempting to complete task
+[2026-02-27 05:16:23] [INFO] Created new task record for user 4, date 2026-02-27
+[2026-02-27 05:16:23] [INFO] No upline found for user 4
+[2026-02-27 05:16:23] [INFO] ✅ Task completed: User 4, Earnings: 1.30
+[2026-02-27 05:16:27] [INFO] Config loaded successfully
+[2026-02-27 05:16:27] [INFO] Fetching completed tasks for user 4
+[2026-02-27 05:16:27] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 05:16:27] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 05:16:29] [INFO] Config loaded successfully
+[2026-02-27 05:16:36] [INFO] Config loaded successfully
+[2026-02-27 05:16:47] [INFO] Config loaded successfully
+[2026-02-27 05:16:58] [INFO] Config loaded successfully
+[2026-02-27 05:18:38] [INFO] Config loaded successfully
+[2026-02-27 12:51:50] [INFO] Config loaded successfully
+[2026-02-27 12:51:51] [INFO] Config loaded successfully
+[2026-02-27 12:51:55] [INFO] Config loaded successfully
+[2026-02-27 12:51:55] [INFO] Config loaded successfully
+[2026-02-27 12:52:10] [INFO] Config loaded successfully
+[2026-02-27 12:52:12] [INFO] Config loaded successfully
+[2026-02-27 12:52:12] [INFO] Fetching completed tasks for user 4
+[2026-02-27 12:52:12] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 12:52:12] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 12:52:23] [INFO] Config loaded successfully
+[2026-02-27 12:52:23] [INFO] Config loaded successfully
+[2026-02-27 12:52:26] [INFO] Config loaded successfully
+[2026-02-27 12:52:30] [INFO] Config loaded successfully
+[2026-02-27 12:52:32] [INFO] Config loaded successfully
+[2026-02-27 12:52:33] [INFO] Config loaded successfully
+[2026-02-27 12:52:33] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 12:52:33] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 12:52:33] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 12:52:35] [INFO] Config loaded successfully
+[2026-02-27 12:52:35] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 12:52:35] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 12:52:35] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 12:52:43] [INFO] Config loaded successfully
+[2026-02-27 12:52:48] [INFO] Config loaded successfully
+[2026-02-27 12:52:53] [INFO] Config loaded successfully
+[2026-02-27 12:52:58] [INFO] Config loaded successfully
+[2026-02-27 12:55:46] [INFO] Config loaded successfully
+[2026-02-27 12:56:17] [INFO] Config loaded successfully
+[2026-02-27 12:57:01] [INFO] Config loaded successfully
+[2026-02-27 12:57:56] [INFO] Config loaded successfully
+[2026-02-27 12:58:50] [INFO] Config loaded successfully
+[2026-02-27 12:58:52] [INFO] Config loaded successfully
+[2026-02-27 12:58:56] [INFO] Config loaded successfully
+[2026-02-27 12:58:57] [INFO] Config loaded successfully
+[2026-02-27 12:59:03] [INFO] Config loaded successfully
+[2026-02-27 12:59:04] [INFO] Config loaded successfully
+[2026-02-27 12:59:04] [INFO] Config loaded successfully
+[2026-02-27 12:59:54] [INFO] Config loaded successfully
+[2026-02-27 12:59:59] [INFO] Config loaded successfully
+[2026-02-27 13:00:26] [INFO] Config loaded successfully
+[2026-02-27 13:00:26] [INFO] Config loaded successfully
+[2026-02-27 13:00:32] [INFO] Config loaded successfully
+[2026-02-27 13:00:32] [INFO] Config loaded successfully
+[2026-02-27 13:00:32] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 13:00:32] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 13:00:32] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 13:00:33] [INFO] Config loaded successfully
+[2026-02-27 13:00:36] [INFO] Config loaded successfully
+[2026-02-27 13:00:36] [INFO] Config loaded successfully
+[2026-02-27 13:00:36] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 13:00:36] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 13:00:36] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 13:00:39] [INFO] Config loaded successfully
+[2026-02-27 13:00:39] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 13:00:39] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 13:00:39] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 13:00:51] [INFO] Config loaded successfully
+[2026-02-27 13:00:51] [INFO] Config loaded successfully
+[2026-02-27 13:00:54] [INFO] Config loaded successfully
+[2026-02-27 13:00:59] [INFO] Config loaded successfully
+[2026-02-27 13:01:01] [INFO] Config loaded successfully
+[2026-02-27 13:01:01] [INFO] Fetching completed tasks for user 4
+[2026-02-27 13:01:01] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 13:01:01] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 13:01:01] [INFO] Config loaded successfully
+[2026-02-27 13:01:06] [INFO] Config loaded successfully
+[2026-02-27 13:01:18] [INFO] Config loaded successfully
+[2026-02-27 13:01:21] [INFO] Config loaded successfully
+[2026-02-27 13:01:23] [INFO] Config loaded successfully
+[2026-02-27 13:01:27] [INFO] Config loaded successfully
+[2026-02-27 13:01:28] [INFO] Config loaded successfully
+[2026-02-27 13:01:28] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 13:01:28] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 13:01:28] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 13:01:29] [INFO] Config loaded successfully
+[2026-02-27 13:01:29] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 13:01:29] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 13:01:29] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 13:01:34] [INFO] Config loaded successfully
+[2026-02-27 13:01:39] [INFO] Config loaded successfully
+[2026-02-27 13:01:40] [INFO] Config loaded successfully
+[2026-02-27 13:01:40] [INFO] Config loaded successfully
+[2026-02-27 13:01:40] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 13:01:40] [INFO] Callback data: {"track_id":"146172115","status":"Paying","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirming","tx_hash":"0x32e4a316585e84637b8f9cf0990ae2527afce150f014604e070d2724d8278203","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772197225}]}
+[2026-02-27 13:01:40] [INFO] Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paying, Amount: 0 USDT
+[2026-02-27 13:01:40] [INFO] Deposit for user_id: 4
+[2026-02-27 13:01:40] [INFO] Created new deposit record: 1
+[2026-02-27 13:01:44] [INFO] Config loaded successfully
+[2026-02-27 13:01:47] [INFO] Config loaded successfully
+[2026-02-27 13:01:47] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 13:01:47] [INFO] Callback data: {"track_id":"146172115","status":"Paid","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirmed","tx_hash":"0x32e4a316585e84637b8f9cf0990ae2527afce150f014604e070d2724d8278203","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772197225}]}
+[2026-02-27 13:01:47] [INFO] Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paid, Amount: 0 USDT
+[2026-02-27 13:01:47] [INFO] Deposit for user_id: 4
+[2026-02-27 13:01:47] [INFO] Updating existing deposit record: 1
+[2026-02-27 13:01:47] [INFO] WARNING: Deposit amount 0 below minimum 2
+[2026-02-27 13:02:19] [INFO] Config loaded successfully
+[2026-02-27 13:02:30] [INFO] Config loaded successfully
+[2026-02-27 13:02:33] [INFO] Config loaded successfully
+[2026-02-27 13:02:35] [INFO] Config loaded successfully
+[2026-02-27 13:02:44] [INFO] Config loaded successfully
+[2026-02-27 13:02:59] [INFO] Config loaded successfully
+[2026-02-27 13:04:03] [INFO] Config loaded successfully
+[2026-02-27 13:04:22] [INFO] Config loaded successfully
+[2026-02-27 13:04:52] [INFO] Config loaded successfully
+[2026-02-27 13:05:19] [INFO] Config loaded successfully
+[2026-02-27 13:05:34] [INFO] Config loaded successfully
+[2026-02-27 13:05:35] [INFO] Config loaded successfully
+[2026-02-27 13:05:52] [INFO] Config loaded successfully
+[2026-02-27 13:06:20] [INFO] Config loaded successfully
+[2026-02-27 13:06:39] [INFO] Config loaded successfully
+[2026-02-27 13:11:05] [INFO] Config loaded successfully
+[2026-02-27 13:12:00] [INFO] Config loaded successfully
+[2026-02-27 13:12:04] [INFO] Config loaded successfully
+[2026-02-27 13:12:08] [INFO] Config loaded successfully
+[2026-02-27 13:12:08] [INFO] Fetching completed tasks for user 4
+[2026-02-27 13:12:08] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 13:12:08] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 13:12:08] [INFO] Config loaded successfully
+[2026-02-27 13:15:26] [INFO] Config loaded successfully
+[2026-02-27 13:15:29] [INFO] Config loaded successfully
+[2026-02-27 13:15:29] [INFO] Config loaded successfully
+[2026-02-27 13:17:42] [INFO] Config loaded successfully
+[2026-02-27 13:17:42] [INFO] Config loaded successfully
+[2026-02-27 13:18:21] [INFO] Config loaded successfully
+[2026-02-27 13:18:21] [INFO] Config loaded successfully
+[2026-02-27 13:18:25] [INFO] Config loaded successfully
+[2026-02-27 13:18:28] [INFO] Config loaded successfully
+[2026-02-27 13:18:28] [INFO] Config loaded successfully
+[2026-02-27 13:18:37] [INFO] Config loaded successfully
+[2026-02-27 13:18:37] [WARNING] Admin login failed: isaiahomoruyi52@gmail.com
+[2026-02-27 13:24:01] [INFO] Config loaded successfully
+[2026-02-27 14:42:35] [INFO] Config loaded successfully
+[2026-02-27 14:42:48] [INFO] Config loaded successfully
+[2026-02-27 14:42:48] [WARNING] Admin login failed: Admin
+[2026-02-27 14:44:25] [INFO] Config loaded successfully
+[2026-02-27 14:44:25] [WARNING] Admin login failed: Admin@dollartree.com
+[2026-02-27 15:21:08] [INFO] Config loaded successfully
+[2026-02-27 15:21:31] [INFO] Config loaded successfully
+[2026-02-27 15:21:31] [WARNING] Admin login failed: admin@gmail.com
+[2026-02-27 15:22:01] [INFO] Config loaded successfully
+[2026-02-27 15:22:01] [WARNING] Admin login failed: admin@dollartree.com
+[2026-02-27 15:29:15] [INFO] Config loaded successfully
+[2026-02-27 15:29:44] [INFO] Config loaded successfully
+[2026-02-27 15:29:44] [INFO] Config loaded successfully
+[2026-02-27 15:29:57] [INFO] Config loaded successfully
+[2026-02-27 15:29:57] [INFO] Config loaded successfully
+[2026-02-27 15:30:01] [INFO] Config loaded successfully
+[2026-02-27 15:31:05] [INFO] Config loaded successfully
+[2026-02-27 15:31:13] [INFO] Config loaded successfully
+[2026-02-27 15:31:24] [INFO] Config loaded successfully
+[2026-02-27 15:31:37] [INFO] Config loaded successfully
+[2026-02-27 15:31:47] [INFO] Config loaded successfully
+[2026-02-27 15:32:02] [INFO] Config loaded successfully
+[2026-02-27 15:32:02] [INFO] Config loaded successfully
+[2026-02-27 15:32:09] [INFO] Config loaded successfully
+[2026-02-27 15:32:10] [INFO] Config loaded successfully
+[2026-02-27 15:32:10] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 15:32:10] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 15:32:10] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 15:32:11] [INFO] Config loaded successfully
+[2026-02-27 15:32:12] [INFO] Config loaded successfully
+[2026-02-27 15:32:13] [INFO] Config loaded successfully
+[2026-02-27 15:32:16] [INFO] Config loaded successfully
+[2026-02-27 15:32:19] [INFO] Config loaded successfully
+[2026-02-27 15:32:21] [INFO] Config loaded successfully
+[2026-02-27 15:34:34] [INFO] Config loaded successfully
+[2026-02-27 15:34:35] [INFO] Config loaded successfully
+[2026-02-27 15:34:51] [INFO] Config loaded successfully
+[2026-02-27 15:34:51] [INFO] Config loaded successfully
+[2026-02-27 15:34:56] [INFO] Config loaded successfully
+[2026-02-27 15:34:59] [INFO] Config loaded successfully
+[2026-02-27 15:35:06] [INFO] Config loaded successfully
+[2026-02-27 15:35:14] [INFO] Config loaded successfully
+[2026-02-27 15:35:14] [INFO] Config loaded successfully
+[2026-02-27 15:35:14] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 15:35:14] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 15:35:14] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 15:35:15] [INFO] Config loaded successfully
+[2026-02-27 15:35:15] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 15:35:15] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 15:35:15] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 15:35:50] [INFO] Config loaded successfully
+[2026-02-27 15:35:53] [INFO] Config loaded successfully
+[2026-02-27 15:35:55] [INFO] Config loaded successfully
+[2026-02-27 15:35:56] [INFO] Config loaded successfully
+[2026-02-27 15:36:19] [INFO] Config loaded successfully
+[2026-02-27 15:36:23] [INFO] Config loaded successfully
+[2026-02-27 15:36:46] [INFO] Config loaded successfully
+[2026-02-27 15:36:48] [INFO] Config loaded successfully
+[2026-02-27 15:36:51] [INFO] Config loaded successfully
+[2026-02-27 15:36:52] [INFO] Config loaded successfully
+[2026-02-27 15:36:52] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 15:36:52] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 15:36:52] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 15:36:53] [INFO] Config loaded successfully
+[2026-02-27 15:36:53] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 15:36:53] [INFO] Callback data: {"track_id":"146172115","status":"Paying","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirming","tx_hash":"0x85cf53465cc8cf1c379b27047e927cf7e585892ce799e3e28f0a7f69cdfe2013","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772206542}]}
+[2026-02-27 15:36:53] [INFO] Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paying, Amount: 0 USDT
+[2026-02-27 15:36:53] [INFO] Deposit for user_id: 4
+[2026-02-27 15:36:53] [INFO] Updating existing deposit record: 1
+[2026-02-27 15:36:53] [INFO] Config loaded successfully
+[2026-02-27 15:36:53] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 15:36:53] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 15:36:53] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 15:36:58] [INFO] Config loaded successfully
+[2026-02-27 15:37:05] [INFO] Config loaded successfully
+[2026-02-27 15:37:05] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 15:37:05] [INFO] Callback data: {"track_id":"146172115","status":"Paid","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirmed","tx_hash":"0x85cf53465cc8cf1c379b27047e927cf7e585892ce799e3e28f0a7f69cdfe2013","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772206542}]}
+[2026-02-27 15:37:05] [INFO] Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paid, Amount: 0 USDT
+[2026-02-27 15:37:05] [INFO] Deposit for user_id: 4
+[2026-02-27 15:37:05] [INFO] Updating existing deposit record: 1
+[2026-02-27 15:37:05] [INFO] WARNING: Deposit amount 0 below minimum 2
+[2026-02-27 15:38:21] [INFO] Config loaded successfully
+[2026-02-27 15:38:21] [INFO] Config loaded successfully
+[2026-02-27 15:38:31] [INFO] Config loaded successfully
+[2026-02-27 15:38:32] [INFO] Config loaded successfully
+[2026-02-27 15:38:39] [INFO] Config loaded successfully
+[2026-02-27 15:38:41] [INFO] Config loaded successfully
+[2026-02-27 15:38:41] [INFO] get_deposit_address: Authenticated user_id=3
+[2026-02-27 15:38:41] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 15:38:41] [INFO] get_deposit_address: Returning existing address for user 3, network TRON
+[2026-02-27 15:38:46] [INFO] Config loaded successfully
+[2026-02-27 15:38:51] [INFO] Config loaded successfully
+[2026-02-27 15:38:56] [INFO] Config loaded successfully
+[2026-02-27 15:39:01] [INFO] Config loaded successfully
+[2026-02-27 15:39:06] [INFO] Config loaded successfully
+[2026-02-27 15:39:11] [INFO] Config loaded successfully
+[2026-02-27 15:39:16] [INFO] Config loaded successfully
+[2026-02-27 15:39:22] [INFO] Config loaded successfully
+[2026-02-27 15:39:28] [INFO] Config loaded successfully
+[2026-02-27 15:39:32] [INFO] Config loaded successfully
+[2026-02-27 15:39:37] [INFO] Config loaded successfully
+[2026-02-27 15:39:42] [INFO] Config loaded successfully
+[2026-02-27 15:39:47] [INFO] Config loaded successfully
+[2026-02-27 15:39:52] [INFO] Config loaded successfully
+[2026-02-27 15:39:57] [INFO] Config loaded successfully
+[2026-02-27 15:40:03] [INFO] Config loaded successfully
+[2026-02-27 15:40:07] [INFO] Config loaded successfully
+[2026-02-27 15:40:12] [INFO] Config loaded successfully
+[2026-02-27 15:40:17] [INFO] Config loaded successfully
+[2026-02-27 15:40:22] [INFO] Config loaded successfully
+[2026-02-27 15:40:26] [INFO] Config loaded successfully
+[2026-02-27 15:40:32] [INFO] Config loaded successfully
+[2026-02-27 15:40:37] [INFO] Config loaded successfully
+[2026-02-27 15:40:42] [INFO] Config loaded successfully
+[2026-02-27 15:40:50] [INFO] Config loaded successfully
+[2026-02-27 15:40:52] [INFO] Config loaded successfully
+[2026-02-27 15:40:57] [INFO] Config loaded successfully
+[2026-02-27 15:41:02] [INFO] Config loaded successfully
+[2026-02-27 15:41:07] [INFO] Config loaded successfully
+[2026-02-27 15:41:12] [INFO] Config loaded successfully
+[2026-02-27 15:41:17] [INFO] Config loaded successfully
+[2026-02-27 15:41:22] [INFO] Config loaded successfully
+[2026-02-27 15:41:30] [INFO] Config loaded successfully
+[2026-02-27 15:42:26] [INFO] Config loaded successfully
+[2026-02-27 15:43:26] [INFO] Config loaded successfully
+[2026-02-27 15:44:26] [INFO] Config loaded successfully
+[2026-02-27 15:44:44] [INFO] Config loaded successfully
+[2026-02-27 15:44:46] [INFO] Config loaded successfully
+[2026-02-27 15:45:51] [INFO] Config loaded successfully
+[2026-02-27 15:46:26] [INFO] Config loaded successfully
+[2026-02-27 15:47:26] [INFO] Config loaded successfully
+[2026-02-27 15:48:27] [INFO] Config loaded successfully
+[2026-02-27 15:49:27] [INFO] Config loaded successfully
+[2026-02-27 15:50:30] [INFO] Config loaded successfully
+[2026-02-27 15:52:04] [INFO] Config loaded successfully
+[2026-02-27 15:53:27] [INFO] Config loaded successfully
+[2026-02-27 15:54:01] [INFO] Config loaded successfully
+[2026-02-27 15:54:43] [INFO] Config loaded successfully
+[2026-02-27 15:55:31] [INFO] Config loaded successfully
+[2026-02-27 16:00:36] [INFO] Config loaded successfully
+[2026-02-27 16:02:52] [INFO] Config loaded successfully
+[2026-02-27 16:04:02] [INFO] Config loaded successfully
+[2026-02-27 16:04:48] [INFO] Config loaded successfully
+[2026-02-27 16:05:31] [INFO] Config loaded successfully
+[2026-02-27 16:43:49] [INFO] Config loaded successfully
+[2026-02-27 16:43:49] [INFO] Config loaded successfully
+[2026-02-27 16:43:54] [INFO] Config loaded successfully
+[2026-02-27 16:43:55] [INFO] Config loaded successfully
+[2026-02-27 16:44:04] [INFO] Config loaded successfully
+[2026-02-27 16:44:05] [INFO] Config loaded successfully
+[2026-02-27 16:44:05] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 16:44:05] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 16:44:05] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 16:44:06] [INFO] Config loaded successfully
+[2026-02-27 16:44:06] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 16:44:06] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 16:44:06] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 16:46:08] [INFO] Config loaded successfully
+[2026-02-27 16:46:11] [INFO] Config loaded successfully
+[2026-02-27 16:46:12] [INFO] Config loaded successfully
+[2026-02-27 16:46:17] [INFO] Config loaded successfully
+[2026-02-27 16:46:18] [INFO] Config loaded successfully
+[2026-02-27 16:46:24] [INFO] Config loaded successfully
+[2026-02-27 16:46:24] [INFO] Config loaded successfully
+[2026-02-27 16:46:24] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 16:46:24] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 16:46:24] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 16:46:30] [INFO] Config loaded successfully
+[2026-02-27 16:46:35] [INFO] Config loaded successfully
+[2026-02-27 16:46:40] [INFO] Config loaded successfully
+[2026-02-27 16:46:44] [INFO] Config loaded successfully
+[2026-02-27 16:46:48] [INFO] Config loaded successfully
+[2026-02-27 16:46:52] [INFO] Config loaded successfully
+[2026-02-27 16:46:56] [INFO] Config loaded successfully
+[2026-02-27 16:46:57] [INFO] Config loaded successfully
+[2026-02-27 16:46:59] [INFO] Config loaded successfully
+[2026-02-27 16:47:00] [INFO] Config loaded successfully
+[2026-02-27 16:47:00] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 16:47:00] [INFO] Callback data: {"track_id":"146172115","status":"Paying","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":2.94,"sent_value":3,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirming","tx_hash":"0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c","sent_amount":3,"sent_value":3,"received_amount":2.94,"value":2.94,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772210728}]}
+[2026-02-27 16:47:00] [INFO] Top-level — Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paying
+[2026-02-27 16:47:00] [INFO] Found TX in txs[] — Hash: 0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c, Amount: 2.94, Network: Binance Smart Chain, Address: 0xB07fA669E8D7F7C911D076B9a837e3845772b9fC
+[2026-02-27 16:47:00] [INFO] Extracted — Track: 146172115, Status: Paying, Amount: 2.94 USDT, Tx: 0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c, Address: 0xB07fA669E8D7F7C911D076B9a837e3845772b9fC, Network: Binance Smart Chain
+[2026-02-27 16:47:00] [INFO] Found deposit address by track_id: 146172115
+[2026-02-27 16:47:00] [INFO] Deposit for user_id: 4
+[2026-02-27 16:47:00] [INFO] Updating existing deposit record: 1
+[2026-02-27 16:47:03] [INFO] Config loaded successfully
+[2026-02-27 16:47:03] [INFO] Fetching completed tasks for user 4
+[2026-02-27 16:47:03] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 16:47:03] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 16:47:03] [INFO] Config loaded successfully
+[2026-02-27 16:47:07] [INFO] Config loaded successfully
+[2026-02-27 16:47:07] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-02-27 16:47:07] [INFO] Callback data: {"track_id":"146172115","status":"Paid","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":2.94,"sent_value":3,"order_id":"USER_4_BSC_1771782708","email":"silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 4 - USDT on BSC","date":1771782708,"txs":[{"status":"confirmed","tx_hash":"0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c","sent_amount":3,"sent_value":3,"received_amount":2.94,"value":2.94,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0x6a905d34447fc15006f497aad59785212c635d84","address":"0xB07fA669E8D7F7C911D076B9a837e3845772b9fC","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1772210728}]}
+[2026-02-27 16:47:07] [INFO] Top-level — Track ID: 146172115, Order ID: USER_4_BSC_1771782708, Status: Paid
+[2026-02-27 16:47:07] [INFO] Found TX in txs[] — Hash: 0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c, Amount: 2.94, Network: Binance Smart Chain, Address: 0xB07fA669E8D7F7C911D076B9a837e3845772b9fC
+[2026-02-27 16:47:07] [INFO] Extracted — Track: 146172115, Status: Paid, Amount: 2.94 USDT, Tx: 0xe71bc6d0c35a9f40bd69d78c8f3795c085e5c67c42670c3916ab69d5c45c367c, Address: 0xB07fA669E8D7F7C911D076B9a837e3845772b9fC, Network: Binance Smart Chain
+[2026-02-27 16:47:07] [INFO] Found deposit address by track_id: 146172115
+[2026-02-27 16:47:07] [INFO] Deposit for user_id: 4
+[2026-02-27 16:47:07] [INFO] Updating existing deposit record: 1
+[2026-02-27 16:47:07] [INFO] Processing completed deposit: 1, Amount: 2.94
+[2026-02-27 16:47:07] [INFO] Added 2.94 to user 4 balance
+[2026-02-27 16:47:07] [INFO] SVIP level upgraded: 0 → 2
+[2026-02-27 16:47:07] [INFO] No upline found for user 4
+[2026-02-27 16:47:07] [INFO] ✅ DEPOSIT PROCESSED SUCCESSFULLY — User: 4, Amount: 2.94, New Balance: 12.04
+[2026-02-27 16:47:41] [INFO] Config loaded successfully
+[2026-02-27 16:53:36] [INFO] Config loaded successfully
+[2026-02-27 16:53:36] [INFO] Fetching completed tasks for user 4
+[2026-02-27 16:53:36] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 16:53:36] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 16:53:36] [INFO] Config loaded successfully
+[2026-02-27 16:53:44] [INFO] Config loaded successfully
+[2026-02-27 16:53:47] [INFO] Config loaded successfully
+[2026-02-27 16:53:47] [INFO] Fetching completed tasks for user 4
+[2026-02-27 16:53:47] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 16:53:47] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 16:53:47] [INFO] Config loaded successfully
+[2026-02-27 16:53:52] [INFO] Config loaded successfully
+[2026-02-27 16:54:19] [INFO] Config loaded successfully
+[2026-02-27 16:54:24] [INFO] Config loaded successfully
+[2026-02-27 16:54:27] [INFO] Config loaded successfully
+[2026-02-27 16:54:29] [INFO] Config loaded successfully
+[2026-02-27 16:54:37] [INFO] Config loaded successfully
+[2026-02-27 16:54:54] [INFO] Config loaded successfully
+[2026-02-27 16:54:54] [INFO] No upline found for user 4
+[2026-02-27 16:54:54] [INFO] ✅ User 4 unlocked SVIP 3
+[2026-02-27 16:54:56] [INFO] Config loaded successfully
+[2026-02-27 16:55:01] [INFO] Config loaded successfully
+[2026-02-27 16:55:04] [INFO] Config loaded successfully
+[2026-02-27 16:55:06] [INFO] Config loaded successfully
+[2026-02-27 17:20:19] [INFO] Config loaded successfully
+[2026-02-27 17:20:24] [INFO] Config loaded successfully
+[2026-02-27 17:20:24] [INFO] Config loaded successfully
+[2026-02-27 17:20:24] [INFO] Fetching completed tasks for user 4
+[2026-02-27 17:20:24] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 17:20:24] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 18:01:06] [INFO] Config loaded successfully
+[2026-02-27 18:01:06] [INFO] Config loaded successfully
+[2026-02-27 18:01:23] [INFO] Config loaded successfully
+[2026-02-27 18:01:29] [INFO] Config loaded successfully
+[2026-02-27 18:01:29] [INFO] Config loaded successfully
+[2026-02-27 18:02:01] [INFO] Config loaded successfully
+[2026-02-27 18:02:04] [INFO] Config loaded successfully
+[2026-02-27 18:10:41] [INFO] Config loaded successfully
+[2026-02-27 18:10:41] [INFO] Config loaded successfully
+[2026-02-27 18:21:40] [INFO] Config loaded successfully
+[2026-02-27 18:21:41] [INFO] Config loaded successfully
+[2026-02-27 18:21:46] [INFO] Config loaded successfully
+[2026-02-27 18:21:46] [INFO] Config loaded successfully
+[2026-02-27 18:21:52] [INFO] Config loaded successfully
+[2026-02-27 18:21:54] [INFO] Config loaded successfully
+[2026-02-27 18:21:58] [INFO] Config loaded successfully
+[2026-02-27 18:22:02] [INFO] Config loaded successfully
+[2026-02-27 18:22:29] [INFO] Config loaded successfully
+[2026-02-27 18:23:29] [INFO] Config loaded successfully
+[2026-02-27 18:23:42] [INFO] Config loaded successfully
+[2026-02-27 18:24:30] [INFO] Config loaded successfully
+[2026-02-27 18:24:32] [INFO] Config loaded successfully
+[2026-02-27 18:24:32] [INFO] Config loaded successfully
+[2026-02-27 18:24:32] [INFO] Fetching completed tasks for user 4
+[2026-02-27 18:24:32] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 18:24:32] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 18:25:20] [INFO] Config loaded successfully
+[2026-02-27 18:31:52] [INFO] Config loaded successfully
+[2026-02-27 18:31:52] [INFO] Config loaded successfully
+[2026-02-27 18:32:25] [INFO] Config loaded successfully
+[2026-02-27 18:32:25] [INFO] Config loaded successfully
+[2026-02-27 18:32:31] [INFO] Config loaded successfully
+[2026-02-27 18:32:31] [INFO] Config loaded successfully
+[2026-02-27 18:33:08] [INFO] Config loaded successfully
+[2026-02-27 18:36:07] [INFO] Config loaded successfully
+[2026-02-27 18:36:19] [INFO] Config loaded successfully
+[2026-02-27 18:39:48] [INFO] Config loaded successfully
+[2026-02-27 18:40:41] [INFO] Config loaded successfully
+[2026-02-27 18:40:46] [INFO] Config loaded successfully
+[2026-02-27 18:43:57] [INFO] Config loaded successfully
+[2026-02-27 18:49:56] [INFO] Config loaded successfully
+[2026-02-27 18:51:17] [INFO] Config loaded successfully
+[2026-02-27 18:51:23] [INFO] Config loaded successfully
+[2026-02-27 18:54:46] [INFO] Config loaded successfully
+[2026-02-27 18:56:55] [INFO] Config loaded successfully
+[2026-02-27 18:57:33] [INFO] Config loaded successfully
+[2026-02-27 19:09:55] [INFO] Config loaded successfully
+[2026-02-27 19:09:55] [INFO] Config loaded successfully
+[2026-02-27 19:10:00] [INFO] Config loaded successfully
+[2026-02-27 19:10:13] [INFO] Config loaded successfully
+[2026-02-27 19:10:24] [INFO] Config loaded successfully
+[2026-02-27 19:10:35] [INFO] Config loaded successfully
+[2026-02-27 19:13:25] [INFO] Config loaded successfully
+[2026-02-27 19:13:29] [INFO] Config loaded successfully
+[2026-02-27 19:16:42] [INFO] Config loaded successfully
+[2026-02-27 19:22:36] [INFO] Config loaded successfully
+[2026-02-27 19:39:48] [INFO] Config loaded successfully
+[2026-02-27 19:39:49] [INFO] Config loaded successfully
+[2026-02-27 19:39:54] [INFO] Config loaded successfully
+[2026-02-27 19:39:54] [INFO] Config loaded successfully
+[2026-02-27 19:39:59] [INFO] Config loaded successfully
+[2026-02-27 20:02:13] [INFO] Config loaded successfully
+[2026-02-27 20:13:31] [INFO] Config loaded successfully
+[2026-02-27 20:13:34] [INFO] Config loaded successfully
+[2026-02-27 20:13:36] [INFO] Config loaded successfully
+[2026-02-27 20:13:36] [INFO] Config loaded successfully
+[2026-02-27 20:13:36] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 20:13:36] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 20:13:36] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 20:13:38] [INFO] Config loaded successfully
+[2026-02-27 20:13:38] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 20:13:38] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-27 20:13:38] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-27 20:13:43] [INFO] Config loaded successfully
+[2026-02-27 20:13:45] [INFO] Config loaded successfully
+[2026-02-27 20:13:46] [INFO] Config loaded successfully
+[2026-02-27 20:15:20] [INFO] Config loaded successfully
+[2026-02-27 20:15:22] [INFO] Config loaded successfully
+[2026-02-27 20:15:24] [INFO] Config loaded successfully
+[2026-02-27 20:15:24] [INFO] Config loaded successfully
+[2026-02-27 20:15:32] [INFO] Config loaded successfully
+[2026-02-27 20:15:35] [INFO] Config loaded successfully
+[2026-02-27 20:15:42] [INFO] Config loaded successfully
+[2026-02-27 20:15:42] [INFO] Config loaded successfully
+[2026-02-27 20:15:42] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-27 20:15:42] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-27 20:15:42] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-27 20:17:02] [INFO] Config loaded successfully
+[2026-02-27 20:19:28] [INFO] Config loaded successfully
+[2026-02-27 20:19:33] [INFO] Config loaded successfully
+[2026-02-27 20:19:38] [INFO] Config loaded successfully
+[2026-02-27 20:19:38] [INFO] Config loaded successfully
+[2026-02-27 20:19:48] [INFO] Config loaded successfully
+[2026-02-27 20:19:48] [INFO] Config loaded successfully
+[2026-02-27 20:20:54] [INFO] Config loaded successfully
+[2026-02-27 20:20:57] [INFO] Config loaded successfully
+[2026-02-27 20:20:57] [INFO] Fetching completed tasks for user 4
+[2026-02-27 20:20:57] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 20:20:57] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 20:21:03] [INFO] Config loaded successfully
+[2026-02-27 20:21:04] [INFO] Config loaded successfully
+[2026-02-27 20:21:04] [INFO] Fetching completed tasks for user 4
+[2026-02-27 20:21:04] [INFO] Found 6 completed tasks for user 4 today
+[2026-02-27 20:21:04] [INFO] Task details: [{"id":"16","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-27 10:46:23","completion_date":"2026-02-27","completed_time":"10:46 AM"},{"id":"14","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-26 07:41:35","completion_date":"2026-02-26","completed_time":"07:41 AM"},{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-27 20:21:04] [INFO] Config loaded successfully
+[2026-02-27 20:21:48] [INFO] Config loaded successfully
+[2026-02-27 20:22:00] [INFO] Config loaded successfully
+[2026-02-27 20:22:00] [INFO] Config loaded successfully
+[2026-02-27 20:54:53] [INFO] Config loaded successfully
+[2026-02-27 20:54:53] [INFO] Config loaded successfully
+[2026-02-27 20:54:54] [INFO] Config loaded successfully
+[2026-02-27 20:54:54] [INFO] Config loaded successfully
+[2026-02-27 20:55:01] [INFO] Config loaded successfully
+[2026-02-27 20:55:01] [INFO] Config loaded successfully
+[2026-02-27 20:55:05] [INFO] Config loaded successfully
+[2026-02-27 20:55:14] [INFO] Config loaded successfully
+[2026-02-27 20:55:36] [INFO] Config loaded successfully

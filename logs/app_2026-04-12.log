@@ -1,0 +1,702 @@
+[2026-04-12 00:07:15] [INFO] Config loaded successfully
+[2026-04-12 00:07:16] [INFO] Config loaded successfully
+[2026-04-12 00:07:16] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 00:07:16] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 00:07:16] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 00:07:17] [INFO] Config loaded successfully
+[2026-04-12 00:07:18] [INFO] Config loaded successfully
+[2026-04-12 00:07:18] [INFO] Config loaded successfully
+[2026-04-12 00:07:20] [INFO] Config loaded successfully
+[2026-04-12 00:07:39] [INFO] Config loaded successfully
+[2026-04-12 00:41:57] [INFO] Config loaded successfully
+[2026-04-12 00:43:24] [INFO] Config loaded successfully
+[2026-04-12 01:13:10] [INFO] Config loaded successfully
+[2026-04-12 01:58:28] [INFO] Config loaded successfully
+[2026-04-12 02:04:16] [INFO] Config loaded successfully
+[2026-04-12 02:31:42] [INFO] Config loaded successfully
+[2026-04-12 02:31:42] [INFO] Config loaded successfully
+[2026-04-12 02:31:46] [INFO] Config loaded successfully
+[2026-04-12 02:31:52] [INFO] Config loaded successfully
+[2026-04-12 02:31:53] [INFO] Config loaded successfully
+[2026-04-12 02:31:53] [INFO] Config loaded successfully
+[2026-04-12 03:27:36] [INFO] Config loaded successfully
+[2026-04-12 04:22:45] [INFO] Config loaded successfully
+[2026-04-12 05:06:42] [INFO] Config loaded successfully
+[2026-04-12 05:20:01] [INFO] Config loaded successfully
+[2026-04-12 05:20:05] [INFO] Config loaded successfully
+[2026-04-12 05:20:06] [INFO] Config loaded successfully
+[2026-04-12 05:20:39] [INFO] Config loaded successfully
+[2026-04-12 05:20:40] [INFO] Config loaded successfully
+[2026-04-12 05:20:57] [INFO] Config loaded successfully
+[2026-04-12 05:21:02] [INFO] Config loaded successfully
+[2026-04-12 05:21:03] [INFO] Config loaded successfully
+[2026-04-12 05:21:09] [INFO] Config loaded successfully
+[2026-04-12 05:21:09] [INFO] Config loaded successfully
+[2026-04-12 05:21:10] [INFO] Config loaded successfully
+[2026-04-12 05:21:11] [INFO] Config loaded successfully
+[2026-04-12 05:21:42] [INFO] Config loaded successfully
+[2026-04-12 05:21:43] [INFO] Config loaded successfully
+[2026-04-12 05:21:46] [INFO] Config loaded successfully
+[2026-04-12 05:21:47] [INFO] Config loaded successfully
+[2026-04-12 05:26:08] [INFO] Config loaded successfully
+[2026-04-12 06:05:44] [INFO] Config loaded successfully
+[2026-04-12 06:07:12] [INFO] Config loaded successfully
+[2026-04-12 06:07:35] [INFO] Config loaded successfully
+[2026-04-12 06:25:20] [INFO] Config loaded successfully
+[2026-04-12 06:26:17] [INFO] Config loaded successfully
+[2026-04-12 06:28:02] [INFO] Config loaded successfully
+[2026-04-12 07:02:23] [INFO] Config loaded successfully
+[2026-04-12 07:04:18] [INFO] Config loaded successfully
+[2026-04-12 07:23:13] [INFO] Config loaded successfully
+[2026-04-12 07:37:45] [INFO] Config loaded successfully
+[2026-04-12 07:38:03] [INFO] Config loaded successfully
+[2026-04-12 08:13:04] [INFO] Config loaded successfully
+[2026-04-12 09:04:07] [INFO] Config loaded successfully
+[2026-04-12 09:04:07] [INFO] Config loaded successfully
+[2026-04-12 09:04:17] [INFO] Config loaded successfully
+[2026-04-12 09:04:30] [INFO] Config loaded successfully
+[2026-04-12 09:04:37] [INFO] Config loaded successfully
+[2026-04-12 09:04:37] [INFO] Config loaded successfully
+[2026-04-12 09:04:42] [INFO] Config loaded successfully
+[2026-04-12 09:04:42] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 09:04:42] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 09:04:42] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 09:04:42] [INFO] Config loaded successfully
+[2026-04-12 09:04:57] [INFO] Config loaded successfully
+[2026-04-12 09:05:03] [INFO] Config loaded successfully
+[2026-04-12 09:05:03] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 09:05:03] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 09:05:03] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 09:05:04] [INFO] Config loaded successfully
+[2026-04-12 09:05:13] [INFO] Config loaded successfully
+[2026-04-12 09:05:18] [INFO] Config loaded successfully
+[2026-04-12 09:05:18] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 09:05:18] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 09:05:18] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 09:05:18] [INFO] Config loaded successfully
+[2026-04-12 09:05:19] [INFO] Config loaded successfully
+[2026-04-12 09:05:36] [INFO] Config loaded successfully
+[2026-04-12 09:05:38] [INFO] Config loaded successfully
+[2026-04-12 09:05:39] [INFO] Config loaded successfully
+[2026-04-12 09:05:44] [INFO] Config loaded successfully
+[2026-04-12 09:05:46] [INFO] Config loaded successfully
+[2026-04-12 09:05:47] [INFO] Config loaded successfully
+[2026-04-12 09:05:47] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 09:05:47] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 09:05:47] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 09:05:48] [INFO] Config loaded successfully
+[2026-04-12 09:05:51] [INFO] Config loaded successfully
+[2026-04-12 09:06:01] [INFO] Config loaded successfully
+[2026-04-12 09:06:02] [INFO] Config loaded successfully
+[2026-04-12 09:06:02] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 09:06:02] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 09:06:02] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 09:06:03] [INFO] Config loaded successfully
+[2026-04-12 11:21:55] [INFO] Config loaded successfully
+[2026-04-12 11:24:04] [INFO] Config loaded successfully
+[2026-04-12 11:51:03] [INFO] Config loaded successfully
+[2026-04-12 11:53:27] [INFO] Config loaded successfully
+[2026-04-12 12:02:59] [INFO] Config loaded successfully
+[2026-04-12 12:03:15] [INFO] Config loaded successfully
+[2026-04-12 12:13:44] [INFO] Config loaded successfully
+[2026-04-12 12:41:20] [INFO] Config loaded successfully
+[2026-04-12 13:37:08] [INFO] Config loaded successfully
+[2026-04-12 13:41:15] [INFO] Config loaded successfully
+[2026-04-12 14:00:18] [INFO] Config loaded successfully
+[2026-04-12 14:09:48] [INFO] Config loaded successfully
+[2026-04-12 14:28:23] [INFO] Config loaded successfully
+[2026-04-12 14:30:49] [INFO] Config loaded successfully
+[2026-04-12 14:35:42] [INFO] Config loaded successfully
+[2026-04-12 15:05:11] [INFO] Config loaded successfully
+[2026-04-12 15:09:44] [INFO] Config loaded successfully
+[2026-04-12 15:09:46] [INFO] Config loaded successfully
+[2026-04-12 15:09:53] [INFO] Config loaded successfully
+[2026-04-12 15:09:59] [INFO] Config loaded successfully
+[2026-04-12 15:10:03] [INFO] Config loaded successfully
+[2026-04-12 15:10:04] [INFO] Config loaded successfully
+[2026-04-12 15:10:08] [INFO] Config loaded successfully
+[2026-04-12 15:10:08] [INFO] Config loaded successfully
+[2026-04-12 15:10:16] [INFO] Config loaded successfully
+[2026-04-12 15:10:16] [INFO] Config loaded successfully
+[2026-04-12 15:57:55] [INFO] Config loaded successfully
+[2026-04-12 15:57:56] [INFO] Config loaded successfully
+[2026-04-12 15:58:02] [INFO] Config loaded successfully
+[2026-04-12 15:58:03] [INFO] Config loaded successfully
+[2026-04-12 15:58:08] [INFO] Config loaded successfully
+[2026-04-12 15:58:08] [INFO] Config loaded successfully
+[2026-04-12 15:58:09] [INFO] Config loaded successfully
+[2026-04-12 15:58:09] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 15:58:09] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 15:58:09] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 15:58:10] [INFO] Config loaded successfully
+[2026-04-12 15:58:18] [INFO] Config loaded successfully
+[2026-04-12 15:58:30] [INFO] Config loaded successfully
+[2026-04-12 15:58:32] [INFO] Config loaded successfully
+[2026-04-12 15:58:33] [INFO] Config loaded successfully
+[2026-04-12 15:58:33] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 15:58:33] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 15:58:33] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 15:58:34] [INFO] Config loaded successfully
+[2026-04-12 15:58:59] [INFO] Config loaded successfully
+[2026-04-12 15:59:01] [INFO] Config loaded successfully
+[2026-04-12 15:59:02] [INFO] Config loaded successfully
+[2026-04-12 15:59:02] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 15:59:02] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 15:59:02] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 15:59:03] [INFO] Config loaded successfully
+[2026-04-12 15:59:16] [INFO] Config loaded successfully
+[2026-04-12 15:59:17] [INFO] Config loaded successfully
+[2026-04-12 15:59:17] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 15:59:17] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 15:59:17] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 15:59:18] [INFO] Config loaded successfully
+[2026-04-12 16:17:09] [INFO] Config loaded successfully
+[2026-04-12 16:17:09] [INFO] Config loaded successfully
+[2026-04-12 16:17:19] [INFO] Config loaded successfully
+[2026-04-12 16:17:19] [INFO] Config loaded successfully
+[2026-04-12 16:17:22] [INFO] Config loaded successfully
+[2026-04-12 16:17:22] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:17:22] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:17:22] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:17:23] [INFO] Config loaded successfully
+[2026-04-12 16:17:23] [INFO] Config loaded successfully
+[2026-04-12 16:19:19] [INFO] Config loaded successfully
+[2026-04-12 16:20:48] [INFO] Config loaded successfully
+[2026-04-12 16:25:23] [INFO] Config loaded successfully
+[2026-04-12 16:25:27] [INFO] Config loaded successfully
+[2026-04-12 16:26:51] [INFO] Config loaded successfully
+[2026-04-12 16:26:52] [INFO] Config loaded successfully
+[2026-04-12 16:26:52] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:26:52] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:26:52] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:26:52] [INFO] Config loaded successfully
+[2026-04-12 16:30:09] [INFO] Config loaded successfully
+[2026-04-12 16:30:20] [INFO] Config loaded successfully
+[2026-04-12 16:30:20] [INFO] ✅ Telegram reward claimed: User 1235, +3.2 USDT
+[2026-04-12 16:31:42] [INFO] Config loaded successfully
+[2026-04-12 16:31:43] [INFO] Config loaded successfully
+[2026-04-12 16:31:43] [INFO] Config loaded successfully
+[2026-04-12 16:32:49] [INFO] Config loaded successfully
+[2026-04-12 16:34:33] [INFO] Config loaded successfully
+[2026-04-12 16:34:59] [INFO] Config loaded successfully
+[2026-04-12 16:35:10] [INFO] Config loaded successfully
+[2026-04-12 16:35:18] [INFO] Config loaded successfully
+[2026-04-12 16:35:19] [INFO] Config loaded successfully
+[2026-04-12 16:35:19] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:35:19] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:35:19] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:35:19] [INFO] Config loaded successfully
+[2026-04-12 16:35:20] [INFO] Config loaded successfully
+[2026-04-12 16:35:27] [INFO] Config loaded successfully
+[2026-04-12 16:35:27] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:35:27] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:35:27] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:35:31] [INFO] Config loaded successfully
+[2026-04-12 16:35:32] [INFO] Config loaded successfully
+[2026-04-12 16:35:32] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:35:32] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:35:32] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:35:33] [INFO] Config loaded successfully
+[2026-04-12 16:35:33] [INFO] Config loaded successfully
+[2026-04-12 16:35:34] [INFO] Config loaded successfully
+[2026-04-12 16:35:35] [INFO] Config loaded successfully
+[2026-04-12 16:35:36] [INFO] Config loaded successfully
+[2026-04-12 16:35:42] [INFO] Config loaded successfully
+[2026-04-12 16:35:44] [INFO] Config loaded successfully
+[2026-04-12 16:35:45] [INFO] Config loaded successfully
+[2026-04-12 16:35:45] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:35:45] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:35:45] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:35:46] [INFO] Config loaded successfully
+[2026-04-12 16:35:52] [INFO] Config loaded successfully
+[2026-04-12 16:36:01] [INFO] Config loaded successfully
+[2026-04-12 16:36:04] [INFO] Config loaded successfully
+[2026-04-12 16:36:05] [INFO] Config loaded successfully
+[2026-04-12 16:36:11] [INFO] Config loaded successfully
+[2026-04-12 16:36:15] [INFO] Config loaded successfully
+[2026-04-12 16:36:20] [INFO] Config loaded successfully
+[2026-04-12 16:36:21] [INFO] Config loaded successfully
+[2026-04-12 16:36:21] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:36:21] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:36:21] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:36:22] [INFO] Config loaded successfully
+[2026-04-12 16:37:08] [INFO] Config loaded successfully
+[2026-04-12 16:37:11] [INFO] Config loaded successfully
+[2026-04-12 16:39:14] [INFO] Config loaded successfully
+[2026-04-12 16:39:15] [INFO] Config loaded successfully
+[2026-04-12 16:39:15] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:39:15] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:39:15] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:39:15] [INFO] Config loaded successfully
+[2026-04-12 16:39:23] [INFO] Config loaded successfully
+[2026-04-12 16:39:26] [INFO] Config loaded successfully
+[2026-04-12 16:39:26] [INFO] Config loaded successfully
+[2026-04-12 16:39:35] [INFO] Config loaded successfully
+[2026-04-12 16:41:13] [INFO] Config loaded successfully
+[2026-04-12 16:41:28] [INFO] Config loaded successfully
+[2026-04-12 16:41:33] [INFO] Config loaded successfully
+[2026-04-12 16:41:33] [INFO] Config loaded successfully
+[2026-04-12 16:41:35] [INFO] Config loaded successfully
+[2026-04-12 16:41:37] [INFO] Config loaded successfully
+[2026-04-12 16:41:39] [INFO] Config loaded successfully
+[2026-04-12 16:41:39] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:41:39] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:41:39] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:41:39] [INFO] Config loaded successfully
+[2026-04-12 16:41:42] [INFO] Config loaded successfully
+[2026-04-12 16:43:25] [INFO] Config loaded successfully
+[2026-04-12 16:43:26] [INFO] Config loaded successfully
+[2026-04-12 16:43:26] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:43:26] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:43:26] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:43:27] [INFO] Config loaded successfully
+[2026-04-12 16:48:31] [INFO] Config loaded successfully
+[2026-04-12 16:48:31] [INFO] Config loaded successfully
+[2026-04-12 16:48:37] [INFO] Config loaded successfully
+[2026-04-12 16:48:37] [INFO] Config loaded successfully
+[2026-04-12 16:48:38] [INFO] Config loaded successfully
+[2026-04-12 16:48:38] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:48:38] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:48:38] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:48:39] [INFO] Config loaded successfully
+[2026-04-12 16:48:41] [INFO] Config loaded successfully
+[2026-04-12 16:48:43] [INFO] Config loaded successfully
+[2026-04-12 16:48:44] [INFO] Config loaded successfully
+[2026-04-12 16:48:44] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:48:44] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:48:44] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:48:45] [INFO] Config loaded successfully
+[2026-04-12 16:49:05] [INFO] Config loaded successfully
+[2026-04-12 16:49:09] [INFO] Config loaded successfully
+[2026-04-12 16:49:09] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-04-12 16:49:09] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-04-12 16:49:09] [INFO] get_deposit_address: Returning existing address for user 1237, network BSC
+[2026-04-12 16:49:15] [INFO] Config loaded successfully
+[2026-04-12 16:49:21] [INFO] Config loaded successfully
+[2026-04-12 16:49:25] [INFO] Config loaded successfully
+[2026-04-12 16:49:31] [INFO] Config loaded successfully
+[2026-04-12 16:49:51] [INFO] Config loaded successfully
+[2026-04-12 16:49:53] [INFO] Config loaded successfully
+[2026-04-12 16:49:54] [INFO] Config loaded successfully
+[2026-04-12 16:49:54] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:49:54] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:49:54] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:49:55] [INFO] Config loaded successfully
+[2026-04-12 16:49:57] [INFO] Config loaded successfully
+[2026-04-12 16:50:00] [INFO] Config loaded successfully
+[2026-04-12 16:50:02] [INFO] Config loaded successfully
+[2026-04-12 16:50:04] [INFO] Config loaded successfully
+[2026-04-12 16:50:06] [INFO] Config loaded successfully
+[2026-04-12 16:50:08] [INFO] Config loaded successfully
+[2026-04-12 16:50:10] [INFO] Config loaded successfully
+[2026-04-12 16:50:12] [INFO] Config loaded successfully
+[2026-04-12 16:50:15] [INFO] Config loaded successfully
+[2026-04-12 16:50:16] [INFO] Config loaded successfully
+[2026-04-12 16:50:18] [INFO] Config loaded successfully
+[2026-04-12 16:50:26] [INFO] Config loaded successfully
+[2026-04-12 16:50:28] [INFO] Config loaded successfully
+[2026-04-12 16:50:30] [INFO] Config loaded successfully
+[2026-04-12 16:50:30] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:50:30] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:50:30] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:50:31] [INFO] Config loaded successfully
+[2026-04-12 16:50:52] [INFO] Config loaded successfully
+[2026-04-12 16:50:52] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 16:50:52] [INFO] Callback data: {"track_id":"199892769","status":"Paying","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1775846774","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1775846775,"txs":[{"status":"confirming","tx_hash":"0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776012579}]}
+[2026-04-12 16:50:52] [INFO] Top-level — Track ID: 199892769, Order ID: USER_1237_BSC_1775846774, Status: Paying
+[2026-04-12 16:50:52] [INFO] Found TX in txs[] — Hash: 0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057, Amount: 0.98, Network: Binance Smart Chain, Address: 0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1
+[2026-04-12 16:50:52] [INFO] Extracted — Track: 199892769, Status: Paying, Amount: 0.98 USDT, Tx: 0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057, Address: 0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1, Network: Binance Smart Chain
+[2026-04-12 16:50:52] [INFO] Found deposit address by track_id: 199892769
+[2026-04-12 16:50:52] [INFO] Deposit for user_id: 1237
+[2026-04-12 16:50:52] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 16:50:52] [INFO] Created new deposit record: 10
+[2026-04-12 16:50:58] [INFO] Config loaded successfully
+[2026-04-12 16:50:59] [INFO] Config loaded successfully
+[2026-04-12 16:50:59] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 16:50:59] [INFO] Callback data: {"track_id":"199892769","status":"Paid","type":"static_address","module_name":"PRECIOUS","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1775846774","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1775846775,"txs":[{"status":"confirmed","tx_hash":"0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776012579}]}
+[2026-04-12 16:50:59] [INFO] Top-level — Track ID: 199892769, Order ID: USER_1237_BSC_1775846774, Status: Paid
+[2026-04-12 16:50:59] [INFO] Found TX in txs[] — Hash: 0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057, Amount: 0.98, Network: Binance Smart Chain, Address: 0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1
+[2026-04-12 16:50:59] [INFO] Extracted — Track: 199892769, Status: Paid, Amount: 0.98 USDT, Tx: 0x855a284f72568db6b87c05562bf5898fa737bf3e0cba17663f4bbe7cea97b057, Address: 0xEAC5454A9affc1e562b50dF92e14fa2fAFE56fc1, Network: Binance Smart Chain
+[2026-04-12 16:50:59] [INFO] Found deposit address by track_id: 199892769
+[2026-04-12 16:50:59] [INFO] Deposit for user_id: 1237
+[2026-04-12 16:50:59] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 16:50:59] [INFO] Updating existing deposit record: 10
+[2026-04-12 16:50:59] [INFO] Processing completed deposit: 10, Amount: 1
+[2026-04-12 16:50:59] [INFO] Added 1 to user 1237 balance
+[2026-04-12 16:50:59] [INFO] No upline found for user 1237
+[2026-04-12 16:50:59] [INFO] ✅ DEPOSIT PROCESSED SUCCESSFULLY — User: 1237, Amount: 1, New Balance: 1.30
+[2026-04-12 16:51:00] [INFO] Config loaded successfully
+[2026-04-12 16:51:00] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:51:00] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:51:00] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:51:00] [INFO] Config loaded successfully
+[2026-04-12 16:51:03] [INFO] Config loaded successfully
+[2026-04-12 16:51:06] [INFO] Config loaded successfully
+[2026-04-12 16:51:08] [INFO] Config loaded successfully
+[2026-04-12 16:51:09] [INFO] Config loaded successfully
+[2026-04-12 16:51:09] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:51:09] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:51:09] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:51:10] [INFO] Config loaded successfully
+[2026-04-12 16:54:16] [INFO] Config loaded successfully
+[2026-04-12 16:57:06] [INFO] Config loaded successfully
+[2026-04-12 16:57:08] [INFO] Config loaded successfully
+[2026-04-12 16:57:10] [INFO] Config loaded successfully
+[2026-04-12 16:57:10] [INFO] get_deposit_address: Authenticated user_id=1235
+[2026-04-12 16:57:10] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-04-12 16:57:10] [INFO] get_deposit_address: Creating new permanent address for user 1235, network TRON
+[2026-04-12 16:57:10] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"TRON","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/7-elevenstores.online\/api\/deposit_callback.php","email":"highprechii@gmail.com","order_id":"USER_1235_TRON_1776013030","description":"Permanent deposit address for User ID: 1235 - USDT on TRON"}
+[2026-04-12 16:57:10] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"199543970","network":"Tron Network","address":"TBfy1eqxdmT3a815V8hAD5Mnj9hw3hkhAx","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=tron:TBfy1eqxdmT3a815V8hAD5Mnj9hw3hkhAx&size=150x150","date":1776013030},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-04-12 16:57:10] [INFO] get_deposit_address: Saved permanent address - ID: 323, Address: TBfy1eqxdmT3a815V8hAD5Mnj9hw3hkhAx
+[2026-04-12 16:57:16] [INFO] Config loaded successfully
+[2026-04-12 16:57:23] [INFO] Config loaded successfully
+[2026-04-12 16:57:25] [INFO] Config loaded successfully
+[2026-04-12 16:57:27] [INFO] Config loaded successfully
+[2026-04-12 16:57:27] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-04-12 16:57:27] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-04-12 16:57:27] [INFO] get_deposit_address: Creating new permanent address for user 1237, network BSC
+[2026-04-12 16:57:27] [INFO] get_deposit_address: Calling OxaPay API with payload: {"network":"BSC","to_currency":"USDT","auto_withdrawal":false,"callback_url":"https:\/\/7-elevenstores.online\/api\/deposit_callback.php","email":"Silver@gmail.com","order_id":"USER_1237_BSC_1776013047","description":"Permanent deposit address for User ID: 1237 - USDT on BSC"}
+[2026-04-12 16:57:27] [INFO] get_deposit_address: OxaPay response (HTTP 200): {"data":{"track_id":"105887691","network":"Binance Smart Chain","address":"0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40","memo":"","qr_code":"https:\/\/api.qrserver.com\/v1\/create-qr-code\/?data=ethereum:0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40@56&size=150x150","date":1776013047},"message":"Operation completed successfully!","error":{},"status":200,"version":"1.0.0"}
+[2026-04-12 16:57:27] [INFO] get_deposit_address: Saved permanent address - ID: 324, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40
+[2026-04-12 16:57:31] [INFO] Config loaded successfully
+[2026-04-12 16:57:33] [INFO] Config loaded successfully
+[2026-04-12 16:57:33] [INFO] get_deposit_address: Authenticated user_id=1237
+[2026-04-12 16:57:33] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-04-12 16:57:33] [INFO] get_deposit_address: Returning existing address for user 1237, network BSC
+[2026-04-12 16:57:39] [INFO] Config loaded successfully
+[2026-04-12 16:58:10] [INFO] Config loaded successfully
+[2026-04-12 16:58:33] [INFO] Config loaded successfully
+[2026-04-12 16:58:34] [INFO] Config loaded successfully
+[2026-04-12 16:58:34] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:58:34] [INFO] Found 1 completed tasks for user 1237 today
+[2026-04-12 16:58:34] [INFO] Task details: [{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:58:35] [INFO] Config loaded successfully
+[2026-04-12 16:58:47] [INFO] Config loaded successfully
+[2026-04-12 16:58:47] [INFO] Config loaded successfully
+[2026-04-12 16:58:48] [INFO] Config loaded successfully
+[2026-04-12 16:58:48] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 16:58:48] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 16:58:48] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 16:58:49] [INFO] Config loaded successfully
+[2026-04-12 16:59:07] [INFO] Config loaded successfully
+[2026-04-12 16:59:17] [INFO] Config loaded successfully
+[2026-04-12 16:59:17] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 16:59:17] [INFO] Callback data: {"track_id":"105887691","status":"Paying","type":"static_address","module_name":"7-Eleven","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1776013047","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1776013047,"txs":[{"status":"confirming","tx_hash":"0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776013082}]}
+[2026-04-12 16:59:17] [INFO] Top-level — Track ID: 105887691, Order ID: USER_1237_BSC_1776013047, Status: Paying
+[2026-04-12 16:59:17] [INFO] Found TX in txs[] — Hash: 0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609, Amount: 0.98, Network: Binance Smart Chain, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40
+[2026-04-12 16:59:17] [INFO] Extracted — Track: 105887691, Status: Paying, Amount: 0.98 USDT, Tx: 0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40, Network: Binance Smart Chain
+[2026-04-12 16:59:17] [INFO] Found deposit address by track_id: 105887691
+[2026-04-12 16:59:17] [INFO] Deposit for user_id: 1237
+[2026-04-12 16:59:17] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 16:59:17] [INFO] Created new deposit record: 11
+[2026-04-12 16:59:26] [INFO] Config loaded successfully
+[2026-04-12 16:59:27] [INFO] Config loaded successfully
+[2026-04-12 16:59:27] [INFO] ✅ Telegram reward claimed: User 1237, +3.2 USDT
+[2026-04-12 16:59:30] [INFO] Config loaded successfully
+[2026-04-12 16:59:30] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 16:59:30] [INFO] Callback data: {"track_id":"105887691","status":"Paid","type":"static_address","module_name":"7-Eleven","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1776013047","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1776013047,"txs":[{"status":"confirmed","tx_hash":"0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776013082}]}
+[2026-04-12 16:59:30] [INFO] Top-level — Track ID: 105887691, Order ID: USER_1237_BSC_1776013047, Status: Paid
+[2026-04-12 16:59:30] [INFO] Found TX in txs[] — Hash: 0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609, Amount: 0.98, Network: Binance Smart Chain, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40
+[2026-04-12 16:59:30] [INFO] Extracted — Track: 105887691, Status: Paid, Amount: 0.98 USDT, Tx: 0x19e367e1dcfb224b74ceda4520c84726c102b6a1bb9ad0df837c1a24a6031609, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40, Network: Binance Smart Chain
+[2026-04-12 16:59:30] [INFO] Found deposit address by track_id: 105887691
+[2026-04-12 16:59:30] [INFO] Deposit for user_id: 1237
+[2026-04-12 16:59:30] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 16:59:30] [INFO] Updating existing deposit record: 11
+[2026-04-12 16:59:30] [INFO] Processing completed deposit: 11, Amount: 1
+[2026-04-12 16:59:30] [INFO] Added 1 to user 1237 balance
+[2026-04-12 16:59:30] [INFO] No upline found for user 1237
+[2026-04-12 16:59:30] [INFO] ✅ DEPOSIT PROCESSED SUCCESSFULLY — User: 1237, Amount: 1, New Balance: 4.50
+[2026-04-12 16:59:41] [INFO] Config loaded successfully
+[2026-04-12 16:59:41] [INFO] complete_task: User 1237 attempting to complete task
+[2026-04-12 16:59:41] [INFO] Created new task record for user 1237, date 2026-04-12
+[2026-04-12 16:59:41] [INFO] ✅ Task completed: User 1237, Earnings: 1.30
+[2026-04-12 16:59:44] [INFO] Config loaded successfully
+[2026-04-12 16:59:44] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:59:44] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 16:59:44] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 16:59:56] [INFO] Config loaded successfully
+[2026-04-12 16:59:56] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 16:59:56] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 16:59:56] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:01:04] [INFO] Config loaded successfully
+[2026-04-12 17:01:05] [INFO] Config loaded successfully
+[2026-04-12 17:01:05] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:01:05] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:01:05] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:01:06] [INFO] Config loaded successfully
+[2026-04-12 17:01:10] [INFO] Config loaded successfully
+[2026-04-12 17:01:12] [INFO] Config loaded successfully
+[2026-04-12 17:01:14] [INFO] Config loaded successfully
+[2026-04-12 17:01:14] [INFO] Config loaded successfully
+[2026-04-12 17:01:14] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:01:14] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:01:14] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:01:14] [INFO] Config loaded successfully
+[2026-04-12 17:01:14] [INFO] Config loaded successfully
+[2026-04-12 17:02:06] [INFO] Config loaded successfully
+[2026-04-12 17:02:06] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 17:02:06] [INFO] Callback data: {"track_id":"105887691","status":"Paying","type":"static_address","module_name":"7-Eleven","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1776013047","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1776013047,"txs":[{"status":"confirming","tx_hash":"0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40","memo":"","rate":1,"confirmations":1,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776013254}]}
+[2026-04-12 17:02:06] [INFO] Top-level — Track ID: 105887691, Order ID: USER_1237_BSC_1776013047, Status: Paying
+[2026-04-12 17:02:06] [INFO] Found TX in txs[] — Hash: 0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2, Amount: 0.98, Network: Binance Smart Chain, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40
+[2026-04-12 17:02:06] [INFO] Extracted — Track: 105887691, Status: Paying, Amount: 0.98 USDT, Tx: 0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40, Network: Binance Smart Chain
+[2026-04-12 17:02:06] [INFO] Found deposit address by track_id: 105887691
+[2026-04-12 17:02:06] [INFO] Deposit for user_id: 1237
+[2026-04-12 17:02:06] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 17:02:06] [INFO] Created new deposit record: 12
+[2026-04-12 17:02:15] [INFO] Config loaded successfully
+[2026-04-12 17:02:15] [INFO] ===== DEPOSIT CALLBACK RECEIVED =====
+[2026-04-12 17:02:15] [INFO] Callback data: {"track_id":"105887691","status":"Paid","type":"static_address","module_name":"7-Eleven","amount":0,"currency":"USDT","value":0.98,"sent_value":1,"order_id":"USER_1237_BSC_1776013047","email":"Silver@gmail.com","note":"","fee_paid_by_payer":0,"under_paid_coverage":0,"description":"Permanent deposit address for User ID: 1237 - USDT on BSC","date":1776013047,"txs":[{"status":"confirmed","tx_hash":"0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2","sent_amount":1,"sent_value":1,"received_amount":0.98,"value":0.98,"currency":"USDT","network":"Binance Smart Chain","sender_address":"0xe32152df463ee3019aa9ab7df79c6b29f0362312","address":"0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40","memo":"","rate":1,"confirmations":15,"auto_convert_amount":0,"auto_convert_currency":"USDT","date":1776013254}]}
+[2026-04-12 17:02:15] [INFO] Top-level — Track ID: 105887691, Order ID: USER_1237_BSC_1776013047, Status: Paid
+[2026-04-12 17:02:15] [INFO] Found TX in txs[] — Hash: 0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2, Amount: 0.98, Network: Binance Smart Chain, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40
+[2026-04-12 17:02:15] [INFO] Extracted — Track: 105887691, Status: Paid, Amount: 0.98 USDT, Tx: 0x32d071c2f0b41a2b9391205965f0b60e7bc3247f25c5717aa9b85af1a91a8df2, Address: 0xeCeFb1C4ed66b44B9AbC5867751a3d6B4decEF40, Network: Binance Smart Chain
+[2026-04-12 17:02:15] [INFO] Found deposit address by track_id: 105887691
+[2026-04-12 17:02:15] [INFO] Deposit for user_id: 1237
+[2026-04-12 17:02:15] [INFO] Fee compensation — OxaPay delivered: 0.98, Crediting: 1
+[2026-04-12 17:02:15] [INFO] Updating existing deposit record: 12
+[2026-04-12 17:02:15] [INFO] Processing completed deposit: 12, Amount: 1
+[2026-04-12 17:02:15] [INFO] Added 1 to user 1237 balance
+[2026-04-12 17:02:15] [INFO] No upline found for user 1237
+[2026-04-12 17:02:15] [INFO] ✅ DEPOSIT PROCESSED SUCCESSFULLY — User: 1237, Amount: 1, New Balance: 5.80
+[2026-04-12 17:02:17] [INFO] Config loaded successfully
+[2026-04-12 17:02:18] [INFO] Config loaded successfully
+[2026-04-12 17:02:18] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:02:18] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:02:18] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:02:19] [INFO] Config loaded successfully
+[2026-04-12 17:02:24] [INFO] Config loaded successfully
+[2026-04-12 17:02:26] [INFO] Config loaded successfully
+[2026-04-12 17:02:27] [INFO] Config loaded successfully
+[2026-04-12 17:02:27] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:02:27] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:02:27] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:02:28] [INFO] Config loaded successfully
+[2026-04-12 17:02:32] [INFO] Config loaded successfully
+[2026-04-12 17:02:35] [INFO] Config loaded successfully
+[2026-04-12 17:02:35] [INFO] Config loaded successfully
+[2026-04-12 17:02:35] [INFO] Config loaded successfully
+[2026-04-12 17:02:35] [INFO] Config loaded successfully
+[2026-04-12 17:02:35] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:02:35] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:02:35] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:02:42] [INFO] Config loaded successfully
+[2026-04-12 17:02:43] [INFO] Config loaded successfully
+[2026-04-12 17:02:43] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:02:43] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:02:43] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:02:44] [INFO] Config loaded successfully
+[2026-04-12 17:03:10] [INFO] Config loaded successfully
+[2026-04-12 17:03:11] [INFO] Config loaded successfully
+[2026-04-12 17:03:11] [INFO] Config loaded successfully
+[2026-04-12 17:03:11] [INFO] Config loaded successfully
+[2026-04-12 17:03:11] [INFO] Config loaded successfully
+[2026-04-12 17:03:11] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:03:11] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:03:11] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:03:12] [INFO] Config loaded successfully
+[2026-04-12 17:03:14] [INFO] Config loaded successfully
+[2026-04-12 17:03:14] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:03:14] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:03:14] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:03:14] [INFO] Config loaded successfully
+[2026-04-12 17:03:20] [INFO] Config loaded successfully
+[2026-04-12 17:04:13] [INFO] Config loaded successfully
+[2026-04-12 17:04:15] [INFO] Config loaded successfully
+[2026-04-12 17:04:16] [INFO] Config loaded successfully
+[2026-04-12 17:04:33] [INFO] Config loaded successfully
+[2026-04-12 17:15:41] [INFO] Config loaded successfully
+[2026-04-12 17:16:03] [INFO] Config loaded successfully
+[2026-04-12 17:16:04] [INFO] Config loaded successfully
+[2026-04-12 17:16:04] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:16:04] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:16:04] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:16:04] [INFO] Config loaded successfully
+[2026-04-12 17:16:43] [INFO] Config loaded successfully
+[2026-04-12 17:16:48] [INFO] Config loaded successfully
+[2026-04-12 17:16:49] [INFO] Config loaded successfully
+[2026-04-12 17:17:00] [INFO] Config loaded successfully
+[2026-04-12 17:17:14] [INFO] Config loaded successfully
+[2026-04-12 17:17:15] [INFO] Config loaded successfully
+[2026-04-12 17:18:17] [INFO] Config loaded successfully
+[2026-04-12 17:18:17] [INFO] Config loaded successfully
+[2026-04-12 17:18:21] [INFO] Config loaded successfully
+[2026-04-12 17:18:22] [INFO] Config loaded successfully
+[2026-04-12 17:18:22] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:18:22] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:18:22] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:18:23] [INFO] Config loaded successfully
+[2026-04-12 17:18:46] [INFO] Config loaded successfully
+[2026-04-12 17:18:53] [INFO] Config loaded successfully
+[2026-04-12 17:18:54] [INFO] Config loaded successfully
+[2026-04-12 17:18:54] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:18:54] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:18:54] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:18:54] [INFO] Config loaded successfully
+[2026-04-12 17:19:06] [INFO] Config loaded successfully
+[2026-04-12 17:19:11] [INFO] Config loaded successfully
+[2026-04-12 17:19:13] [INFO] Config loaded successfully
+[2026-04-12 17:19:13] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:19:13] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:19:13] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:19:13] [INFO] Config loaded successfully
+[2026-04-12 17:19:30] [INFO] Config loaded successfully
+[2026-04-12 17:19:37] [INFO] Config loaded successfully
+[2026-04-12 17:19:49] [INFO] Config loaded successfully
+[2026-04-12 17:19:50] [INFO] Config loaded successfully
+[2026-04-12 17:20:16] [INFO] Config loaded successfully
+[2026-04-12 17:20:18] [INFO] Config loaded successfully
+[2026-04-12 17:20:18] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:20:18] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:20:18] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:20:18] [INFO] Config loaded successfully
+[2026-04-12 17:20:58] [INFO] Config loaded successfully
+[2026-04-12 17:20:58] [INFO] Config loaded successfully
+[2026-04-12 17:21:04] [INFO] Config loaded successfully
+[2026-04-12 17:21:09] [INFO] Config loaded successfully
+[2026-04-12 17:21:09] [INFO] Config loaded successfully
+[2026-04-12 17:21:10] [INFO] Config loaded successfully
+[2026-04-12 17:21:13] [INFO] Config loaded successfully
+[2026-04-12 17:21:15] [INFO] Config loaded successfully
+[2026-04-12 17:21:16] [INFO] Config loaded successfully
+[2026-04-12 17:21:17] [INFO] Config loaded successfully
+[2026-04-12 17:21:18] [INFO] Config loaded successfully
+[2026-04-12 17:21:18] [INFO] Config loaded successfully
+[2026-04-12 17:21:18] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 17:21:18] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 17:21:18] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 17:21:18] [INFO] Config loaded successfully
+[2026-04-12 17:21:19] [INFO] Config loaded successfully
+[2026-04-12 17:21:19] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:21:19] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:21:19] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:21:19] [INFO] Config loaded successfully
+[2026-04-12 17:21:19] [INFO] Config loaded successfully
+[2026-04-12 17:21:20] [INFO] Config loaded successfully
+[2026-04-12 17:21:20] [INFO] Config loaded successfully
+[2026-04-12 17:21:24] [INFO] Config loaded successfully
+[2026-04-12 17:21:26] [INFO] Config loaded successfully
+[2026-04-12 17:21:26] [INFO] Config loaded successfully
+[2026-04-12 17:21:27] [INFO] Config loaded successfully
+[2026-04-12 17:21:27] [INFO] Config loaded successfully
+[2026-04-12 17:21:28] [INFO] Config loaded successfully
+[2026-04-12 17:21:28] [INFO] Config loaded successfully
+[2026-04-12 17:21:33] [INFO] Config loaded successfully
+[2026-04-12 17:21:35] [INFO] Config loaded successfully
+[2026-04-12 17:21:35] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 17:21:35] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 17:21:35] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 17:21:35] [INFO] Config loaded successfully
+[2026-04-12 17:21:37] [INFO] Config loaded successfully
+[2026-04-12 17:21:40] [INFO] Config loaded successfully
+[2026-04-12 17:21:41] [INFO] Config loaded successfully
+[2026-04-12 17:21:41] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:21:41] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:21:41] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:21:42] [INFO] Config loaded successfully
+[2026-04-12 17:21:49] [INFO] Config loaded successfully
+[2026-04-12 17:21:50] [INFO] Config loaded successfully
+[2026-04-12 17:21:54] [INFO] Config loaded successfully
+[2026-04-12 17:21:54] [INFO] Config loaded successfully
+[2026-04-12 17:22:00] [INFO] Config loaded successfully
+[2026-04-12 17:22:01] [INFO] Config loaded successfully
+[2026-04-12 17:23:19] [INFO] Config loaded successfully
+[2026-04-12 17:23:20] [INFO] Config loaded successfully
+[2026-04-12 17:23:20] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:23:20] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:23:20] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:23:21] [INFO] Config loaded successfully
+[2026-04-12 17:23:48] [INFO] Config loaded successfully
+[2026-04-12 17:23:48] [INFO] Config loaded successfully
+[2026-04-12 17:24:34] [INFO] Config loaded successfully
+[2026-04-12 17:24:51] [INFO] Config loaded successfully
+[2026-04-12 17:24:52] [INFO] Config loaded successfully
+[2026-04-12 17:24:55] [INFO] Config loaded successfully
+[2026-04-12 17:24:56] [INFO] Config loaded successfully
+[2026-04-12 17:24:59] [INFO] Config loaded successfully
+[2026-04-12 17:25:00] [INFO] Config loaded successfully
+[2026-04-12 17:25:00] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:25:00] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:25:00] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:25:01] [INFO] Config loaded successfully
+[2026-04-12 17:25:58] [INFO] Config loaded successfully
+[2026-04-12 17:25:59] [INFO] Config loaded successfully
+[2026-04-12 17:25:59] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 17:25:59] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 17:25:59] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 17:26:00] [INFO] Config loaded successfully
+[2026-04-12 17:27:23] [INFO] Config loaded successfully
+[2026-04-12 17:27:26] [INFO] Config loaded successfully
+[2026-04-12 17:27:26] [INFO] Config loaded successfully
+[2026-04-12 17:27:27] [INFO] Config loaded successfully
+[2026-04-12 17:27:32] [INFO] Config loaded successfully
+[2026-04-12 17:27:37] [INFO] Config loaded successfully
+[2026-04-12 17:27:38] [INFO] Config loaded successfully
+[2026-04-12 17:28:01] [INFO] Config loaded successfully
+[2026-04-12 17:28:02] [INFO] Config loaded successfully
+[2026-04-12 17:29:14] [INFO] Config loaded successfully
+[2026-04-12 17:29:14] [INFO] Config loaded successfully
+[2026-04-12 17:29:19] [INFO] Config loaded successfully
+[2026-04-12 17:29:37] [INFO] Config loaded successfully
+[2026-04-12 17:32:19] [INFO] Config loaded successfully
+[2026-04-12 17:33:49] [INFO] Config loaded successfully
+[2026-04-12 17:33:51] [INFO] Config loaded successfully
+[2026-04-12 17:33:51] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 17:33:51] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 17:33:51] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 17:33:51] [INFO] Config loaded successfully
+[2026-04-12 17:33:59] [INFO] Config loaded successfully
+[2026-04-12 17:34:00] [INFO] Config loaded successfully
+[2026-04-12 17:45:21] [INFO] Config loaded successfully
+[2026-04-12 17:45:22] [INFO] Config loaded successfully
+[2026-04-12 17:47:23] [INFO] Config loaded successfully
+[2026-04-12 17:48:51] [INFO] Config loaded successfully
+[2026-04-12 18:01:43] [INFO] Config loaded successfully
+[2026-04-12 18:07:40] [INFO] Config loaded successfully
+[2026-04-12 18:07:41] [INFO] Config loaded successfully
+[2026-04-12 18:07:50] [INFO] Config loaded successfully
+[2026-04-12 18:07:54] [INFO] Config loaded successfully
+[2026-04-12 18:08:22] [INFO] Config loaded successfully
+[2026-04-12 18:08:22] [INFO] Config loaded successfully
+[2026-04-12 18:08:24] [INFO] Config loaded successfully
+[2026-04-12 18:08:24] [INFO] Fetching completed tasks for user 1235
+[2026-04-12 18:08:24] [INFO] Found 2 completed tasks for user 1235 today
+[2026-04-12 18:08:24] [INFO] Task details: [{"id":"1270","user_id":"1235","task_type":"DollarTree items","earnings":"9.00","completed_at":"2026-04-11 07:35:46","completion_date":"2026-04-11","completed_time":"07:35 AM"},{"id":"1268","user_id":"1235","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-10 01:45:55","completion_date":"2026-04-10","completed_time":"01:45 AM"}]
+[2026-04-12 18:08:24] [INFO] Config loaded successfully
+[2026-04-12 18:08:25] [INFO] Config loaded successfully
+[2026-04-12 18:11:24] [INFO] Config loaded successfully
+[2026-04-12 18:18:15] [INFO] Config loaded successfully
+[2026-04-12 18:18:15] [INFO] Config loaded successfully
+[2026-04-12 18:18:28] [INFO] Config loaded successfully
+[2026-04-12 18:18:28] [INFO] Config loaded successfully
+[2026-04-12 18:18:30] [INFO] Config loaded successfully
+[2026-04-12 18:18:30] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 18:18:30] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 18:18:30] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 18:18:31] [INFO] Config loaded successfully
+[2026-04-12 18:18:33] [INFO] Config loaded successfully
+[2026-04-12 18:18:58] [INFO] Config loaded successfully
+[2026-04-12 18:19:29] [INFO] Config loaded successfully
+[2026-04-12 18:19:30] [INFO] Config loaded successfully
+[2026-04-12 18:19:30] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 18:19:30] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 18:19:30] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 18:19:31] [INFO] Config loaded successfully
+[2026-04-12 18:19:43] [INFO] Config loaded successfully
+[2026-04-12 18:19:46] [INFO] Config loaded successfully
+[2026-04-12 18:19:48] [INFO] Config loaded successfully
+[2026-04-12 18:19:48] [INFO] Fetching completed tasks for user 1237
+[2026-04-12 18:19:48] [INFO] Found 2 completed tasks for user 1237 today
+[2026-04-12 18:19:48] [INFO] Task details: [{"id":"1272","user_id":"1237","task_type":"7-Eleven items","earnings":"1.30","completed_at":"2026-04-12 17:59:41","completion_date":"2026-04-12","completed_time":"05:59 PM"},{"id":"1271","user_id":"1237","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-04-11 08:56:50","completion_date":"2026-04-11","completed_time":"08:56 AM"}]
+[2026-04-12 18:19:48] [INFO] Config loaded successfully
+[2026-04-12 18:40:02] [INFO] Config loaded successfully
+[2026-04-12 18:41:56] [INFO] Config loaded successfully
+[2026-04-12 18:44:19] [INFO] Config loaded successfully
+[2026-04-12 18:44:19] [INFO] Config loaded successfully
+[2026-04-12 21:03:54] [INFO] Config loaded successfully
+[2026-04-12 21:28:31] [INFO] Config loaded successfully
+[2026-04-12 21:35:23] [INFO] Config loaded successfully
+[2026-04-12 21:35:23] [INFO] Config loaded successfully
+[2026-04-12 22:24:53] [INFO] Config loaded successfully
+[2026-04-12 22:30:48] [INFO] Config loaded successfully
+[2026-04-12 22:37:00] [INFO] Config loaded successfully
+[2026-04-12 23:00:15] [INFO] Config loaded successfully
+[2026-04-12 23:45:19] [INFO] Config loaded successfully

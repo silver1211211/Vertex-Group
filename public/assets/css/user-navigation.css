@@ -1,0 +1,45 @@
+/*
+ * public/assets/css/user-navigation.css
+ *
+ * PHASE B11 — bottom navigation CSS, extracted from 6 of 7 user pages
+ * (dashboard, vip, tasks, team, withdraw, profile) whose rules were
+ * confirmed functionally identical before extraction — differing only
+ * in source-code line breaks/whitespace, not in any property or value.
+ *
+ * user/recharge.php was deliberately excluded: it references different
+ * custom-property names for the same rule (--gray-200/--gray-400
+ * instead of --bd/--tl), a genuine implementation difference rather
+ * than formatting noise, so its copy of this CSS stays inline
+ * unchanged rather than being forced into this shared file. See
+ * docs/PHASE_B_REFACTOR.md "remaining duplication".
+ *
+ * Depends on custom properties each page already defines in its own
+ * :root block (--nav-h, --white, --bd, --tl, --rp, --spring) — those
+ * definitions are untouched and still live inline per page; only the
+ * rules that CONSUME them moved here. CSS custom properties resolve
+ * at paint time regardless of which stylesheet references them, so
+ * this is safe as long as each page's own :root block still loads
+ * (which it does, unchanged).
+ */
+.bnav {
+  position:fixed; bottom:0; left:0; right:0; z-index:300;
+  height:var(--nav-h);
+  background:var(--white);
+  border-top:1.5px solid var(--bd);
+  display:flex; align-items:stretch;
+}
+.nav-item {
+  flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  gap:4px; text-decoration:none; color:var(--tl);
+  font-size:9px; font-weight:800; text-transform:uppercase; letter-spacing:.05em;
+  transition:color .2s; position:relative; cursor:pointer;
+}
+.nav-item.active { color:var(--rp); }
+.nav-item.active::before {
+  content:''; position:absolute; top:0; left:20%; right:20%;
+  height:2.5px; background:var(--rp);
+  border-radius:0 0 3px 3px;
+}
+.ni { font-size:21px; transition:transform .2s var(--spring); }
+.nav-item.active .ni { transform:scale(1.12); }
+.nav-item:active   .ni { transform:scale(.92); }

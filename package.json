@@ -1,0 +1,13 @@
+{
+  "name": "vertex-group-dev-env",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local dev-environment bootstrapper for the Vertex Group PHP/MySQL site. This project has no JS build step or frontend framework — npm here is only a task runner that starts Laragon's Apache + MySQL for this site and verifies it actually came up.",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "test:blockchain": "node scripts/blockchain/test-wallet-service.js"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0"
+  }
+}

@@ -1,0 +1,115 @@
+[2026-02-25 05:13:57] [INFO] Config loaded successfully
+[2026-02-25 05:13:57] [INFO] Config loaded successfully
+[2026-02-25 05:14:01] [INFO] Config loaded successfully
+[2026-02-25 05:14:02] [INFO] Config loaded successfully
+[2026-02-25 05:14:06] [INFO] Config loaded successfully
+[2026-02-25 05:14:09] [INFO] Config loaded successfully
+[2026-02-25 05:14:09] [INFO] Config loaded successfully
+[2026-02-25 05:14:12] [INFO] Config loaded successfully
+[2026-02-25 05:14:15] [INFO] Config loaded successfully
+[2026-02-25 05:14:15] [INFO] Config loaded successfully
+[2026-02-25 05:14:16] [INFO] Config loaded successfully
+[2026-02-25 10:55:10] [INFO] Config loaded successfully
+[2026-02-25 10:55:11] [INFO] Config loaded successfully
+[2026-02-25 10:55:16] [INFO] Config loaded successfully
+[2026-02-25 10:55:16] [INFO] Config loaded successfully
+[2026-02-25 10:55:22] [INFO] Config loaded successfully
+[2026-02-25 10:55:29] [INFO] Config loaded successfully
+[2026-02-25 10:55:29] [INFO] Config loaded successfully
+[2026-02-25 10:55:29] [INFO] Config loaded successfully
+[2026-02-25 10:55:30] [INFO] Config loaded successfully
+[2026-02-25 10:55:32] [INFO] Config loaded successfully
+[2026-02-25 10:55:32] [INFO] complete_task: User 4 attempting to complete task
+[2026-02-25 10:55:32] [INFO] Created new task record for user 4, date 2026-02-25
+[2026-02-25 10:55:32] [INFO] No upline found for user 4
+[2026-02-25 10:55:32] [INFO] ✅ Task completed: User 4, Earnings: 1.30
+[2026-02-25 10:55:37] [INFO] Config loaded successfully
+[2026-02-25 10:55:37] [INFO] Config loaded successfully
+[2026-02-25 10:55:39] [INFO] Config loaded successfully
+[2026-02-25 10:55:41] [INFO] Config loaded successfully
+[2026-02-25 10:55:42] [INFO] Config loaded successfully
+[2026-02-25 10:55:42] [INFO] Config loaded successfully
+[2026-02-25 10:55:42] [INFO] Config loaded successfully
+[2026-02-25 10:55:45] [INFO] Config loaded successfully
+[2026-02-25 10:55:45] [INFO] Config loaded successfully
+[2026-02-25 10:55:45] [INFO] Config loaded successfully
+[2026-02-25 10:55:50] [INFO] Config loaded successfully
+[2026-02-25 10:55:50] [INFO] Config loaded successfully
+[2026-02-25 10:55:50] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-25 10:55:50] [INFO] get_deposit_address: Requested currency=USDT, network=TRON
+[2026-02-25 10:55:50] [INFO] get_deposit_address: Returning existing address for user 4, network TRON
+[2026-02-25 10:55:52] [INFO] Config loaded successfully
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Requested currency=USDT, network=BSC
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Returning existing address for user 4, network BSC
+[2026-02-25 10:55:52] [INFO] Config loaded successfully
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Requested currency=USDT, network=ETH
+[2026-02-25 10:55:52] [INFO] get_deposit_address: Returning existing address for user 4, network ETH
+[2026-02-25 10:55:53] [INFO] Config loaded successfully
+[2026-02-25 10:55:53] [INFO] get_deposit_address: Authenticated user_id=4
+[2026-02-25 10:55:53] [INFO] get_deposit_address: Requested currency=USDT, network=POLYGON
+[2026-02-25 10:55:53] [INFO] get_deposit_address: Returning existing address for user 4, network POLYGON
+[2026-02-25 10:55:54] [INFO] Config loaded successfully
+[2026-02-25 10:55:54] [INFO] Config loaded successfully
+[2026-02-25 10:55:54] [INFO] Config loaded successfully
+[2026-02-25 13:39:02] [INFO] Config loaded successfully
+[2026-02-25 13:39:02] [INFO] Config loaded successfully
+[2026-02-25 13:39:06] [INFO] Config loaded successfully
+[2026-02-25 13:39:06] [INFO] Config loaded successfully
+[2026-02-25 13:39:14] [INFO] Config loaded successfully
+[2026-02-25 13:39:14] [INFO] Config loaded successfully
+[2026-02-25 13:39:15] [INFO] Config loaded successfully
+[2026-02-25 13:39:15] [INFO] Config loaded successfully
+[2026-02-25 13:39:17] [INFO] Config loaded successfully
+[2026-02-25 13:39:18] [INFO] Config loaded successfully
+[2026-02-25 15:15:45] [INFO] Config loaded successfully
+[2026-02-25 15:15:46] [INFO] Config loaded successfully
+[2026-02-25 15:15:50] [INFO] Config loaded successfully
+[2026-02-25 15:15:50] [INFO] Config loaded successfully
+[2026-02-25 15:16:13] [INFO] Config loaded successfully
+[2026-02-25 15:16:15] [INFO] Config loaded successfully
+[2026-02-25 15:16:15] [INFO] Config loaded successfully
+[2026-02-25 15:16:16] [INFO] Config loaded successfully
+[2026-02-25 15:16:17] [INFO] Config loaded successfully
+[2026-02-25 15:16:17] [INFO] Fetching completed tasks for user 4
+[2026-02-25 15:16:17] [INFO] Found 4 completed tasks for user 4 today
+[2026-02-25 15:16:17] [INFO] Task details: [{"id":"13","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-25 16:25:32","completion_date":"2026-02-25","completed_time":"04:25 PM"},{"id":"12","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-24 16:56:40","completion_date":"2026-02-24","completed_time":"04:56 PM"},{"id":"11","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-23 16:31:01","completion_date":"2026-02-23","completed_time":"04:31 PM"},{"id":"5","user_id":"4","task_type":"DollarTree items","earnings":"1.30","completed_at":"2026-02-19 15:48:41","completion_date":"2026-02-19","completed_time":"03:48 PM"}]
+[2026-02-25 15:16:45] [INFO] Config loaded successfully
+[2026-02-25 17:29:45] [INFO] Config loaded successfully
+[2026-02-25 17:29:45] [INFO] Config loaded successfully
+[2026-02-25 17:29:50] [INFO] Config loaded successfully
+[2026-02-25 17:29:50] [INFO] Config loaded successfully
+[2026-02-25 17:29:54] [INFO] Config loaded successfully
+[2026-02-25 17:29:56] [INFO] Config loaded successfully
+[2026-02-25 17:29:56] [INFO] Config loaded successfully
+[2026-02-25 17:29:57] [INFO] Config loaded successfully
+[2026-02-25 17:30:00] [INFO] Config loaded successfully
+[2026-02-25 17:30:00] [INFO] Config loaded successfully
+[2026-02-25 17:30:00] [INFO] Config loaded successfully
+[2026-02-25 17:30:03] [INFO] Config loaded successfully
+[2026-02-25 17:30:05] [INFO] Config loaded successfully
+[2026-02-25 17:30:05] [INFO] Config loaded successfully
+[2026-02-25 17:30:06] [INFO] Config loaded successfully
+[2026-02-25 17:56:37] [INFO] Config loaded successfully
+[2026-02-25 17:56:38] [INFO] Config loaded successfully
+[2026-02-25 17:59:52] [INFO] Config loaded successfully
+[2026-02-25 17:59:53] [INFO] Config loaded successfully
+[2026-02-25 17:59:57] [INFO] Config loaded successfully
+[2026-02-25 17:59:57] [INFO] Config loaded successfully
+[2026-02-25 18:00:04] [INFO] Config loaded successfully
+[2026-02-25 18:00:05] [INFO] Config loaded successfully
+[2026-02-25 18:00:05] [INFO] Config loaded successfully
+[2026-02-25 18:00:06] [INFO] Config loaded successfully
+[2026-02-25 18:00:08] [INFO] Config loaded successfully
+[2026-02-25 18:00:13] [INFO] Config loaded successfully
+[2026-02-25 18:00:13] [INFO] Config loaded successfully
+[2026-02-25 18:00:25] [INFO] Config loaded successfully
+[2026-02-25 18:00:31] [INFO] Config loaded successfully
+[2026-02-25 18:00:31] [INFO] Config loaded successfully
+[2026-02-25 18:00:32] [INFO] Config loaded successfully
+[2026-02-25 18:00:37] [INFO] Config loaded successfully
+[2026-02-25 18:00:43] [INFO] Config loaded successfully
+[2026-02-25 18:00:44] [INFO] Config loaded successfully
+[2026-02-25 18:00:44] [INFO] Config loaded successfully
+[2026-02-25 18:00:44] [INFO] Config loaded successfully

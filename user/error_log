@@ -1,0 +1,317 @@
+[14-Feb-2026 19:03:49 UTC] PHP Fatal error:  Cannot redeclare get_current_user() in /home/kkiqkkiu/public_html/dollar-tree-platform/config.php on line 181
+[14-Feb-2026 19:03:51 UTC] PHP Fatal error:  Cannot redeclare get_current_user() in /home/kkiqkkiu/public_html/dollar-tree-platform/config.php on line 181
+[14-Feb-2026 19:03:52 UTC] PHP Fatal error:  Cannot redeclare get_current_user() in /home/kkiqkkiu/public_html/dollar-tree-platform/config.php on line 181
+[28-Feb-2026 04:42:36 UTC] PHP Parse error:  syntax error, unexpected token "," in /home/kkiqkkiu/public_html/dollar-tree-platform/user/recharge.php on line 477
+[28-Feb-2026 04:44:50 UTC] PHP Parse error:  syntax error, unexpected token "," in /home/kkiqkkiu/public_html/dollar-tree-platform/user/recharge.php on line 477
+[09-Apr-2026 01:38:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 01:38:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 01:58:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 02:25:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 02:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 02:32:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 02:32:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 05:16:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 05:16:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 06:32:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 06:32:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 08:21:45 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 08:21:46 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 09:13:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 09:13:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 22
+[09-Apr-2026 11:26:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 11:34:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 12:45:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:35:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:38:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:40:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:40:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:40:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:40:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:41:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:41:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:42:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:45:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:47:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 14:54:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 15:15:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 15:35:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 15:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:13:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:14:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:19:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:24:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:30:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:36:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:42:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:47:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 16:54:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 17:01:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 17:03:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 17:08:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 17:55:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 17:55:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 18:43:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 19:34:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 20:48:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[09-Apr-2026 20:48:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 25
+[10-Apr-2026 06:51:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 07:46:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 08:28:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 08:28:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 08:58:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 13:18:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[10-Apr-2026 16:25:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[11-Apr-2026 04:27:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[11-Apr-2026 05:35:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[11-Apr-2026 07:46:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[11-Apr-2026 09:19:21 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[11-Apr-2026 09:29:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[12-Apr-2026 00:07:32 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:35 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:37 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:38 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:38 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:43 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:07:56 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 960
+[12-Apr-2026 00:12:01 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 961
+[12-Apr-2026 00:12:03 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 961
+[12-Apr-2026 00:12:59 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 961
+[12-Apr-2026 00:13:28 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:13:32 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:13:36 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:13:47 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:14:08 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:17:21 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:17:31 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 963
+[12-Apr-2026 00:18:30 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 00:18:32 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 00:18:35 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 00:19:55 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 00:19:58 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 00:20:00 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 09:04:52 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 09:05:08 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 09:05:41 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 15:40:32 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[12-Apr-2026 15:58:25 UTC] PHP Parse error:  syntax error, unexpected '<' in /home/elevenst/public_html/user/tasks.php on line 967
+[13-Apr-2026 09:29:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[13-Apr-2026 22:38:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/elevenst/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/elevenst/public_html/user/reviews_component.php on line 23
+[07-Jun-2026 19:56:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
+[07-Jun-2026 19:57:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
+[07-Jun-2026 19:58:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
+[07-Jun-2026 19:59:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
+[07-Jun-2026 19:59:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
+[08-Jun-2026 11:12:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/allycoop/public_html/user/reviews_component.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/allycoop/public_html/user/reviews_component.php on line 23
