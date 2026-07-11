@@ -2,3 +2,8 @@
 generate-wallet.js
 evm-wallet-secret.txt
 storage/local.env.php
+
+node_modules/
+logs/
+storage/
+*error_log
