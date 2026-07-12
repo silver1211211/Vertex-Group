@@ -43,6 +43,7 @@ if (!empty($_SESSION['ref_code'])) {
 
 *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
 html { scroll-behavior:smooth; }
+section[id] { scroll-margin-top: 84px; }
 
 body {
   font-family: 'Urbane','Barlow',sans-serif;

@@ -565,7 +565,6 @@ function startDepositPolling(){if(pollingInterval)clearInterval(pollingInterval)
 window.addEventListener('beforeunload',function(){if(pollingInterval)clearInterval(pollingInterval);});
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 </body>
 </html>

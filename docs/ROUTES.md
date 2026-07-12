@@ -27,7 +27,7 @@ are still present and unchanged after it.
 | `/user/logout.php` | `session_destroy()` + redirect |
 | `/user/spin_wheel.php` | Included partial (not a standalone route) |
 | `/user/ajax_spin_claim.php` | Spin-claim POST endpoint |
-| `/user/live-feed.php`, `/user/support-widget.php` | Included partials |
+| `/user/support-widget.php` | Included partial |
 | `/user/submit_review.php`, `/user/reviews_component.php` | Reviews feature — tables absent, effectively unreachable |
 
 ## Admin (session-gated via `require_admin()`)

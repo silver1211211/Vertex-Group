@@ -535,7 +535,6 @@ async function claimTelegramBonus(){
 document.addEventListener('DOMContentLoaded', loadInvestments);
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 </body>
 </html>

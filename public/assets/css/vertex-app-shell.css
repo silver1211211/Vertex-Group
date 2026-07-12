@@ -74,12 +74,6 @@
   --bd: var(--border);
 }
 
-/* ── Floating "live activity" popups — hidden everywhere, not deleted.
-   live-feed.php's own markup/JS keeps running harmlessly in the
-   background (nothing is removed), it just never renders visually.
-   Re-enabling later is a one-line revert of this single rule. ── */
-#lf-container { display: none !important; }
-
 /* ── SHARED HEADER ── */
 .navbar {
   position: fixed; top:0; left:0; right:0; z-index:100;

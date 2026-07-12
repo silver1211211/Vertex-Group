@@ -879,7 +879,6 @@ document.addEventListener('DOMContentLoaded',function(){ loadLimits(); updateFee
 document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeModal(); closeSupportModal(); } });
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 </body>
 </html>

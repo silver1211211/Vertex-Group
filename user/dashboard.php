@@ -832,13 +832,15 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeConfir
    that used to live here. It called document.getElementById('lfFeed'),
    but no element with id="lfFeed" exists anywhere in this file's HTML
    (confirmed by direct search before removal) — its own `if(!feed)return;`
-   guard made the entire block a no-op on every single page load. The
-   feed actually visible on the dashboard today, unchanged by this
-   removal, is produced entirely by the included partial below, which
-   defines and fills its own #lf-container element independently. */
+   guard made the entire block a no-op on every single page load.
+
+   PHASE D1: the remaining floating "live activity" popup (live-feed.php,
+   previously included below and hidden here via #lf-container CSS) has
+   been removed from every page — it's superseded by the Homepage's own
+   Recent Platform Activity section. Floating third-party activity toasts
+   no longer appear on any authenticated page. */
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 <?php include 'spin_wheel.php'; ?>
 </body>

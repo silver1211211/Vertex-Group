@@ -220,6 +220,18 @@ body {
   .pd-roi-val { font-size:19px; }
   .plan-chip { padding:10px 14px; font-size:12.5px; }
 }
+
+/* Premium VIP journey redesign — presentation only */
+.vip-hero{margin:20px 20px 0;padding:30px;border-radius:28px;background:linear-gradient(135deg,#101a34 0%,#172554 58%,#1d4ed8 150%);color:#fff;position:relative;overflow:hidden;box-shadow:0 22px 55px rgba(15,23,42,.24)}
+.vx-shell{max-width:980px!important}.vx-intro{display:none}
+.vip-hero:before,.vip-hero:after{content:'';position:absolute;border-radius:50%;pointer-events:none}.vip-hero:before{width:260px;height:260px;right:-90px;top:-120px;background:rgba(96,165,250,.19)}.vip-hero:after{width:170px;height:170px;right:12%;bottom:-125px;background:rgba(255,255,255,.07)}
+.vip-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);gap:30px;align-items:center;position:relative;z-index:1}.vip-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:100px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#bfdbfe}.vip-eyebrow i{color:#fbbf24}.vip-hero h1{font-size:clamp(29px,4vw,44px);line-height:1.05;letter-spacing:-.045em;margin:16px 0 11px;max-width:560px}.vip-hero-copy{font-size:14px;line-height:1.65;color:rgba(255,255,255,.68);max-width:540px}.vip-hero-points{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}.vip-hero-point{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;color:rgba(255,255,255,.82)}.vip-hero-point i{color:#86efac}
+.vip-balance-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:21px;padding:21px;backdrop-filter:blur(10px)}.vip-balance-label{font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#bfdbfe}.vip-balance-value{font-size:31px;font-weight:900;letter-spacing:-.035em;margin:7px 0 16px}.vip-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vip-mini-stat{padding:11px;border-radius:12px;background:rgba(4,10,28,.22)}.vip-mini-val{font-size:13px;font-weight:850}.vip-mini-lbl{font-size:9px;color:rgba(255,255,255,.55);margin-top:3px;text-transform:uppercase;letter-spacing:.05em}
+.vip-content-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(290px,.75fr);gap:18px;padding:20px}.vip-main,.vip-side{min-width:0}.vip-main .vx-section,.vip-side .vx-section{padding:0;margin-bottom:18px}.vip-side{position:relative}.vip-side-inner{position:sticky;top:calc(var(--top-h) + 18px)}
+.vip-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.vip-step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;min-width:0}.vip-step-num{width:28px;height:28px;border-radius:9px;background:#eff6ff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;margin-bottom:10px}.vip-step-title{font-size:12px;font-weight:800;color:var(--ink);margin-bottom:3px}.vip-step-copy{font-size:10.5px;line-height:1.4;color:var(--muted)}
+.plan-chips{padding:3px 2px 10px}.plan-chip{min-width:76px;text-align:center}.plan-chip.active{background:linear-gradient(135deg,#172554,#2563eb);border-color:#2563eb}.plan-detail{margin-top:10px;border-radius:24px;padding:24px}.pd-top{padding-bottom:15px;border-bottom:1px solid var(--border)}.cycle-card{background:linear-gradient(145deg,#fff,#f8fbff)}.info-card{border-radius:18px}.status-card{background:linear-gradient(145deg,#111b34,#1e3a8a)}
+@media(max-width:900px){.vip-hero-grid,.vip-content-grid{grid-template-columns:1fr}.vip-side-inner{position:static}.vip-balance-card{max-width:420px}.vip-content-grid{padding-top:16px}}
+@media(max-width:640px){.vip-hero{margin:12px 12px 0;padding:23px 19px;border-radius:22px}.vip-hero h1{font-size:30px}.vip-hero-grid{gap:22px}.vip-content-grid{padding:14px 12px}.vip-steps{grid-template-columns:1fr 1fr}.vip-balance-card{padding:17px}.vip-hero-points{gap:10px 14px}.plan-detail{padding:18px}.vx-section-head{margin-bottom:10px}}
 </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
 <link rel="icon" type="image/svg+xml" href="../public/assets/images/brand/favicon.svg">
@@ -230,6 +242,22 @@ body {
 
 <main>
   <div class="vx-shell">
+
+    <section class="vip-hero anim">
+      <div class="vip-hero-grid">
+        <div>
+          <div class="vip-eyebrow"><i class="fa-solid fa-crown"></i> Vertex VIP Membership</div>
+          <h1>Build your next earning cycle.</h1>
+          <p class="vip-hero-copy">Explore fourteen progressive VIP plans, compare returns clearly, and activate the level that fits your available deposited balance.</p>
+          <div class="vip-hero-points"><span class="vip-hero-point"><i class="fa-solid fa-circle-check"></i> 18-hour cycles</span><span class="vip-hero-point"><i class="fa-solid fa-circle-check"></i> Principal plus profit</span><span class="vip-hero-point"><i class="fa-solid fa-circle-check"></i> One active plan</span></div>
+        </div>
+        <div class="vip-balance-card">
+          <div class="vip-balance-label">Deposited balance</div>
+          <div class="vip-balance-value">$<?php echo number_format((float)$user['total_deposited'],2);?></div>
+          <div class="vip-mini-grid"><div class="vip-mini-stat"><div class="vip-mini-val"><?php echo count($tiers);?></div><div class="vip-mini-lbl">VIP plans</div></div><div class="vip-mini-stat"><div class="vip-mini-val">18 hrs</div><div class="vip-mini-lbl">Per cycle</div></div></div>
+        </div>
+      </div>
+    </section>
 
     <section class="vx-intro anim">
       <h1>Investment Plans</h1>
@@ -261,6 +289,16 @@ body {
     </section>
 
     <!-- IMPORTANT INFO -->
+    <section class="vx-section anim">
+      <div class="vx-section-head"><h2>How each cycle works</h2></div>
+      <div class="vip-steps">
+        <div class="vip-step"><div class="vip-step-num">01</div><div class="vip-step-title">Choose</div><div class="vip-step-copy">Compare VIP levels and select a plan.</div></div>
+        <div class="vip-step"><div class="vip-step-num">02</div><div class="vip-step-title">Activate</div><div class="vip-step-copy">Confirm using your deposited balance.</div></div>
+        <div class="vip-step"><div class="vip-step-num">03</div><div class="vip-step-title">Mature</div><div class="vip-step-copy">Your investment runs for 18 hours.</div></div>
+        <div class="vip-step"><div class="vip-step-num">04</div><div class="vip-step-title">Claim</div><div class="vip-step-copy">Receive principal and profit together.</div></div>
+      </div>
+    </section>
+
     <section class="vx-section anim" style="padding-bottom:8px;">
       <div class="vx-section-head"><h2>Important Investment Information</h2></div>
       <div class="info-card">
@@ -498,7 +536,6 @@ renderChips();
 document.addEventListener('DOMContentLoaded', loadCurrentInvestment);
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 </body>
 </html>

@@ -697,7 +697,6 @@ document.addEventListener('DOMContentLoaded', function(){
 });
 </script>
 
-<?php include 'live-feed.php'; ?>
 <?php include 'support-widget.php'; ?>
 </body>
 </html>
