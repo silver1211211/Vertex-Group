@@ -1,0 +1,2 @@
+<?php
+require_once __DIR__.'/../config.php';require_login();header('Content-Type: application/json; charset=utf-8');global $pdo;$uid=(int)$_SESSION['user_id'];$s=$pdo->prepare('SELECT entry_reference,account_bucket,entry_type,direction,amount,currency,description,status,created_at FROM user_ledger_entries WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 200');$s->execute([$uid]);json_success($s->fetchAll(PDO::FETCH_ASSOC));

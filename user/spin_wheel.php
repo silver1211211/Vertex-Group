@@ -524,6 +524,34 @@ canvas#sw-canvas {
   .sw-wheel-outer { width: 220px; height: 220px; }
   canvas#sw-canvas { width: 220px; height: 220px; }
 }
+
+/* Vertex blue presentation — spin rules and prize logic remain unchanged. */
+.sw-overlay{background:rgba(15,23,42,.58);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.sw-modal{max-width:390px;border-radius:24px;border:1px solid #dbe5f3;box-shadow:0 28px 70px rgba(15,42,99,.24)}
+.sw-modal::before{height:4px;background:linear-gradient(90deg,#0f2a63,#2563eb,#60a5fa)}
+.sw-sparkles{display:none}
+.sw-head{padding:18px 18px 0}
+.sw-title{font-size:18px;color:#111b31;gap:11px}
+.sw-title-icon{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,#1d4ed8,#2563eb);box-shadow:0 8px 20px rgba(37,99,235,.25)}
+.sw-close{width:40px;height:40px;border-radius:12px;background:#f8fafc;border:1px solid #dbe5f3;color:#64748b;font-size:15px}
+.sw-close:hover{background:#eff6ff;color:#2563eb;border-color:#bfdbfe;transform:none}
+.sw-chances-row{padding-top:12px}
+.sw-chances-pill{background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;padding:8px 16px}
+.sw-chances-pill i,.sw-chances-pill strong{color:#2563eb}
+.sw-wheel-wrap{padding-top:20px}
+.sw-ring{background:linear-gradient(145deg,#dbeafe,#2563eb);animation:none;box-shadow:0 0 0 5px #eff6ff,0 12px 32px rgba(37,99,235,.20)}
+.sw-pointer{border-top-color:#2563eb;filter:drop-shadow(0 3px 7px rgba(37,99,235,.35))}
+.sw-spin-btn{background:linear-gradient(145deg,#2563eb,#0f2a63);box-shadow:0 8px 24px rgba(37,99,235,.32),inset 0 1px 3px rgba(255,255,255,.28)}
+.sw-spin-btn:hover{box-shadow:0 10px 30px rgba(37,99,235,.38),inset 0 1px 3px rgba(255,255,255,.28)}
+.sw-hint{color:#64748b;padding-bottom:10px}
+.sw-footer{background:#f8fafc;border-top:1px solid #e2e8f0;padding:14px 20px 16px}
+.sw-invite-note{color:#64748b}.sw-invite-note i,.sw-invite-note strong{color:#2563eb}
+.sw-float-menu{border-color:#dbe5f3;box-shadow:-5px 0 24px rgba(37,99,235,.12)}
+.sw-float-btn{color:#2563eb}.sw-float-btn:hover{background:#eff6ff;color:#1d4ed8}
+.sw-float-btn::before{background:#2563eb}.sw-badge{background:#2563eb;box-shadow:0 2px 8px rgba(37,99,235,.3)}
+.sw-win-title{background:linear-gradient(135deg,#0f2a63,#2563eb);-webkit-background-clip:text;background-clip:text}
+.sw-win-claim{background:linear-gradient(135deg,#2563eb,#0f2a63);box-shadow:0 8px 24px rgba(37,99,235,.28)}
+@media(max-width:420px){.sw-overlay{padding:12px}.sw-modal{max-width:340px;border-radius:20px}.sw-head{padding:15px 15px 0}.sw-title-icon,.sw-close{width:36px;height:36px}.sw-footer{padding:12px 15px 14px}}
 </style>
 
 <!-- Floating side menu -->
@@ -654,18 +682,18 @@ canvas#sw-canvas {
 
   /* Legacy wheel segments; module is intentionally de-emphasized in primary navigation. */
   var SEGMENTS = [
-    { label: '$0.66',  color: '#E8541B', prize: 0.66,  landable: true  },
-    { label: '$5,180', color: '#2D0050', prize: null,   landable: false },
-    { label: '$1.66',  color: '#8B21C5', prize: 1.66,  landable: true  },
-    { label: '$980',   color: '#1A0030', prize: null,   landable: false },
-    { label: '$0.66',  color: '#F06530', prize: 0.66,  landable: true  },
-    { label: '$380',   color: '#3D0070', prize: null,   landable: false },
-    { label: '$1.66',  color: '#7A1FB0', prize: 1.66,  landable: true  },
-    { label: '$680',   color: '#2B2B2B', prize: null,   landable: false },
-    { label: '$0.66',  color: '#E8541B', prize: 0.66,  landable: true  },
-    { label: '$180',   color: '#280048', prize: null,   landable: false },
-    { label: '$1.66',  color: '#D4B896', prize: 1.66,  landable: true  },
-    { label: '$1,580', color: '#2D0050', prize: null,   landable: false }
+    { label: '$0.66',  color: '#2563EB', prize: 0.66,  landable: true  },
+    { label: '$5,180', color: '#0F2A63', prize: null,   landable: false },
+    { label: '$1.66',  color: '#3B82F6', prize: 1.66,  landable: true  },
+    { label: '$980',   color: '#172554', prize: null,   landable: false },
+    { label: '$0.66',  color: '#1D4ED8', prize: 0.66,  landable: true  },
+    { label: '$380',   color: '#1E3A8A', prize: null,   landable: false },
+    { label: '$1.66',  color: '#60A5FA', prize: 1.66,  landable: true  },
+    { label: '$680',   color: '#334155', prize: null,   landable: false },
+    { label: '$0.66',  color: '#2563EB', prize: 0.66,  landable: true  },
+    { label: '$180',   color: '#0F2A63', prize: null,   landable: false },
+    { label: '$1.66',  color: '#93C5FD', prize: 1.66,  landable: true  },
+    { label: '$1,580', color: '#1E40AF', prize: null,   landable: false }
   ];
 
   var N = SEGMENTS.length, SA = 2 * Math.PI / N;

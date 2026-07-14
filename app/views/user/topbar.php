@@ -1,34 +1,35 @@
 <?php
 // app/views/user/topbar.php
 //
-// Global Layout Consistency pass — shared app header, matching the
-// Homepage (index.php) navbar exactly (position, height, padding,
-// blur, left-aligned logo). Extracted so every page renders the
-// identical markup, the same way app/views/user/bottom_nav.php
-// already guarantees identical bottom-nav markup across pages.
+// Global header — identical markup on every tab page (Dashboard, Tasks,
+// Team, VIP, Profile). Only the "Vertex Group" wordmark is shown; no
+// page-name label ever appears beside it (the page content itself
+// communicates where the user is).
+//
+// Fixed right-side icon group, same everywhere: Notification Bell,
+// Telegram, Gift (Lucky Spin), Menu. This file only owns the header
+// shell markup — each icon's behavior comes from a shared partial the
+// consuming page also includes:
+//   - Bell:     app/views/user/notifications.php (openNotif/closeNotif)
+//   - Telegram: app/views/user/telegram_modal.php (openTelegramModal)
+//   - Gift:     user/spin_wheel.php (openSpinner)
+//   - Menu:     app/views/user/account_menu.php (openAccountMenu)
 //
 // Usage:
-//   $topbarTag = 'Investment Plans';   // small label next to the wordmark; omit/empty for none
-//   $topbarActiveId = 'tbActiveBadge'; // optional: id for a JS-toggled "Active" badge; omit for none
-//   $topbarRight = '<button ...>...</button>'; // optional: raw HTML for the right side
-//                                                 (e.g. a notification bell) — takes
-//                                                 priority over $topbarActiveId when set,
-//                                                 so a page can have real functional
-//                                                 controls while still sharing the exact
-//                                                 same header structure/spacing/height.
 //   require __DIR__ . '/../app/views/user/topbar.php';
-$topbarTag = $topbarTag ?? '';
-$topbarActiveId = $topbarActiveId ?? null;
-$topbarRight = $topbarRight ?? null;
 ?>
 <nav class="navbar anim">
   <div class="nav-brand">
     <span class="vg-wordmark">Vertex Group</span>
-    <?php if ($topbarTag !== ''): ?><span class="nav-page-tag"><?php echo htmlspecialchars($topbarTag); ?></span><?php endif; ?>
   </div>
-  <?php if ($topbarRight !== null): ?>
-  <?php echo $topbarRight; ?>
-  <?php elseif ($topbarActiveId): ?>
-  <span class="nav-active-badge" id="<?php echo htmlspecialchars($topbarActiveId); ?>" hidden><i class="fa-solid fa-circle-check"></i> Active</span>
-  <?php endif; ?>
+  <div class="nav-actions">
+    <button class="nav-ic-btn" onclick="openNotif()" aria-label="Notifications">
+      <i class="fa-regular fa-bell"></i>
+      <span class="nav-ic-badge" id="bell-badge" hidden></span>
+    </button>
+  </div>
 </nav>
+<?php
+if (empty($topbarOwnNotifications)) require __DIR__ . '/notifications.php';
+?>
+<script src="../public/assets/js/notifications.js"></script>

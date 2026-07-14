@@ -6,6 +6,16 @@ require_login();
  $user = get_logged_in_user();
  $page_title = t('recharge', 'Recharge');
  $api_token = $user['auth_token'];
+ $minimum_deposit = max(0, (float)get_setting('min_deposit_amount', 10));
+ $deposit_networks = oxapay_static_networks();
+ $deposit_assets = oxapay_static_assets();
+ $asset_priority = ['USDT|BSC','USDT|Ethereum','USDT|Tron','USDT|Polygon','USDT|The Open Network','BTC|Bitcoin','ETH|Ethereum','BNB|BSC','TRX|Tron'];
+ usort($deposit_assets, static function(array $a,array $b) use ($asset_priority): int {
+   $ak=$a['currency'].'|'.$a['network']; $bk=$b['currency'].'|'.$b['network'];
+   $ai=array_search($ak,$asset_priority,true); $bi=array_search($bk,$asset_priority,true);
+   $ai=$ai===false?999:$ai; $bi=$bi===false?999:$bi;
+   return $ai===$bi?strcmp($a['name'],$b['name']):($ai<=>$bi);
+ });
 ?>
 
 <!DOCTYPE html>
@@ -19,6 +29,8 @@ require_login();
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="../public/assets/css/user-navigation.css">
+<link rel="stylesheet" href="../public/assets/css/vertex-app-shell.css?v=3">
 <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
 <style>
 /* ══════════════════════════════════════════
@@ -66,6 +78,7 @@ body {
   font-family:'Barlow',sans-serif;
   background:var(--cream); color:var(--gray-900);
   min-height:100vh;
+  padding-top:var(--top-h,72px);
   padding-bottom:calc(var(--nav-h)+28px);
   overflow-x:hidden; -webkit-font-smoothing:antialiased;
 }
@@ -129,6 +142,7 @@ body {
 
 /* ── PAGE WRAP ── */
 .page-wrap { max-width:560px; margin:0 auto; padding:0 16px; }
+.balance-hero{display:none}.page-wrap{max-width:640px;padding:0 16px}.section-card{max-width:100%;margin:24px auto 0}.header{background:#f5f7fb!important}.network-btn.active{background:#eff6ff;border-color:#2563eb;color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.08)}.sc-icon{background:#eff6ff;border-color:#dbeafe;color:#2563eb}.check-ring,.copy-btn{background:#2563eb}.generate-btn{width:100%;margin-top:14px;padding:14px;border:0;border-radius:12px;background:#2563eb;color:#fff;font-weight:800;cursor:pointer}.generate-btn:disabled{background:var(--gray-200);color:var(--gray-400);cursor:not-allowed}
 
 /* ── SECTION CARD ── */
 .section-card {
@@ -138,6 +152,7 @@ body {
   transition:box-shadow .2s;
 }
 .section-card:hover { box-shadow:var(--sh); }
+.section-card{border-color:#dbe5f3!important;border-top:3px solid #2563eb!important;box-shadow:0 12px 32px rgba(37,99,235,.07)!important}
 .sc-header { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
 .sc-icon {
   width:36px; height:36px;
@@ -148,13 +163,14 @@ body {
 .sc-title { font-size:11px; font-weight:800; color:var(--gray-400); text-transform:uppercase; letter-spacing:.08em; }
 
 /* ── NETWORK GRID ── */
-.network-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
+.network-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:9px; }
+.legacy-network-grid{display:none!important}
 .network-btn {
-  position:relative; padding:18px 12px; background:var(--white);
+  position:relative; height:54px; min-height:54px; padding:6px 8px; background:var(--white);overflow:hidden;
   border:1.5px solid var(--gray-200); border-radius:var(--r);
   color:var(--gray-400); cursor:pointer; font-size:12px; font-weight:700;
-  transition:all .2s var(--ease); text-align:center;
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+  transition:all .2s var(--ease); text-align:left;
+  display:grid; grid-template-columns:28px minmax(0,1fr); align-items:center; gap:8px;
 }
 .network-btn:hover  { border-color:rgba(232,84,27,.3); color:var(--gray-700); transform:translateY(-1px); }
 .network-btn:active { transform:scale(.97); }
@@ -164,14 +180,12 @@ body {
   color:var(--rp);
   box-shadow:0 0 0 3px rgba(232,84,27,.08);
 }
-.net-icon { font-size:22px; transition:transform .2s var(--spring); }
+.net-icon { width:42px;height:42px;border-radius:50%;font-size:19px;transition:transform .2s var(--spring);display:flex!important;align-items:center;justify-content:center;background:#10a37f;color:#fff!important;grid-row:1/3; }
 .network-btn.active .net-icon { transform:scale(1.1); }
-.net-name { font-weight:800; font-size:13px; }
+.net-name { font-weight:800; font-size:12px;color:#1e293b;align-self:end;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
 .net-tag {
-  font-size:9px; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
-  color:var(--gray-400); background:var(--gray-50);
-  padding:3px 9px; border-radius:4px;
-  border:1px solid var(--gray-200); transition:all .2s;
+  font-size:8px; font-weight:800; letter-spacing:.03em; text-transform:uppercase;
+  color:#94a3b8;background:transparent;padding:0;border:0;transition:all .2s;align-self:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .network-btn.active .net-tag { color:var(--rp); background:rgba(232,84,27,.06); border-color:rgba(232,84,27,.2); }
 
@@ -185,13 +199,58 @@ body {
   transform:scale(0); transition:transform .25s var(--spring);
 }
 .network-btn.active .check-ring { transform:scale(1); }
+.net-icon-img{width:28px;height:28px;border-radius:50%;padding:5px;background:#fff;box-shadow:0 2px 6px rgba(15,23,42,.10);grid-row:1/3;object-fit:contain}.network-btn.active .net-icon-img{transform:scale(1.06)}
+.net-icon-stack{position:relative;width:28px;height:28px;grid-row:1/3}.net-icon-stack .net-icon-img{position:absolute;inset:0;z-index:2;grid-row:auto}.net-icon-fallback{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#eff6ff;color:#2563eb;font-size:8px;font-weight:900;z-index:1}
+.deposit-page-intro{width:calc(100% - 32px);max-width:608px;margin:20px auto 0;padding:20px 22px;border-radius:20px;background:linear-gradient(145deg,#0f2a63,#173b7a);color:#fff;box-shadow:0 16px 34px rgba(15,42,99,.16)}
+.deposit-page-intro h1{font-size:22px;font-weight:850;margin:0 0 5px}.deposit-page-intro p{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.68);margin:0}.deposit-page-intro i{color:#93c5fd;margin-right:7px}
+@media(max-width:640px){.deposit-page-intro{margin:12px 14px 0;border-radius:17px;padding:17px 18px}.deposit-page-intro h1{font-size:19px}}
+.net-bitcoin{background:#f7931a}.net-ethereum{background:#627eea}.net-base{background:#0052ff}.net-tron{background:#ef0027}.net-bsc{background:#f3ba2f;color:#111!important}.net-polygon{background:#8247e5}.net-ton{background:#0098ea}.net-doge{background:#c2a633}.net-litecoin{background:#345d9d}.net-solana{background:#111}.net-monero{background:#ff6600}.net-bch{background:#0ac18e}
+@media(max-width:640px){.network-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:370px){.network-grid{grid-template-columns:repeat(2,1fr)}.network-btn{padding:10px 8px}}
 
 /* ── INLINE ADDRESS PANEL ── */
 .addr-panel {
   max-height:0; overflow:hidden; opacity:0;
   transition:max-height .55s var(--ease), opacity .35s ease;
 }
+.addr-panel{position:fixed;inset:0;z-index:600;max-height:none!important;background:rgba(15,23,42,.58);padding:20px;overflow-y:auto;display:none;opacity:1}.addr-panel.open{display:flex;align-items:center;justify-content:center}.addr-modal{width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow-y:auto;background:#fff;border-radius:22px;padding:22px;margin:auto;box-shadow:0 24px 60px rgba(15,23,42,.22);position:relative;animation:modalIn .2s ease-out}.addr-modal-close{position:absolute;right:16px;top:16px;width:34px;height:34px;border:1px solid var(--gray-200);border-radius:10px;background:#fff;color:var(--gray-500);cursor:pointer;z-index:2}.ap-sep{display:none}@keyframes modalIn{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}@media(max-width:560px){.page-wrap{padding:0 14px}.addr-panel{padding:14px}.addr-modal{border-radius:18px;max-height:calc(100vh - 28px);padding:18px}}
 .addr-panel.open { max-height:1000px; opacity:1; }
+
+/* Final compact deposit dialog */
+.section-card{transform:none!important}
+.addr-panel{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;z-index:5000!important;padding:16px!important;overflow-x:hidden!important;overflow-y:auto!important;background:rgba(15,23,42,.62)!important}
+.addr-panel.open{display:flex!important;align-items:flex-start!important;justify-content:center!important}
+.addr-modal{width:100%!important;max-width:360px!important;max-height:none!important;overflow:hidden!important;border-radius:16px!important;padding:15px!important;margin:auto!important}
+.ap-net-bar,.qr-scan-label,.addr-label,.polling-bar{display:none!important}
+.qr-block{background:#fff!important;padding:4px!important;margin:0 0 14px!important;border-radius:0!important}
+.qr-frame{padding:6px!important;border:1px solid var(--gray-200)!important;border-radius:10px!important;width:max-content!important;margin:auto!important}
+.qr-frame #qrcode canvas,.qr-frame #qrcode img{width:128px!important;height:128px!important}
+.address-copy-row{display:flex;align-items:stretch;gap:7px;margin-bottom:12px}
+.address-copy-row .addr-box{flex:1;min-width:0;min-height:40px;margin:0!important;padding:8px 10px!important;border:1px solid var(--gray-200)!important;border-radius:9px!important;background:#f8fafc!important;display:flex!important;align-items:center!important}
+.address-copy-row .addr-text{font-size:11px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+.address-copy-row .copy-btn{width:48px!important;min-width:48px!important;min-height:40px!important;margin:0!important;padding:0 7px!important;border-radius:9px!important;box-shadow:none!important;background:#2563eb!important;font-size:10px!important}
+.address-copy-row .copy-btn span{display:none!important}
+.address-copy-row .copy-btn.copied{width:58px!important;min-width:58px!important;background:#2563eb!important}
+.address-copy-row .copy-btn.copied i{display:none!important}
+.address-copy-row .copy-btn.copied span{display:inline!important}
+.ap-instructions{margin:0!important;padding:10px 12px!important;border:1px solid var(--gray-200)!important;border-radius:10px!important;background:#f8fafc!important}
+.inst-title{font-size:12px!important;font-weight:800!important;text-transform:none!important;letter-spacing:0!important;margin-bottom:5px!important}
+.inst-item{display:block!important;padding:2px 0!important;border:0!important;font-size:10.5px!important;line-height:1.35!important;color:var(--gray-500)!important}
+.inst-item strong{font-weight:800!important;color:var(--gray-700)!important}
+.trust-strip,.security-banner{display:none!important}
+@media(max-width:560px){.addr-panel{padding:12px!important}.addr-modal{max-width:340px!important;max-height:calc(100vh - 24px)!important;padding:16px 14px!important}.qr-frame #qrcode canvas,.qr-frame #qrcode img{width:124px!important;height:124px!important}}
+@media(max-width:560px){.addr-modal{max-height:none!important}}
+.deposit-guide{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px auto 0;max-width:640px}
+.deposit-info-card{background:#fff;border:1px solid var(--gray-200);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.05)}
+.deposit-info-head{display:flex;align-items:center;gap:10px;padding:15px 17px;border-bottom:1px solid var(--gray-200)}
+.deposit-info-icon{width:34px;height:34px;border-radius:10px;background:#eff6ff;color:#2563eb;display:flex;align-items:center;justify-content:center;font-size:13px}
+.deposit-info-title{font-size:14px;font-weight:850;color:#172033}
+.deposit-info-body{padding:14px 17px}
+.deposit-step{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:12px;line-height:1.45;color:#64748b}
+.deposit-step-num{width:22px;height:22px;flex:0 0 22px;border-radius:7px;background:#eff6ff;color:#2563eb;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:850}
+.deposit-rule{display:flex;gap:9px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #eef2f7;font-size:12px;line-height:1.45;color:#64748b}
+.deposit-rule:last-child{border-bottom:0}.deposit-rule i{color:#2563eb;margin-top:3px;font-size:10px}.deposit-rule strong{color:#334155;font-weight:800}
+@media(max-width:640px){.deposit-guide{grid-template-columns:1fr;margin-top:12px}.deposit-info-card{border-radius:16px}}
 
 .ap-sep { height:1px; background:var(--gray-200); margin:18px 0 16px; }
 
@@ -393,18 +452,11 @@ body {
 </head>
 <body>
 
-<!-- TOPBAR -->
-<div class="topbar">
-  <a class="back-btn" onclick="window.history.back()" href="#">
-    <i class="fa-solid fa-chevron-left"></i>
-  </a>
-  <div class="header-info">
-    <div class="header-title">Recharge Account</div>
-    <div class="header-sub">Deposit USDT securely</div>
-  </div>
-  <div class="header-badge">
-    <div class="pulse-dot"></div>LIVE
-  </div>
+<?php require __DIR__ . '/../app/views/user/topbar.php'; ?>
+
+<div class="deposit-page-intro anim" style="--d:0.02s">
+  <h1><i class="fa-solid fa-circle-plus"></i>Deposit funds</h1>
+  <p>Choose an asset and network below to generate your permanent deposit address.</p>
 </div>
 
 <!-- BALANCE HERO -->
@@ -427,37 +479,53 @@ body {
       <div class="sc-title">Choose Network</div>
     </div>
 
-    <div class="network-grid">
-      <button class="network-btn" onclick="selectNetwork('TRON','TRC20',this)">
+    <div class="network-grid legacy-network-grid">
+      <button class="network-btn" onclick="selectNetwork('Tron','TRC20',this)">
         <div class="check-ring"><i class="fa-solid fa-check"></i></div>
-        <i class="fa-solid fa-circle-nodes net-icon" style="color:var(--rp)"></i>
-        <div class="net-name">TRC20</div>
-        <div class="net-tag">Tron</div>
+        <img class="net-icon-img" src="https://cdn.simpleicons.org/tron/EF0027" alt="Tron"><div class="net-name">Tron</div><div class="net-tag">TRC20 · TRX / USDT</div>
       </button>
       <button class="network-btn" onclick="selectNetwork('BSC','BEP20',this)">
         <div class="check-ring"><i class="fa-solid fa-check"></i></div>
-        <i class="fa-solid fa-circle-nodes net-icon" style="color:var(--rp)"></i>
-        <div class="net-name">BEP20</div>
-        <div class="net-tag">Recommended</div>
+        <img class="net-icon-img" src="https://cdn.simpleicons.org/bnbchain/F0B90B" alt="BNB Chain"><div class="net-name">BNB Chain</div><div class="net-tag">BEP20 · BNB / USDT</div>
       </button>
-      <button class="network-btn" onclick="selectNetwork('ETH','ERC20',this)">
+      <button class="network-btn" onclick="selectNetwork('Ethereum','ERC20',this)">
         <div class="check-ring"><i class="fa-solid fa-check"></i></div>
-        <i class="fa-brands fa-ethereum net-icon" style="color:var(--gray-500)"></i>
-        <div class="net-name">ERC20</div>
-        <div class="net-tag">Ethereum</div>
+        <img class="net-icon-img" src="https://cdn.simpleicons.org/ethereum/627EEA" alt="Ethereum"><div class="net-name">Ethereum</div><div class="net-tag">ERC20 · ETH / USDT / USDC</div>
       </button>
-      <button class="network-btn" onclick="selectNetwork('POLYGON','Polygon',this)">
+      <button class="network-btn" onclick="selectNetwork('Polygon','Polygon',this)">
         <div class="check-ring"><i class="fa-solid fa-check"></i></div>
-        <i class="fa-solid fa-circle-nodes net-icon" style="color:#8B5CF6"></i>
-        <div class="net-name">Polygon</div>
-        <div class="net-tag">MATIC</div>
+        <img class="net-icon-img" src="https://cdn.simpleicons.org/polygon/8247E5" alt="Polygon"><div class="net-name">Polygon</div><div class="net-tag">Polygon PoS · POL / USDT</div>
       </button>
+      <button class="network-btn" onclick="selectNetwork('The Open Network','TON',this)">
+        <div class="check-ring"><i class="fa-solid fa-check"></i></div>
+        <img class="net-icon-img" src="https://cdn.simpleicons.org/ton/0098EA" alt="TON"><div class="net-name">TON</div><div class="net-tag">Open Network · TON / USDT</div>
+      </button>
+      <button class="network-btn" onclick="selectNetwork('Bitcoin','Bitcoin',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/bitcoin/F7931A" alt="Bitcoin"><div class="net-name">Bitcoin</div><div class="net-tag">Bitcoin · BTC</div></button>
+      <button class="network-btn" onclick="selectNetwork('Base','Base',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/base/0052FF" alt="Base"><div class="net-name">Base</div><div class="net-tag">Base · ETH</div></button>
+      <button class="network-btn" onclick="selectNetwork('Dogecoin','Dogecoin',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/dogecoin/C2A633" alt="Dogecoin"><div class="net-name">Dogecoin</div><div class="net-tag">Dogecoin · DOGE</div></button>
+      <button class="network-btn" onclick="selectNetwork('Litecoin','Litecoin',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/litecoin/A6A9AA" alt="Litecoin"><div class="net-name">Litecoin</div><div class="net-tag">Litecoin · LTC</div></button>
+      <button class="network-btn" onclick="selectNetwork('Solana','Solana',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/solana/9945FF" alt="Solana"><div class="net-name">Solana</div><div class="net-tag">Solana · SOL</div></button>
+      <button class="network-btn" onclick="selectNetwork('DigiByte','DigiByte',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/digibyte/0066CC" alt="DigiByte"><div class="net-name">DigiByte</div><div class="net-tag">DigiByte · DGB</div></button>
+      <button class="network-btn" onclick="selectNetwork('Monero','Monero',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/monero/FF6600" alt="Monero"><div class="net-name">Monero</div><div class="net-tag">Monero · XMR</div></button>
+      <button class="network-btn" onclick="selectNetwork('BitcoinCash','Bitcoin Cash',this)"><div class="check-ring"><i class="fa-solid fa-check"></i></div><img class="net-icon-img" src="https://cdn.simpleicons.org/bitcoincash/0AC18E" alt="Bitcoin Cash"><div class="net-name">Bitcoin Cash</div><div class="net-tag">BitcoinCash · BCH</div></button>
+    </div>
+
+    <div class="network-grid asset-network-grid">
+      <?php foreach ($deposit_assets as $asset): ?>
+      <button class="network-btn" onclick='selectAsset(<?php echo json_encode($asset['currency']); ?>,<?php echo json_encode($asset['network']); ?>,<?php echo json_encode($asset['network_label']); ?>,this)'>
+        <div class="check-ring"><i class="fa-solid fa-check"></i></div>
+        <span class="net-icon-stack"><span class="net-icon-fallback"><?php echo htmlspecialchars(substr($asset['currency'],0,3)); ?></span><img class="net-icon-img" src="https://cdn.simpleicons.org/<?php echo rawurlencode($asset['icon']); ?>/<?php echo rawurlencode($asset['color']); ?>" alt="<?php echo htmlspecialchars($asset['name']); ?>" onerror="this.style.display='none'"></span>
+        <div class="net-name"><?php echo htmlspecialchars($asset['name']); ?></div>
+        <div class="net-tag"><?php echo htmlspecialchars($asset['currency'].' · '.$asset['network_label']); ?></div>
+      </button>
+      <?php endforeach; ?>
     </div>
 
     <div class="addr-panel" id="addrPanel">
+      <div class="addr-modal"><button class="addr-modal-close" onclick="closeAddressModal()" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
       <div class="ap-sep"></div>
       <div class="ap-net-bar">
-        <i class="fa-solid fa-circle-nodes"></i>
+        <img id="apNetIcon" src="" alt="" style="width:20px;height:20px;border-radius:50%;background:#fff;padding:3px">
         <span id="apNetLabel">TRC20</span>
         &nbsp;· Deposit Address
       </div>
@@ -475,44 +543,59 @@ body {
         <div class="addr-label">
           <i class="fa-solid fa-wallet"></i>Wallet Address
         </div>
+        <div class="address-copy-row">
         <div class="addr-box">
           <div class="addr-text" id="depositAddress">—</div>
         </div>
         <button class="copy-btn" id="copyBtn" onclick="copyAddress()">
-          <i class="fa-regular fa-copy"></i>Copy Address
+          <i class="fa-regular fa-copy"></i><span>Copy</span>
         </button>
+        </div>
         <div class="polling-bar" id="pollingBar">
           <div class="polling-dot"></div>
           <div class="polling-text">Monitoring blockchain for your deposit…</div>
         </div>
         <div class="ap-instructions">
-          <div class="inst-title"><i class="fa-solid fa-circle-info"></i>Deposit Instructions</div>
+          <div class="inst-title">Rules</div>
           <div class="inst-item">
-            <div class="inst-ic green"><i class="fa-solid fa-qrcode"></i></div>
             <div>Scan the QR code or copy the address above to send your deposit.</div>
           </div>
           <div class="inst-item">
-            <div class="inst-ic red"><i class="fa-solid fa-triangle-exclamation"></i></div>
-            <div><strong>Only send USDT</strong> on the selected network. Other tokens will be permanently lost.</div>
+            <div><strong>Minimum deposit:</strong> $<?php echo number_format($minimum_deposit,2);?>.</div>
           </div>
           <div class="inst-item">
-            <div class="inst-ic orange"><i class="fa-solid fa-arrow-down"></i></div>
-            <div>Minimum deposit is <strong>2 USDT</strong>. Smaller amounts will not be credited.</div>
-          </div>
-          <div class="inst-item">
-            <div class="inst-ic green"><i class="fa-solid fa-bolt"></i></div>
-            <div>Your account is credited <strong>automatically</strong> after network confirmation.</div>
+            <div><strong>Arrival time:</strong> Deposits usually arrive automatically within about 3 minutes after confirmation.</div>
           </div>
         </div>
       </div>
+      </div>
     </div>
+  </div>
+
+  <div class="deposit-guide anim" style="--d:0.14s">
+    <section class="deposit-info-card">
+      <div class="deposit-info-head"><div class="deposit-info-icon"><i class="fa-solid fa-arrow-down"></i></div><div class="deposit-info-title">How to deposit</div></div>
+      <div class="deposit-info-body">
+        <div class="deposit-step"><span class="deposit-step-num">1</span><span>Select the asset and blockchain network you want to use.</span></div>
+        <div class="deposit-step"><span class="deposit-step-num">2</span><span>Scan the QR code or copy your permanent deposit address.</span></div>
+        <div class="deposit-step"><span class="deposit-step-num">3</span><span>Send funds and wait for the required blockchain confirmations.</span></div>
+      </div>
+    </section>
+    <section class="deposit-info-card">
+      <div class="deposit-info-head"><div class="deposit-info-icon"><i class="fa-solid fa-shield-halved"></i></div><div class="deposit-info-title">Deposit rules</div></div>
+      <div class="deposit-info-body">
+        <div class="deposit-rule"><i class="fa-solid fa-check"></i><span><strong>Minimum deposit:</strong> $<?php echo number_format($minimum_deposit,2);?>.</span></div>
+        <div class="deposit-rule"><i class="fa-solid fa-check"></i><span><strong>Correct network:</strong> Send only through the network selected above.</span></div>
+        <div class="deposit-rule"><i class="fa-solid fa-check"></i><span><strong>Automatic credit:</strong> Deposits usually arrive within about 3 minutes after confirmation.</span></div>
+      </div>
+    </section>
   </div>
 
   <!-- TRUST STRIP -->
   <div class="trust-strip anim" style="--d:0.14s">
     <div class="ts-cell">
       <div class="ts-icon"><i class="fa-solid fa-bolt"></i></div>
-      <div class="ts-label">Instant Credit</div>
+      <div class="ts-label">Automatic Credit</div>
     </div>
     <div class="ts-cell">
       <div class="ts-icon"><i class="fa-solid fa-lock"></i></div>
@@ -528,8 +611,8 @@ body {
   <div class="security-banner anim" style="--d:0.2s">
     <div class="sb-icon"><i class="fa-solid fa-shield-halved"></i></div>
     <div class="sb-text">
-      <div class="sb-title">Enterprise-Grade Security</div>
-      <div class="sb-sub">All deposits are encrypted, monitored and auto-credited on confirmation.</div>
+      <div class="sb-title">Secure Deposit Processing</div>
+      <div class="sb-sub">Deposits are monitored and credited automatically after confirmation.</div>
     </div>
   </div>
 
@@ -551,18 +634,29 @@ let currentAddress   = null;
 let currentAddressId = null;
 let pollingInterval  = null;
 let toastTimer       = null;
+let selectedNetwork  = null;
+let selectedLabel    = null;
+let selectedCurrency = 'USDT';
+
+/* Keep the modal at viewport level so transformed page sections cannot constrain it. */
+var addressPanel=document.getElementById('addrPanel');
+if(addressPanel&&addressPanel.parentNode!==document.body)document.body.appendChild(addressPanel);
 
 function rcToast(title,msg,type,duration){duration=duration===undefined?3000:duration;var el=document.getElementById('rcToast');var ico=document.getElementById('rcToastIcon');var icons={success:'fa-circle-check',error:'fa-circle-xmark',info:'fa-circle-info',loading:'fa-spinner fa-spin'};ico.className='fa-solid '+(icons[type]||'fa-circle-info');el.className='rc-toast show '+(type||'info');document.getElementById('rcToastTitle').textContent=title||'';document.getElementById('rcToastMsg').textContent=msg||'';clearTimeout(toastTimer);if(duration>0)toastTimer=setTimeout(function(){el.classList.remove('show');},duration);}
 
-function selectNetwork(network,label,btn){document.querySelectorAll('.network-btn').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');document.getElementById('apNetLabel').textContent=label;document.getElementById('apLoading').style.display='block';document.getElementById('apContent').classList.remove('active');document.getElementById('pollingBar').classList.remove('active');document.getElementById('qrcode').innerHTML='';document.getElementById('addrPanel').classList.add('open');setTimeout(function(){document.getElementById('addrPanel').scrollIntoView({behavior:'smooth',block:'nearest'});},120);getDepositAddress(network);}
+function selectNetwork(network,label,btn){selectedNetwork=network;selectedLabel=label;document.querySelectorAll('.network-btn').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');var icon=btn.querySelector('.net-icon-img');var modalIcon=document.getElementById('apNetIcon');if(icon&&modalIcon){modalIcon.src=icon.src;modalIcon.alt=icon.alt;}generateSelectedAddress();}
+function selectAsset(currency,network,label,btn){selectedCurrency=currency;selectNetwork(network,currency+' · '+label,btn);}
+function generateSelectedAddress(){if(!selectedNetwork)return;document.getElementById('apNetLabel').textContent=selectedLabel;document.getElementById('apLoading').style.display='block';document.getElementById('apContent').classList.remove('active');document.getElementById('pollingBar').classList.remove('active');document.getElementById('qrcode').innerHTML='';document.getElementById('addrPanel').classList.add('open');document.body.style.overflow='hidden';getDepositAddress(selectedNetwork);}
+function closeAddressModal(){document.getElementById('addrPanel').classList.remove('open');document.body.style.overflow='';}
 
-async function getDepositAddress(network){currentAddress=null;currentAddressId=null;if(pollingInterval){clearInterval(pollingInterval);pollingInterval=null;}try{var response=await fetch('../api/get_deposit_address.php',{method:'POST',headers:{'Content-Type':'application/json','X-User-Token':authToken},body:JSON.stringify({currency:'USDT',network:network})});var data=await response.json();if(data.success&&data.data&&data.data.address){currentAddress=data.data.address;currentAddressId=data.data.address_id;document.getElementById('depositAddress').textContent=currentAddress;new QRCode(document.getElementById('qrcode'),{text:currentAddress,width:176,height:176,colorDark:'#1A1A1A',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});document.getElementById('apLoading').style.display='none';document.getElementById('apContent').classList.add('active');setTimeout(function(){document.getElementById('pollingBar').classList.add('active');startDepositPolling();},700);}else{throw new Error(data.message||'Failed to get deposit address');}}catch(error){document.getElementById('apLoading').style.display='none';document.getElementById('addrPanel').classList.remove('open');document.querySelectorAll('.network-btn').forEach(function(b){b.classList.remove('active');});rcToast('Error',error.message,'error',5000);}}
+async function getDepositAddress(network){currentAddress=null;currentAddressId=null;if(pollingInterval){clearInterval(pollingInterval);pollingInterval=null;}try{var response=await fetch('../api/get_deposit_address.php',{method:'POST',headers:{'Content-Type':'application/json','X-User-Token':authToken},body:JSON.stringify({currency:selectedCurrency,network:network})});var data=await response.json();if(data.success&&data.data&&data.data.address){currentAddress=data.data.address;currentAddressId=data.data.address_id;document.getElementById('depositAddress').textContent=currentAddress;new QRCode(document.getElementById('qrcode'),{text:currentAddress,width:176,height:176,colorDark:'#1A1A1A',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});document.getElementById('apLoading').style.display='none';document.getElementById('apContent').classList.add('active');setTimeout(function(){document.getElementById('pollingBar').classList.add('active');startDepositPolling();},700);}else{throw new Error(data.message||'Failed to get deposit address');}}catch(error){document.getElementById('apLoading').style.display='none';closeAddressModal();document.querySelectorAll('.network-btn').forEach(function(b){b.classList.remove('active');});rcToast('Error',error.message,'error',5000);}}
 
-function copyAddress(){if(!currentAddress)return;var btn=document.getElementById('copyBtn');var p=(navigator.clipboard&&navigator.clipboard.writeText)?navigator.clipboard.writeText(currentAddress):Promise.resolve().then(function(){var inp=document.createElement('input');inp.value=currentAddress;Object.assign(inp.style,{position:'fixed',opacity:'0'});document.body.appendChild(inp);inp.select();document.execCommand('copy');document.body.removeChild(inp);});p.then(function(){btn.classList.add('copied');btn.innerHTML='<i class="fa-solid fa-check"></i> Copied Successfully!';rcToast('Copied!','Wallet address copied to clipboard.','success',2500);setTimeout(function(){btn.classList.remove('copied');btn.innerHTML='<i class="fa-regular fa-copy"></i> Copy Address';},2500);}).catch(function(){rcToast('Error','Could not copy. Please copy manually.','error',3000);});}
+function copyAddress(){if(!currentAddress)return;var btn=document.getElementById('copyBtn');var p=(navigator.clipboard&&navigator.clipboard.writeText)?navigator.clipboard.writeText(currentAddress):Promise.resolve().then(function(){var inp=document.createElement('input');inp.value=currentAddress;Object.assign(inp.style,{position:'fixed',opacity:'0'});document.body.appendChild(inp);inp.select();document.execCommand('copy');document.body.removeChild(inp);});p.then(function(){btn.classList.add('copied');btn.innerHTML='<i class="fa-solid fa-check"></i><span>Copied</span>';setTimeout(function(){btn.classList.remove('copied');btn.innerHTML='<i class="fa-regular fa-copy"></i><span>Copy</span>';},2000);}).catch(function(){rcToast('Error','Could not copy. Please copy manually.','error',3000);});}
 
 function startDepositPolling(){if(pollingInterval)clearInterval(pollingInterval);pollingInterval=setInterval(async function(){if(!currentAddressId)return;try{var response=await fetch('../api/check_new_deposits.php',{method:'POST',headers:{'Content-Type':'application/json','X-User-Token':authToken},body:JSON.stringify({address_id:currentAddressId})});var data=await response.json();if(data.success&&data.data&&data.data.new_deposits>0){clearInterval(pollingInterval);pollingInterval=null;document.getElementById('pollingBar').classList.remove('active');document.getElementById('addrPanel').classList.remove('open');document.querySelectorAll('.network-btn').forEach(function(b){b.classList.remove('active');});rcToast('🎉 Deposit Received!',data.data.total_amount+' USDT credited to your account.','success',0);setTimeout(function(){window.location.href='dashboard.php';},3200);}}catch(e){console.error(e);}},5000);}
 
 window.addEventListener('beforeunload',function(){if(pollingInterval)clearInterval(pollingInterval);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAddressModal();});
 </script>
 
 <?php include 'support-widget.php'; ?>

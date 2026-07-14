@@ -8,12 +8,6 @@ $page_title = t('task', 'Investments');
 $svip_tier  = get_svip_tier($user['svip_level']);
 
 global $pdo;
-$stmt = $pdo->prepare("SELECT id FROM telegram_channel_rewards WHERE user_id = ? LIMIT 1");
-$stmt->execute([$user['id']]);
-$tgRewardClaimed = (bool) $stmt->fetch();
-unset($stmt);
-
-$tgRewardAmount = round((float) get_setting('telegram_reward_amount', 0.50), 2);
 $tgChannelUrl   = 'https://t.me/+qqFig0vWOAw0YTQ0';
 ?>
 
@@ -29,6 +23,7 @@ $tgChannelUrl   = 'https://t.me/+qqFig0vWOAw0YTQ0';
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="../public/assets/css/user-navigation.css">
+<link rel="stylesheet" href="../public/assets/css/vertex-app-shell.css?v=3">
 <style>
 /* ══════════════════════════════════════════════════════════
    VERTEX GROUP — INVESTMENTS PAGE
@@ -182,20 +177,18 @@ body {
 .vx-loading i { font-size:22px; color:var(--blue); animation:spin 1s linear infinite; display:inline-block; }
 .vx-error { padding:24px 20px; text-align:center; color:var(--red); background:var(--red-bg); border:1px solid #fecaca; border-radius:var(--r-lg); font-size:13px; font-weight:600; }
 
-/* ── ONE-TIME BONUS ── */
-.vx-bonus-section { padding:22px var(--pad) 0; }
+/* ── TELEGRAM CHATTING GROUP ── */
+.vx-bonus-section { padding:0; }
 .vx-section-head { margin-bottom:12px; }
 .vx-section-head h2 { font-family:'Barlow',sans-serif; font-size:16px; font-weight:800; color:var(--ink); }
-.tg-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg); padding:18px; box-shadow:var(--sh-sm); display:flex; gap:14px; align-items:flex-start; }
-.tg-ic { width:46px; height:46px; border-radius:14px; background:#2AABEE; display:flex; align-items:center; justify-content:center; font-size:20px; color:#fff; flex-shrink:0; }
-.tg-body { flex:1; min-width:0; }
-.tg-title { font-size:14px; font-weight:800; color:var(--ink); margin-bottom:4px; }
-.tg-desc { font-size:12px; color:var(--ink-2); line-height:1.55; margin-bottom:12px; }
-.tg-reward { font-size:13px; font-weight:800; color:#2AABEE; margin-bottom:12px; }
-.tg-btn { background:#2AABEE; color:#fff; border:none; border-radius:9px; padding:11px 18px; font-size:12.5px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; gap:7px; transition:opacity .15s; }
+.tg-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg); padding:40px 20px; box-shadow:var(--sh-sm); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; width:100%; min-height:376px; }
+.tg-ic { font-size:28px; color:#2AABEE; margin-bottom:20px; display:flex; align-items:center; justify-content:center; }
+.tg-body { width:100%; min-width:0; display:flex; flex-direction:column; align-items:center; }
+.tg-title { font-size:15px; font-weight:800; color:var(--ink); margin-bottom:4px; }
+.tg-desc { font-size:13px; color:var(--muted); line-height:1.55; margin-bottom:16px; max-width:280px; }
+.tg-btn { background:var(--blue); color:#fff; border:none; border-radius:12px; padding:14px 28px; min-width:190px; font-size:13px; font-weight:800; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; gap:7px; transition:opacity .15s; text-decoration:none; box-shadow:0 8px 20px rgba(37,85,220,.18); }
 .tg-btn:hover { opacity:.9; }
 .tg-btn:disabled { opacity:.6; cursor:not-allowed; }
-.tg-done { display:flex; align-items:center; gap:8px; color:var(--green); font-weight:800; font-size:13px; background:var(--green-bg); border:1px solid #bbf7d0; border-radius:9px; padding:10px 14px; }
 
 /* ── TOAST ── */
 .toast {
@@ -212,7 +205,7 @@ body {
 
 /* ── DESKTOP: two-column layout ── */
 @media (min-width:1024px) {
-  .vx-desktop-grid { display:grid; grid-template-columns:1.4fr 1fr; gap:24px; align-items:start; }
+  .vx-desktop-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:start; }
 }
 </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
@@ -220,12 +213,7 @@ body {
 </head>
 <body>
 
-<div class="topbar anim">
-  <div class="vx-tb-inner">
-    <span class="vg-wordmark">Vertex Group</span>
-    <span class="vx-tb-sub">Investments</span>
-  </div>
-</div>
+<?php require __DIR__ . '/../app/views/user/topbar.php'; ?>
 
 <main>
   <div class="vx-shell">
@@ -272,30 +260,18 @@ body {
       </div>
 
       <div>
-        <!-- ONE-TIME BONUS -->
+        <!-- TELEGRAM CHATTING GROUP -->
         <section class="vx-bonus-section anim">
-          <div class="vx-section-head"><h2>One-time bonus</h2></div>
-          <?php if (!$tgRewardClaimed): ?>
           <div class="tg-card" id="tgCard">
             <div class="tg-ic"><i class="fa-brands fa-telegram"></i></div>
             <div class="tg-body">
-              <div class="tg-title">Join our Telegram community</div>
-              <div class="tg-desc">Follow Vertex Group on Telegram for platform updates. This one-time bonus is credited once, for the life of your account.</div>
-              <div class="tg-reward">$<?php echo number_format($tgRewardAmount, 2); ?> reward</div>
-              <button class="tg-btn" id="tgBtn" onclick="claimTelegramBonus()">
-                <i class="fa-brands fa-telegram"></i> Join Channel
-              </button>
+              <div class="tg-title">Join our chatting group</div>
+              <div class="tg-desc">Chat with other investors and stay connected with the Vertex Group community.</div>
+              <a class="tg-btn" href="<?php echo htmlspecialchars($tgChannelUrl); ?>" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-telegram"></i> Join Group
+              </a>
             </div>
           </div>
-          <?php else: ?>
-          <div class="tg-card" id="tgCard">
-            <div class="tg-ic"><i class="fa-brands fa-telegram"></i></div>
-            <div class="tg-body">
-              <div class="tg-title">Join our Telegram community</div>
-              <div class="tg-done"><i class="fa-solid fa-circle-check"></i> Completed — $<?php echo number_format($tgRewardAmount, 2); ?> credited</div>
-            </div>
-          </div>
-          <?php endif; ?>
         </section>
       </div>
     </div>
@@ -505,31 +481,6 @@ async function claimInvestment(id, btn){
     btn.disabled = false; btn.innerHTML = orig;
   }
   _claiming = false;
-}
-
-/* ── Telegram one-time bonus ── */
-async function claimTelegramBonus(){
-  var btn = document.getElementById('tgBtn');
-  if (!btn || btn.disabled) return;
-  window.open(TG_CHANNEL_URL, '_blank', 'noopener,noreferrer');
-  btn.disabled = true; btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Claiming…';
-  try{
-    const r = await fetch('../api/claim_telegram_reward.php', {method:'POST', credentials:'same-origin', headers:{'Content-Type':'application/json'}});
-    const d = await r.json();
-    if (d.success || r.status === 409){
-      var card = document.getElementById('tgCard');
-      var amt = d.data && d.data.reward ? money(d.data.reward) : '';
-      card.querySelector('.tg-body').innerHTML = '<div class="tg-title">Join our Telegram community</div>'
-        + '<div class="tg-done"><i class="fa-solid fa-circle-check"></i> Completed'+(amt?' — $'+amt+' credited':'')+'</div>';
-      if (d.success) showToast('Reward claimed!','ok');
-    } else {
-      showToast(d.message||'Failed to claim reward.','err');
-      btn.disabled = false; btn.innerHTML = '<i class="fa-brands fa-telegram"></i> Join Channel';
-    }
-  }catch(e){
-    showToast('Network error. Try again.','err');
-    btn.disabled = false; btn.innerHTML = '<i class="fa-brands fa-telegram"></i> Join Channel';
-  }
 }
 
 document.addEventListener('DOMContentLoaded', loadInvestments);

@@ -5,5 +5,49 @@ storage/local.env.php
 
 node_modules/
 logs/
-storage/
+storage/*
+!storage/.htaccess
 *error_log
+storage/config.php
+storage/install.lock
+storage/install-state/
+storage/logs/installation-report.json
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+local.env.php
+config.local.php
+
+# Credentials, keys, and signer material
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.secret
+private-key*
+private_key*
+credentials*.json
+service-account*.json
+
+# Runtime files, logs, sessions, caches, uploads, and backups
+storage/*
+!storage/.htaccess
+logs/
+cache/
+sessions/
+tmp/
+*.log
+*error_log
+*.zip
+*.tar
+*.tar.gz
+*.sql.gz
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

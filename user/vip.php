@@ -183,11 +183,11 @@ body {
 .info-card li { margin-bottom:5px; }
 
 /* ── CONFIRM SHEET ── */
-.confirm-overlay { position:fixed; inset:0; z-index:700; background:rgba(26,26,26,.5); display:none; align-items:flex-end; justify-content:center; }
+.confirm-overlay { position:fixed; inset:0; z-index:700; background:rgba(26,26,26,.5); display:none; align-items:center; justify-content:center; padding:20px; }
 .confirm-overlay.open { display:flex; animation:fadeIn .2s ease; }
 .confirm-sheet {
-  background:var(--surface); width:100%; max-width:520px; border-radius:26px 26px 0 0;
-  padding:26px 22px calc(24px + env(safe-area-inset-bottom,0px));
+  background:var(--surface); width:100%; max-width:380px; border-radius:20px;
+  padding:22px;
   animation:popIn .3s var(--spring);
 }
 .cs-handle { width:36px; height:4px; background:var(--border); border-radius:2px; margin:0 auto 18px; }
@@ -201,6 +201,8 @@ body {
 .cs-foot { display:flex; gap:10px; }
 .cs-cancel { flex:1; padding:14px; background:var(--bg); border:1px solid var(--border); border-radius:12px; font-size:13.5px; font-weight:700; color:var(--ink-2); cursor:pointer; }
 .cs-confirm { flex:2; padding:14px; background:var(--blue); border:none; border-radius:12px; font-size:13.5px; font-weight:800; color:#fff; cursor:pointer; }
+.balance-notice { position:fixed; top:50%; left:50%; z-index:800; transform:translate(-50%,-50%) scale(.96); width:max-content; max-width:calc(100vw - 40px); padding:10px 14px; border:1px solid rgba(255,255,255,.18); border-radius:10px; background:rgba(15,23,42,.86); backdrop-filter:blur(8px); color:#fff; box-shadow:0 8px 24px rgba(0,0,0,.18); font-size:12px; font-weight:700; text-align:center; opacity:0; pointer-events:none; transition:opacity .16s,transform .16s; }
+.balance-notice.show { opacity:1; transform:translate(-50%,-50%) scale(1); }
 .cs-confirm:disabled { opacity:.6; cursor:not-allowed; }
 
 /* ── TOAST ── */
@@ -223,15 +225,20 @@ body {
 
 /* Premium VIP journey redesign — presentation only */
 .vip-hero{margin:20px 20px 0;padding:30px;border-radius:28px;background:linear-gradient(135deg,#101a34 0%,#172554 58%,#1d4ed8 150%);color:#fff;position:relative;overflow:hidden;box-shadow:0 22px 55px rgba(15,23,42,.24)}
-.vx-shell{max-width:980px!important}.vx-intro{display:none}
+.vx-shell{max-width:640px!important}.vip-hero{display:none}.vx-intro{display:block;padding-top:24px}
 .vip-hero:before,.vip-hero:after{content:'';position:absolute;border-radius:50%;pointer-events:none}.vip-hero:before{width:260px;height:260px;right:-90px;top:-120px;background:rgba(96,165,250,.19)}.vip-hero:after{width:170px;height:170px;right:12%;bottom:-125px;background:rgba(255,255,255,.07)}
 .vip-hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);gap:30px;align-items:center;position:relative;z-index:1}.vip-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:100px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#bfdbfe}.vip-eyebrow i{color:#fbbf24}.vip-hero h1{font-size:clamp(29px,4vw,44px);line-height:1.05;letter-spacing:-.045em;margin:16px 0 11px;max-width:560px}.vip-hero-copy{font-size:14px;line-height:1.65;color:rgba(255,255,255,.68);max-width:540px}.vip-hero-points{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}.vip-hero-point{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;color:rgba(255,255,255,.82)}.vip-hero-point i{color:#86efac}
 .vip-balance-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);border-radius:21px;padding:21px;backdrop-filter:blur(10px)}.vip-balance-label{font-size:10px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#bfdbfe}.vip-balance-value{font-size:31px;font-weight:900;letter-spacing:-.035em;margin:7px 0 16px}.vip-mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vip-mini-stat{padding:11px;border-radius:12px;background:rgba(4,10,28,.22)}.vip-mini-val{font-size:13px;font-weight:850}.vip-mini-lbl{font-size:9px;color:rgba(255,255,255,.55);margin-top:3px;text-transform:uppercase;letter-spacing:.05em}
 .vip-content-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(290px,.75fr);gap:18px;padding:20px}.vip-main,.vip-side{min-width:0}.vip-main .vx-section,.vip-side .vx-section{padding:0;margin-bottom:18px}.vip-side{position:relative}.vip-side-inner{position:sticky;top:calc(var(--top-h) + 18px)}
 .vip-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.vip-step{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:14px;min-width:0}.vip-step-num{width:28px;height:28px;border-radius:9px;background:#eff6ff;color:var(--blue);display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900;margin-bottom:10px}.vip-step-title{font-size:12px;font-weight:800;color:var(--ink);margin-bottom:3px}.vip-step-copy{font-size:10.5px;line-height:1.4;color:var(--muted)}
 .plan-chips{padding:3px 2px 10px}.plan-chip{min-width:76px;text-align:center}.plan-chip.active{background:linear-gradient(135deg,#172554,#2563eb);border-color:#2563eb}.plan-detail{margin-top:10px;border-radius:24px;padding:24px}.pd-top{padding-bottom:15px;border-bottom:1px solid var(--border)}.cycle-card{background:linear-gradient(145deg,#fff,#f8fbff)}.info-card{border-radius:18px}.status-card{background:linear-gradient(145deg,#111b34,#1e3a8a)}
+.plan-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;overflow:visible;padding:0;scroll-snap-type:none}.plan-chip{min-width:0;text-align:left;padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:20px;color:var(--ink);white-space:normal;box-shadow:0 5px 18px rgba(15,23,42,.04);transition:transform .18s var(--ease),border-color .18s var(--ease),box-shadow .18s var(--ease)}.plan-chip:hover{transform:translateY(-3px);border-color:#bfdbfe;box-shadow:0 12px 28px rgba(37,99,235,.09)}.plan-chip.active{background:#fff;color:var(--ink);border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),0 12px 28px rgba(37,99,235,.1)}
+.pc-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:13px}.pc-name{font-size:19px;font-weight:900;line-height:1;color:var(--blue);letter-spacing:-.02em}.pc-status{display:inline-flex;align-items:center;gap:4px;font-size:9px;font-weight:800;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--bg);color:var(--muted);border:1px solid var(--border)}.pc-status.available{background:var(--green-bg);border-color:#bbf7d0;color:var(--green)}.pc-status.current{background:var(--blue);border-color:var(--blue);color:#fff}.pc-group{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:#64748b;margin-bottom:15px}.pc-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:13px}.pc-metric{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:9px}.pc-metric-label{display:block;font-size:8.5px;font-weight:750;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:3px}.pc-metric-value{font-size:12px;font-weight:850;color:var(--ink)}.pc-profit{display:block;font-size:18px;font-weight:900;color:var(--green);margin-bottom:4px}.pc-total{display:block;font-size:10px;color:var(--muted);margin-bottom:14px}.pc-action{width:100%;border:0;border-radius:10px;padding:11px 8px;background:var(--blue);color:#fff;font:800 11px 'Urbane','Barlow',sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}.pc-action.secondary{background:var(--bg);color:var(--ink-2);border:1px solid var(--border)}.pc-action:disabled{cursor:default;opacity:.75}
+.vip-catchy{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:18px 20px 0;padding:14px 17px;border:1px solid #dbeafe;border-radius:15px;background:linear-gradient(90deg,#eff6ff,#fff);box-shadow:0 4px 14px rgba(37,99,235,.05)}.vip-catchy-main{display:flex;align-items:center;gap:11px;min-width:0}.vip-catchy-icon{width:36px;height:36px;border-radius:11px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}.vip-catchy-title{font-size:13px;font-weight:850;color:var(--ink)}.vip-catchy-copy{font-size:10.5px;color:var(--muted);margin-top:2px}.vip-catchy-balance{text-align:right;flex:none}.vip-catchy-balance small{display:block;font-size:8px;text-transform:uppercase;font-weight:800;color:var(--muted);letter-spacing:.05em}.vip-catchy-balance strong{font-size:15px;color:var(--blue)}
+.plan-detail{display:none}
+.vip-steps-section{display:none}
 @media(max-width:900px){.vip-hero-grid,.vip-content-grid{grid-template-columns:1fr}.vip-side-inner{position:static}.vip-balance-card{max-width:420px}.vip-content-grid{padding-top:16px}}
-@media(max-width:640px){.vip-hero{margin:12px 12px 0;padding:23px 19px;border-radius:22px}.vip-hero h1{font-size:30px}.vip-hero-grid{gap:22px}.vip-content-grid{padding:14px 12px}.vip-steps{grid-template-columns:1fr 1fr}.vip-balance-card{padding:17px}.vip-hero-points{gap:10px 14px}.plan-detail{padding:18px}.vx-section-head{margin-bottom:10px}}
+@media(max-width:640px){.vip-hero{margin:12px 12px 0;padding:23px 19px;border-radius:22px}.vip-hero h1{font-size:30px}.vip-hero-grid{gap:22px}.vip-content-grid{padding:14px 12px}.vip-steps{grid-template-columns:1fr 1fr}.vip-balance-card{padding:17px}.vip-hero-points{gap:10px 14px}.vx-section-head{margin-bottom:10px}.plan-chips{grid-template-columns:1fr}.plan-chip{padding:18px}.vip-catchy{margin:12px 12px 0;padding:12px}.vip-catchy-copy{display:none}}
 </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
 <link rel="icon" type="image/svg+xml" href="../public/assets/images/brand/favicon.svg">
@@ -264,6 +271,8 @@ body {
       <div class="vx-sub-label">VIP 1 – VIP 14 · 18-Hour Cycles</div>
     </section>
 
+    <div class="vip-catchy anim"><div class="vip-catchy-main"><span class="vip-catchy-icon"><i class="fa-solid fa-crown"></i></span><div><div class="vip-catchy-title">Choose the VIP plan that fits your balance</div><div class="vip-catchy-copy">Compare every plan clearly. One active investment at a time.</div></div></div><div class="vip-catchy-balance"><small>Deposited balance</small><strong>$<?php echo number_format((float)$user['total_deposited'],2);?></strong></div></div>
+
     <!-- 18-HOUR CYCLE -->
     <section class="vx-section anim">
       <div class="cycle-card">
@@ -277,19 +286,18 @@ body {
 
     <!-- CURRENT STATUS — only shown when the user actually has an active/claimable investment -->
     <section class="vx-section anim" id="statusSection" hidden>
-      <div class="vx-section-head"><h2>Current Status</h2></div>
       <div id="currentInvestment"></div>
     </section>
 
     <!-- PLAN NAVIGATION -->
     <section class="vx-section anim">
-      <div class="vx-section-head"><h2>Choose a Plan</h2></div>
+      <div class="vx-section-head"><h2><i class="fa-solid fa-layer-group" style="color:var(--blue);margin-right:6px"></i>All VIP Investment Tiers</h2></div>
       <div class="plan-chips" id="planChips" role="tablist" aria-label="VIP plan level"></div>
       <div id="planDetail" aria-live="polite"></div>
     </section>
 
     <!-- IMPORTANT INFO -->
-    <section class="vx-section anim">
+    <section class="vx-section anim vip-steps-section">
       <div class="vx-section-head"><h2>How each cycle works</h2></div>
       <div class="vip-steps">
         <div class="vip-step"><div class="vip-step-num">01</div><div class="vip-step-title">Choose</div><div class="vip-step-copy">Compare VIP levels and select a plan.</div></div>
@@ -317,6 +325,7 @@ body {
 <?php $currentNav = 'vip'; $bottomNavSpacer = true; require __DIR__ . '/../app/views/user/bottom_nav.php'; ?>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="balance-notice" id="balanceNotice" role="status" aria-live="polite"></div>
 
 <!-- CONFIRM SHEET -->
 <div class="confirm-overlay" id="confirmOverlay" onclick="if(event.target===this)closeConfirmSheet()">
@@ -350,6 +359,12 @@ function pct(v){ var p=parseFloat(v||0)*100; return (Math.round(p*100)/100).toSt
    transparently from the real 18-hour rate: (rate / 18) * 24. */
 function dailyPct(rate18h){ return pct((parseFloat(rate18h||0) / 18) * 24); }
 function escHtml(s){ var d=document.createElement('div'); d.textContent = (s===null||s===undefined)?'':String(s); return d.innerHTML; }
+function showInsufficient(required){
+  const need=Math.max(0,parseFloat(required)-USER_DEPOSITED), el=document.getElementById('balanceNotice');
+  el.textContent='Balance not enough. Need '+need.toLocaleString('en',{minimumFractionDigits:2,maximumFractionDigits:2})+' more USDT.';
+  el.classList.add('show'); clearTimeout(window._balanceNoticeTimer);
+  window._balanceNoticeTimer=setTimeout(function(){el.classList.remove('show');},2400);
+}
 
 let selectedLevel = PLANS.length ? PLANS[0].level : null;
 let hasActiveInvestment = false;
@@ -360,7 +375,21 @@ function renderChips(){
   const wrap = document.getElementById('planChips');
   if (!PLANS.length){ wrap.innerHTML = ''; return; }
   wrap.innerHTML = PLANS.map(function(p){
-    return '<button class="plan-chip' + (p.level===selectedLevel?' active':'') + '" role="tab" aria-selected="'+(p.level===selectedLevel)+'" onclick="selectPlan('+p.level+')">VIP ' + p.level + '</button>';
+    const current=hasActiveInvestment&&activeInvestmentLevel===p.level;
+    const available=!hasActiveInvestment&&USER_DEPOSITED>=p.principal;
+    const label=current?'Active':available?'Available':'Locked';
+    const state=current?' current':available?' available':'';
+    const group=p.level<=4?'Starter Tier':p.level<=9?'Growth Tier':'Premium Tier';
+    let action='';
+    if(current) action='<button class="pc-action secondary" disabled><i class="fa-solid fa-circle-check"></i> Investment active</button>';
+    else if(hasActiveInvestment) action='<button class="pc-action secondary" disabled><i class="fa-solid fa-lock"></i> Another plan is active</button>';
+    else if(available) action='<button class="pc-action" onclick="event.stopPropagation();openConfirmSheet('+p.level+')"><i class="fa-solid fa-bolt"></i> Activate plan</button>';
+    else action='<button class="pc-action" onclick="event.stopPropagation();showInsufficient('+p.principal+')"><i class="fa-solid fa-arrow-up"></i> '+money(Math.max(0,p.principal-USER_DEPOSITED))+' needed</button>';
+    return '<div class="plan-chip' + (p.level===selectedLevel?' active':'') + '" role="tab" tabindex="0" aria-selected="'+(p.level===selectedLevel)+'" onclick="selectPlan('+p.level+')">'
+      +'<div class="pc-top"><span class="pc-name">VIP '+p.level+'</span><span class="pc-status'+state+'"><i class="fa-solid fa-'+(current?'circle-dot':available?'check':'lock')+'"></i>'+label+'</span></div>'
+      +'<div class="pc-group">'+group+'</div>'
+      +'<div class="pc-metrics"><div class="pc-metric"><span class="pc-metric-label">Invest amount</span><span class="pc-metric-value">'+money(p.principal)+'</span></div><div class="pc-metric"><span class="pc-metric-label">Return</span><span class="pc-metric-value">'+pct(p.rate)+'</span></div><div class="pc-metric"><span class="pc-metric-label">Duration</span><span class="pc-metric-value">'+p.hours+' hours</span></div><div class="pc-metric"><span class="pc-metric-label">Total claim</span><span class="pc-metric-value">'+money(p.total_claim)+'</span></div></div>'
+      +'<span class="pc-profit">+'+money(p.profit)+' profit</span><span class="pc-total">Principal and profit paid together after maturity</span>'+action+'</div>';
   }).join('');
 }
 
@@ -392,7 +421,7 @@ function renderPlanDetail(){
     const need = Math.max(0, plan.principal - USER_DEPOSITED);
     badgeHtml = '<span class="pd-badge coming-next">Coming Next</span>';
     stateHtml = '<div class="pd-state coming-next"><i class="fa-solid fa-arrow-trend-up"></i> Upgrade requirement: ' + money(need) + ' more deposited balance needed.</div>';
-    actionHtml = '<a href="recharge.php" class="vx-btn vx-btn-outline"><i class="fa-solid fa-plus"></i> Recharge to Unlock</a>';
+    actionHtml = '<button class="vx-btn vx-btn-outline" onclick="showInsufficient('+plan.principal+')"><i class="fa-solid fa-lock"></i> Balance not enough</button>';
   } else {
     badgeHtml = '<span class="pd-badge available">Available</span>';
     actionHtml = '<button class="vx-btn vx-btn-primary" onclick="openConfirmSheet('+plan.level+')"><i class="fa-solid fa-bolt"></i> Activate ' + escHtml(plan.name) + '</button>';
@@ -430,7 +459,7 @@ function renderCurrentInvestment(active, claimable, serverNow){
   if (!inv){
     section.hidden = true;
     wrap.innerHTML = '';
-    renderPlanDetail();
+    renderChips();renderPlanDetail();
     return;
   }
 
@@ -467,7 +496,7 @@ function renderCurrentInvestment(active, claimable, serverNow){
     countdownTimer = setInterval(tick, 30000);
   }
 
-  renderPlanDetail();
+  renderChips();renderPlanDetail();
 }
 
 async function loadCurrentInvestment(){
@@ -477,8 +506,8 @@ async function loadCurrentInvestment(){
     if (!d.success) throw new Error(d.message || 'Failed');
     renderCurrentInvestment(d.data.active, d.data.claimable, d.data.server_now);
   }catch(e){
-    document.getElementById('statusSection').hidden = false;
-    document.getElementById('currentInvestment').innerHTML = '<div class="empty-status"><div class="empty-sub">We couldn\'t load your investment. Please try again.</div></div>';
+    document.getElementById('statusSection').hidden = true;
+    document.getElementById('currentInvestment').innerHTML = '';
   }
 }
 

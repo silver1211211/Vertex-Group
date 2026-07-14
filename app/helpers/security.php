@@ -57,6 +57,25 @@ function require_method(string $method): void {
     }
 }
 
+function password_policy_error(string $password): ?string {
+    if (strlen($password) < PASSWORD_MIN_LENGTH) return 'Password must be at least '.PASSWORD_MIN_LENGTH.' characters.';
+    if (!preg_match('/[A-Z]/', $password)) return 'Password must include an uppercase letter.';
+    if (!preg_match('/[a-z]/', $password)) return 'Password must include a lowercase letter.';
+    if (!preg_match('/\d/', $password)) return 'Password must include a number.';
+    if (!preg_match('/[^A-Za-z0-9]/', $password)) return 'Password must include a special character.';
+    return null;
+}
+
+function security_headers(bool $sensitive = true): void {
+    if (headers_sent()) return;
+    header('X-Frame-Options: DENY');
+    header('X-Content-Type-Options: nosniff');
+    header('Referrer-Policy: strict-origin-when-cross-origin');
+    header('Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()');
+    header("Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com data:; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'");
+    if ($sensitive) header('Cache-Control: no-store, private');
+}
+
 // Masks a secret for display, showing only that a value exists — never
 // its content or length-revealing partial characters. Matches the
 // pattern already used in admin/settings.php's Stored Settings viewer.

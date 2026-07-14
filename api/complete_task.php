@@ -144,6 +144,7 @@ try {
         $stmt->execute([$user['id'], $taskRecord['id'], $taskProfit]);
         
         $completionId = $pdo->lastInsertId();
+        ledger_credit_task($pdo,(int)$user['id'],(int)$completionId,(string)$taskProfit);
         
         // // Distribute referral commissions on task earnings
         // distribute_referral_commissions($user['id'], $taskProfit, 'task_earning');

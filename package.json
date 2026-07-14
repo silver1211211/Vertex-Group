@@ -8,6 +8,8 @@
     "test:blockchain": "node scripts/blockchain/test-wallet-service.js"
   },
   "dependencies": {
+    "@aws-sdk/client-kms": "^3.1085.0",
+    "@simplewebauthn/server": "^13.2.2",
     "ethers": "^6.17.0"
   }
 }

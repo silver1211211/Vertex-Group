@@ -1,0 +1,6 @@
+<?php
+require_once __DIR__.'/../../../config.php';
+require_once BASE_PATH.'/app/services/webauthn.php';
+header('Content-Type: application/json; charset=utf-8');header('Cache-Control: no-store, private');
+function passkey_input(): array {try{return json_decode(file_get_contents('php://input'),true,32,JSON_THROW_ON_ERROR)?:[];}catch(Throwable){json_error('Passkey request was not completed.',400);}}
+function passkey_safe_failure(Throwable $error,string $action,?int $adminId=null): never {global $pdo;$safe=$error instanceof PasskeyVerificationException?$error->safeCode:'WEBAUTHN_REJECTED';$lower=strtolower($safe);$event=str_contains($lower,'origin')?'passkey_wrong_origin':(str_contains($lower,'rp')?'passkey_wrong_rp':(str_contains($lower,'counter')||str_contains($lower,'replay')||str_contains(strtolower($error->getMessage()),'already used')?'passkey_replay_attempt':'passkey_'.$action.'_failed'));try{account_security_alert($pdo,$adminId,$event,$event==='passkey_replay_attempt'?'critical':'warning',['ip'=>admin_client_ip()]);log_security_event($adminId,$adminId?'admin':'system',$event,'blocked',['safe_code'=>$safe]);}catch(Throwable){}json_error('Passkey verification was not completed.',400);}

@@ -21,6 +21,7 @@ function calculate_svip_level($amount) {
             SELECT svip_level
             FROM svip_tiers
             WHERE unlock_amount <= {$amount}
+            AND svip_level > 0
             AND status = 'active'
             ORDER BY unlock_amount DESC
             LIMIT 1
@@ -37,7 +38,8 @@ function get_svip_tier($level) {
     global $pdo;
 
     try {
-        $stmt = $pdo->prepare("SELECT * FROM svip_tiers WHERE svip_level = ? LIMIT 1");
+        if ((int)$level < 1) return null;
+        $stmt = $pdo->prepare("SELECT * FROM svip_tiers WHERE svip_level = ? AND svip_level > 0 LIMIT 1");
         $stmt->execute([$level]);
         return $stmt->fetch();
     } catch (Exception $e) {
@@ -46,6 +48,6 @@ function get_svip_tier($level) {
 }
 
 function get_active_svip_tiers(PDO $pdo): array {
-    $stmt = $pdo->query("SELECT * FROM svip_tiers WHERE status='active' ORDER BY svip_level ASC");
+    $stmt = $pdo->query("SELECT * FROM svip_tiers WHERE status='active' AND svip_level > 0 ORDER BY svip_level ASC");
     return $stmt->fetchAll(PDO::FETCH_ASSOC);
 }

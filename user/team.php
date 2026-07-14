@@ -20,6 +20,7 @@ $referral_link = rtrim(PLATFORM_URL, '/') . '/user/register.php?ref=' . rawurlen
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="../public/assets/css/user-navigation.css">
+<link rel="stylesheet" href="../public/assets/css/vertex-app-shell.css?v=3">
 <style>
 /* ══════════════════════════════════════════════════════════
    VERTEX GROUP — TEAM PAGE
@@ -187,12 +188,7 @@ body {
 </head>
 <body>
 
-<div class="topbar anim">
-  <div class="vx-tb-inner">
-    <span class="vg-wordmark">Vertex Group</span>
-    <span class="vx-tb-sub">Team</span>
-  </div>
-</div>
+<?php require __DIR__ . '/../app/views/user/topbar.php'; ?>
 
 <main>
   <div class="vx-shell">

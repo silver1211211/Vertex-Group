@@ -1,4 +1,8 @@
 <?php
+http_response_code(410);
+header('Content-Type: application/json');
+echo json_encode(['success' => false, 'message' => 'Telegram bonuses are no longer available.']);
+exit;
 // api/claim_telegram_reward.php
 // One-time reward for joining the Vertex Group Telegram channel.
 // Amount is admin-configurable via admin_settings('telegram_reward_amount'),

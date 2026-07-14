@@ -77,21 +77,11 @@ CREATE TABLE IF NOT EXISTS svip_tiers (
 -- INSERT DEFAULT SVIP TIERS
 -- ============================================
 INSERT INTO svip_tiers (svip_level, unlock_amount, max_daily_profit, daily_tasks_limit, task_profit_per_completion) VALUES
-(0, 0.00, 1.30, 1, 1.30),
-(1, 16.00, 9.00, 1, 9.00),
-(2, 66.00, 38.00, 1, 38.00),
-(3, 166.00, 98.00, 1, 98.00),
-(4, 366.00, 225.00, 1, 225.00),
-(5, 777.00, 490.00, 1, 490.00),
-(6, 1555.00, 1010.00, 1, 1010.00),
-(7, 2666.00, 1813.00, 1, 1813.00),
-(8, 5888.00, 4122.00, 1, 4122.00),
-(9, 9999.00, 7199.00, 1, 7199.00),
-(10, 20000.00, 14800.00, 1, 14800.00),
-(11, 50000.00, 37500.00, 1, 37500.00),
-(12, 80000.00, 60800.00, 1, 60800.00),
-(13, 150000.00, 115500.00, 1, 115500.00),
-(14, 200000.00, 156000.00, 1, 156000.00);
+(1,17,.68,1,.68),(2,45,2.25,1,2.25),(3,95,5.70,1,5.70),
+(4,185,12.95,1,12.95),(5,350,28,1,28),(6,650,58.50,1,58.50),
+(7,1150,115,1,115),(8,2100,231,1,231),(9,4200,546,1,546),
+(10,8000,1200,1,1200),(11,15000,2700,1,2700),(12,30000,6000,1,6000),
+(13,60000,13800,1,13800),(14,150000,39000,1,39000);
 
 -- ============================================
 -- DEPOSITS TABLE
@@ -337,14 +327,41 @@ INSERT INTO admin_settings (setting_key, setting_value, setting_description) VAL
 ('platform_name', 'DollarTree', 'Platform name'),
 ('oxapay_api_key', '', 'OxaPay merchant API key'),
 ('oxapay_enabled', '1', 'Enable/disable cryptocurrency deposits'),
-('min_deposit_amount', '2', 'Minimum deposit amount in USDT'),
+('min_deposit_amount', '10', 'Minimum deposit amount in USDT'),
 ('min_withdrawal_amount', '9', 'Minimum withdrawal amount in USDT'),
-('withdrawal_fee_percentage', '0', 'Withdrawal fee percentage'),
+('withdrawal_fee_percentage', '2', 'Withdrawal fee percentage'),
+('oxapay_fee_percentage', '2', 'OxaPay merchant fee percentage'),
 ('daily_withdrawal_limit', '1', 'Maximum withdrawals per day per user'),
 ('auto_approve_withdrawals', '0', 'Auto-approve withdrawals (1) or manual (0)'),
 ('withdrawal_processing_time', '24', 'Withdrawal processing time in hours'),
 ('platform_announcement', 'Welcome to DollarTree investment platform!', 'Platform-wide announcement'),
 ('registration_bonus', '0', 'Bonus amount for new registrations');
+
+INSERT INTO admin_settings (setting_key, setting_value, setting_description) VALUES
+('admin_ip_restriction_enabled', '0', 'Restrict concealed admin route to approved IP addresses')
+ON DUPLICATE KEY UPDATE setting_key=VALUES(setting_key);
+
+CREATE TABLE IF NOT EXISTS admin_allowed_ips (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    ip_address VARCHAR(45) NOT NULL UNIQUE,
+    added_by_admin_id INT NOT NULL,
+    added_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    last_used_at DATETIME NULL,
+    status ENUM('active','inactive') NOT NULL DEFAULT 'active',
+    INDEX idx_admin_allowed_ips_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS admin_login_attempts (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    ip_address VARCHAR(45) NOT NULL,
+    identifier_hash CHAR(64) NOT NULL,
+    admin_id INT NULL,
+    succeeded TINYINT(1) NOT NULL DEFAULT 0,
+    user_agent VARCHAR(255) NULL,
+    attempted_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_admin_login_rate (ip_address, succeeded, attempted_at),
+    INDEX idx_admin_login_attempted (attempted_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 -- ============================================
 -- ANNOUNCEMENTS TABLE
@@ -389,8 +406,6 @@ CREATE TABLE IF NOT EXISTS activity_logs (
 -- Username: admin
 -- Password: admin123 (CHANGE THIS IMMEDIATELY)
 -- ============================================
-INSERT INTO users (username, email, password_hash, referral_code, is_admin, account_status) VALUES
-('admin', 'admin@dollartree.local', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'ADMIN001', TRUE, 'active');
 -- Password: admin123
 
 -- ============================================

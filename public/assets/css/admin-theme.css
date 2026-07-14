@@ -1,0 +1,15 @@
+/* Final shared theme layer: keeps legacy page-local styles on Admin tokens. */
+html[data-theme=dark] .content :is(.card,.stat-card,.ann-card,.msg-item,.comm-card-item,.user-card,.wd-card-item,.svip-card,.review-item,.review-stat,.sec-card,.security-card,.treasury-card,.network-card,.settings-card,.profile-card,.balance-card,.panel,.toolbar,.filter-panel,.user-list,.inbox-list,.thread-panel){background:var(--admin-surface)!important;border-color:var(--admin-border)!important;color:var(--admin-text-muted)}
+html[data-theme=dark] .content :is(.table-wrap,table,tbody,tr,td){background-color:var(--admin-surface)!important;border-color:var(--admin-border)!important}
+html[data-theme=dark] .content :is(thead,thead tr,thead th){background:var(--admin-surface-muted)!important;border-color:var(--admin-border)!important;color:var(--admin-text-muted)!important}
+html[data-theme=dark] .content tbody tr:hover td{background:color-mix(in srgb,var(--admin-primary) 7%,var(--admin-surface))!important}
+html[data-theme=dark] .content :is(input,select,textarea,.form-control,.search-input){background-color:var(--admin-surface-muted)!important;border-color:var(--admin-border-strong)!important;color:var(--admin-text)!important}
+html[data-theme=dark] .content :is(input,textarea)::placeholder{color:var(--admin-text-muted)!important}
+html[data-theme=dark] :is(.modal,.modal-head,.modal-body,.modal-foot,.profile-menu,.notification-panel,.command-dialog,.command-input,.command-body,.notification-item,.notification-summary a,.global-search-trigger,.status-chip,.tb-chip,.icon-btn,.profile-trigger){background-color:var(--admin-surface)!important;border-color:var(--admin-border)!important;color:var(--admin-text-muted)}
+html[data-theme=dark] :is(.modal-foot,.global-search-trigger,.command-result:hover,.command-result.active){background-color:var(--admin-surface-muted)!important}
+html[data-theme=dark] .content [style*="background:#fff"],html[data-theme=dark] .content [style*="background: #fff"],html[data-theme=dark] .content [style*="background:#FFF"],html[data-theme=dark] .content [style*="background: #FFF"],html[data-theme=dark] .content [style*="background:#FFFFFF"],html[data-theme=dark] .content [style*="background: #FFFFFF"]{background:var(--admin-surface)!important}
+html[data-theme=dark] .content [style*="background:#f7"],html[data-theme=dark] .content [style*="background: #f7"],html[data-theme=dark] .content [style*="background:#F7"],html[data-theme=dark] .content [style*="background: #F7"]{background:var(--admin-surface-muted)!important}
+html[data-theme=dark] .content :is(h1,h2,h3,h4,strong,label,.card-title,.sc-val){color:var(--admin-text)!important}
+html[data-theme=dark] .content :is(p,small,.muted,.form-hint){color:var(--admin-text-muted)!important}
+.content :is(.sec-score,.card-title i,.settings-empty>i){color:var(--admin-primary)!important}
+.content :is(a,button,input,select,textarea):focus-visible{outline-color:var(--admin-primary)!important;box-shadow:0 0 0 3px var(--admin-focus)!important}

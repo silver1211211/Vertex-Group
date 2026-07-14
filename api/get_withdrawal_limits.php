@@ -47,7 +47,7 @@ try {
     // Same canonical settings api/submit_withdrawal.php reads, so the
     // two endpoints never disagree about what the real limits are.
     $min_withdrawal   = max(0.01, (float)get_setting('min_withdrawal_amount', 0.01));
-    $fee_percentage   = (float)get_setting('withdrawal_fee_percentage', 16);
+    $fee_percentage   = (float)get_setting('withdrawal_fee_percentage', 2);
     $daily_limit      = (int)get_setting('daily_withdrawal_limit', 1);
     $withdrawals_open = get_setting('withdrawals_enabled', '1') !== '0';
 

@@ -1,0 +1,10 @@
+DROP TRIGGER IF EXISTS user_ledger_entries_no_update;
+DROP TRIGGER IF EXISTS user_ledger_entries_no_delete;
+DELETE FROM admin_settings WHERE setting_key IN('ledger_mode','ledger_shadow_started_at');
+ALTER TABLE withdrawals DROP COLUMN refund_ledger_reference, DROP COLUMN completion_ledger_reference, DROP COLUMN reservation_ledger_reference;
+ALTER TABLE investments DROP COLUMN completion_ledger_reference, DROP COLUMN principal_ledger_entry_id;
+ALTER TABLE pending_deposits DROP COLUMN ledger_entry_id;
+DROP TABLE IF EXISTS ledger_security_alerts;
+DROP TABLE IF EXISTS ledger_reconciliation_runs;
+DROP TABLE IF EXISTS user_ledger_entries;
+DROP TABLE IF EXISTS user_financial_accounts;

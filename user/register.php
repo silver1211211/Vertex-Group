@@ -492,6 +492,8 @@ body {
 }
 </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/css/intlTelInput.css">
+<link rel="stylesheet" href="../public/assets/css/auth-lite.css?v=1">
 <link rel="icon" type="image/svg+xml" href="../public/assets/images/brand/favicon.svg">
 </head>
 <body>
@@ -566,7 +568,7 @@ body {
                     <label class="fl">Password</label>
                     <div class="fw">
                         <i class="fa-solid fa-lock fi"></i>
-                        <input type="password" name="password" id="pw-e1" required placeholder="Minimum 6 characters" minlength="6" autocomplete="new-password">
+                        <input type="password" name="password" id="pw-e1" required placeholder="Minimum 8 characters" minlength="8" autocomplete="new-password">
                         <button type="button" class="tv" onclick="togglePw('pw-e1',this)"><i class="fa-regular fa-eye"></i></button>
                     </div>
                 </div>
@@ -574,7 +576,7 @@ body {
                     <label class="fl">Confirm password</label>
                     <div class="fw">
                         <i class="fa-solid fa-shield-halved fi"></i>
-                        <input type="password" name="confirm_password" id="pw-e2" required placeholder="Re-enter your password" autocomplete="new-password">
+                        <input type="password" name="confirm_password" id="pw-e2" required placeholder="Re-enter your password" minlength="8" autocomplete="new-password">
                         <button type="button" class="tv" onclick="togglePw('pw-e2',this)"><i class="fa-regular fa-eye"></i></button>
                     </div>
                 </div>
@@ -625,7 +627,7 @@ body {
                     <label class="fl">Password</label>
                     <div class="fw">
                         <i class="fa-solid fa-lock fi"></i>
-                        <input type="password" name="password" id="pw-p1" required placeholder="Minimum 6 characters" minlength="6" autocomplete="new-password">
+                        <input type="password" name="password" id="pw-p1" required placeholder="Minimum 8 characters" minlength="8" autocomplete="new-password">
                         <button type="button" class="tv" onclick="togglePw('pw-p1',this)"><i class="fa-regular fa-eye"></i></button>
                     </div>
                 </div>
@@ -633,7 +635,7 @@ body {
                     <label class="fl">Confirm password</label>
                     <div class="fw">
                         <i class="fa-solid fa-shield-halved fi"></i>
-                        <input type="password" name="confirm_password" id="pw-p2" required placeholder="Re-enter your password" autocomplete="new-password">
+                        <input type="password" name="confirm_password" id="pw-p2" required placeholder="Re-enter your password" minlength="8" autocomplete="new-password">
                         <button type="button" class="tv" onclick="togglePw('pw-p2',this)"><i class="fa-regular fa-eye"></i></button>
                     </div>
                 </div>
@@ -685,7 +687,17 @@ body {
 </div>
 <div style="height:60px;width:100%;display:block;pointer-events:none;flex-shrink:0;"></div>
 
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/intlTelInput.min.js"></script>
 <script>
+const phoneInput=document.getElementById('ph-num');
+const phonePicker=window.intlTelInput(phoneInput,{
+  initialCountry:'us',
+  separateDialCode:true,
+  countrySearch:true,
+  strictMode:true,
+  useFullscreenPopup:false
+});
+
 /* ===== COUNTRY DATA (preserved exactly) ===== */
 const COUNTRIES=[
   {i:'AF',f:'🇦🇫',n:'Afghanistan',d:'+93'},{i:'AL',f:'🇦🇱',n:'Albania',d:'+355'},{i:'DZ',f:'🇩🇿',n:'Algeria',d:'+213'},
@@ -810,11 +822,12 @@ async function handleReg(e,m){
     payload.password=pw;payload.confirm_password=cpw;
     payload.invitation_code=form.querySelector('[name="invitation_code"]').value.trim();
   }else{
-    const dc=document.getElementById('cc-val').value.replace(/-\d+$/,'');
+    const selectedCountry=phonePicker.getSelectedCountry();
+    const dc='+'+(selectedCountry?.dialCode||'1');
     const num=document.getElementById('ph-num').value.trim().replace(/^0+/,'').replace(/[^\d]/g,'');
     payload.phone=dc+num;payload.password=pw;payload.confirm_password=cpw;
     payload.invitation_code=form.querySelector('[name="invitation_code"]').value.trim();
-    payload.country_iso=document.getElementById('iso-val').value;
+    payload.country_iso=(selectedCountry?.iso2||'us').toUpperCase();
   }
   form.style.display='none';spin.classList.add('show');sub.disabled=true;
   try{

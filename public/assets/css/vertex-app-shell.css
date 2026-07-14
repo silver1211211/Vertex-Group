@@ -73,6 +73,7 @@
   --tl: var(--muted);
   --bd: var(--border);
 }
+[hidden]{display:none!important;}
 
 /* ── SHARED HEADER ── */
 .navbar {
@@ -90,15 +91,27 @@
 }
 .nav-brand { display:flex; align-items:center; gap:8px; min-width:0; flex-shrink:1; overflow:hidden; }
 .nav-brand .vg-wordmark { flex-shrink:0; white-space:nowrap; font-size:17px; }
-.nav-page-tag { font-size:12px; font-weight:700; color:var(--ink-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
-.nav-active-badge {
-  flex-shrink:0; display:inline-flex; align-items:center; gap:6px;
-  background:var(--green-bg); color:var(--green);
-  font-size:11px; font-weight:800; padding:6px 12px; border-radius:100px;
-  text-transform:uppercase; letter-spacing:.04em;
+
+/* ── Global header icon group (Bell / Telegram / Gift / Menu) ──
+   Fixed, identical set on every tab page — no page-name label is ever
+   shown next to the wordmark; the page itself communicates where the
+   user is. Each icon's behavior is wired by its own shared partial
+   (see app/views/user/topbar.php header comment). */
+.nav-actions { display:flex; align-items:center; gap:4px; flex-shrink:0; }
+.nav-ic-btn {
+  position:relative; width:38px; height:38px; border:none; border-radius:11px;
+  background:transparent; color:var(--ink-2); font-size:16.5px;
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer; transition:background .15s var(--ease), color .15s var(--ease);
+}
+.nav-ic-btn:hover { background:var(--bg); color:var(--ink); }
+.nav-ic-btn:active { transform:scale(.92); }
+.nav-ic-badge {
+  position:absolute; top:5px; right:5px; min-width:8px; height:8px; border-radius:50%;
+  background:var(--red); border:1.5px solid var(--surface);
 }
 @media (max-width:600px) { .navbar { padding: 0 16px; } }
-@media (max-width:374px) { .nav-page-tag { display:none; } }
+@media (max-width:374px) { .nav-actions { gap:0; } .nav-ic-btn { width:34px; height:34px; font-size:15px; } }
 
 /* ── STANDARDIZED CONTENT WIDTH ──
    Mobile is intentionally left alone (100% width, page-level padding
@@ -106,7 +119,7 @@
    920px depending on page). 640px is used as the one deliberate
    anchor across every page. ── */
 .vx-shell { max-width: 100%; margin: 0 auto; }
-@media (min-width:641px) { .vx-shell { max-width: 640px; } }
+@media (min-width:641px) { .vx-shell { width:100%; max-width:640px !important; } }
 
 /* ── SHARED CARD SYSTEM ── */
 .vx-card {
@@ -133,6 +146,10 @@
 .vx-btn-primary:disabled { background: var(--border); color: var(--muted); box-shadow: none; cursor: not-allowed; transform: none; }
 .vx-btn-outline { background: var(--surface); border: 1.5px solid var(--border); color: var(--ink); }
 .vx-btn-outline:hover { border-color: var(--ink); }
+.vx-btn-secondary { background:#eff6ff; color:var(--blue-dk); border:1px solid #dbeafe; }
+.vx-btn-success { background:var(--green); color:#fff; box-shadow:0 8px 20px rgba(21,128,61,.2); }
+.vx-btn-danger { background:var(--red); color:#fff; box-shadow:0 8px 20px rgba(185,28,28,.18); }
+.vx-btn:disabled,.vx-btn-disabled { background:var(--border); color:var(--muted); box-shadow:none; cursor:not-allowed; transform:none; }
 .vx-btn-loading { opacity: .7; pointer-events: none; }
 
 /* ── SHARED TYPOGRAPHY SCALE ── */
@@ -149,6 +166,87 @@
 .vx-badge.current     { background: #eff6ff; color: var(--blue-dk); }
 .vx-badge.locked      { background: var(--bg); color: var(--muted); }
 .vx-badge.coming-next { background: var(--amber-bg); color: var(--amber); }
+
+/* ── SHARED NOTIFICATION DROPDOWN ──
+   Extracted from dashboard.php (Phase D4). Previously a full-screen
+   bottom sheet; now a small top-right dropdown anchored under the bell
+   icon, matching the "premium dropdown, not bottom sheet" requirement.
+   The overlay itself stays transparent — it only exists to catch an
+   outside click and close the dropdown. */
+.n-overlay { position:fixed; inset:0; z-index:200; background:transparent; display:none; }
+.n-overlay.open { display:block; }
+.n-modal {
+  position:fixed; top:calc(var(--top-h) + 8px); right:16px; z-index:201;
+  width:100%; max-width:360px; max-height:min(480px,70vh);
+  background:var(--surface); border:1px solid var(--border); border-radius:18px;
+  box-shadow:var(--sh-lg); display:flex; flex-direction:column; overflow:hidden;
+  transform-origin:top right; animation:nDropIn .18s var(--spring);
+}
+@keyframes nDropIn { from{opacity:0; transform:scale(.94) translateY(-6px);} to{opacity:1; transform:scale(1) translateY(0);} }
+@media (max-width:480px) { .n-modal { right:12px; left:12px; max-width:none; width:auto; } }
+.n-head { padding:16px 20px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:var(--surface); z-index:2; }
+.n-title { font-size:16px; font-weight:800; color:var(--ink); }
+.n-close { background:var(--bg); border:1px solid var(--border); border-radius:10px; width:30px; height:30px; font-size:13px; color:var(--ink-2); cursor:pointer; }
+.n-body { overflow-y:auto; padding:6px 0; }
+.nm-item { padding:14px 20px; border-bottom:1px solid var(--border); display:flex; gap:12px; transition:background .18s; }
+.nm-item:last-child { border-bottom:none; }
+.nm-item:active { background:var(--bg); }
+.nm-ico { width:36px; height:36px; border-radius:50%; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:14px; }
+.nm-ico.g { background:var(--green-bg); color:var(--green); }
+.nm-ico.o { background:var(--amber-bg); color:var(--amber); }
+.nm-ico.r { background:var(--red-bg); color:var(--red); }
+.nm-ico.teal { background:#ecfeff; color:#0891b2; }
+.nm-ico.b { background:rgba(37,99,235,.08); color:var(--blue); }
+.nm-content { min-width:0; }
+.nm-title { font-size:13.5px; font-weight:600; margin-bottom:4px; line-height:1.4; color:var(--ink); }
+.nm-meta { font-size:11px; color:var(--muted); display:flex; align-items:center; gap:8px; }
+.nm-status { font-size:10px; font-weight:800; padding:2px 8px; border-radius:999px; text-transform:capitalize; }
+.nm-status.pending { background:var(--amber-bg); color:var(--amber); }
+.nm-status.completed, .nm-status.approved { background:var(--green-bg); color:var(--green); }
+.nm-status.failed, .nm-status.rejected { background:var(--red-bg); color:var(--red); }
+
+/* ── SHARED MODAL KEYFRAMES ──
+   Common to every overlay/dialog across pages (notification dropdown,
+   Telegram popup, account menu, and the various page-specific confirm
+   dialogs) so a page doesn't need to redefine them locally. ── */
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes popIn  { from{transform:scale(.92);opacity:0} to{transform:scale(1);opacity:1} }
+@keyframes slideUp{ from{transform:translateY(100%)} to{transform:translateY(0)} }
+
+/* ── SHARED TELEGRAM POPUP ──
+   Single "Join Community / Contact Support" dialog, replacing the old
+   pattern of Telegram buttons/icons navigating away immediately. ── */
+.tg-overlay { position:fixed; inset:0; z-index:300; background:rgba(15,23,42,.5); display:none; align-items:center; justify-content:center; padding:20px; }
+.tg-overlay.open { display:flex; animation:fadeIn .2s; }
+.tg-modal { position:relative; width:100%; max-width:360px; background:var(--surface); border-radius:24px; padding:32px 24px 24px; box-shadow:var(--sh-lg); text-align:center; animation:popIn .3s var(--spring); }
+.tg-modal-close { position:absolute; top:14px; right:14px; width:30px; height:30px; border:none; border-radius:9px; background:var(--bg); color:var(--ink-2); font-size:13px; cursor:pointer; }
+.tg-modal-art { width:72px; height:72px; margin:0 auto 18px; border-radius:50%; background:linear-gradient(135deg,#2AABEE,#229ED9); color:#fff; display:flex; align-items:center; justify-content:center; font-size:32px; box-shadow:0 12px 30px rgba(42,171,238,.35); }
+.tg-modal-title { font-size:18px; font-weight:800; color:var(--ink); margin-bottom:8px; }
+.tg-modal-sub { font-size:13px; color:var(--ink-2); line-height:1.55; margin-bottom:22px; }
+.tg-modal-actions { display:flex; flex-direction:column; gap:10px; }
+
+/* ── SHARED ACCOUNT MENU DRAWER (header Menu button) ── */
+.am-overlay { position:fixed; inset:0; z-index:300; background:rgba(15,23,42,.45); display:none; }
+.am-overlay.open { display:block; animation:fadeIn .2s; }
+.am-drawer {
+  position:fixed; top:0; right:0; bottom:0; z-index:301;
+  width:min(320px,84vw); background:var(--surface); box-shadow:-8px 0 40px rgba(0,0,0,.18);
+  display:flex; flex-direction:column; transform:translateX(100%);
+  transition:transform .3s var(--spring); padding-top:env(safe-area-inset-top,0px);
+}
+.am-overlay.open .am-drawer { transform:translateX(0); }
+.am-head { padding:20px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
+.am-head-title { font-size:16px; font-weight:800; color:var(--ink); }
+.am-close { background:var(--bg); border:1px solid var(--border); border-radius:10px; width:32px; height:32px; font-size:14px; color:var(--ink-2); cursor:pointer; }
+.am-body { flex:1; overflow-y:auto; padding:10px 12px; }
+.am-item { display:flex; align-items:center; gap:12px; width:100%; background:none; border:none; text-align:left; padding:13px 12px; border-radius:12px; font-size:14px; font-weight:700; color:var(--ink); cursor:pointer; text-decoration:none; }
+.am-item:hover { background:var(--bg); }
+.am-item i { width:20px; text-align:center; color:var(--ink-2); font-size:15px; }
+.am-item.danger { color:var(--red); }
+.am-item.danger i { color:var(--red); }
+.am-sep { height:1px; background:var(--border); margin:8px 4px; }
+.am-lang-row { display:flex; align-items:center; justify-content:space-between; padding:11px 12px; }
+.am-lang-row select { border:1px solid var(--border); border-radius:9px; padding:7px 10px; font-size:13px; font-weight:700; color:var(--ink); background:var(--surface); }
 
 @media(prefers-reduced-motion:reduce){
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }

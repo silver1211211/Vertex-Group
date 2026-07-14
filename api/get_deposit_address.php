@@ -50,6 +50,15 @@ try {
     $currency = strtoupper(trim($input['currency'] ?? 'USDT'));
     $network  = $input['network'] ?? 'TRON';
 
+    // The platform balance and callback accounting are USDT-denominated.
+    // Allow every OxaPay USDT deposit network, but reject unrelated assets
+    // rather than crediting raw BTC/ETH/etc. quantities as USDT.
+    $supportedAsset = null;
+    foreach (oxapay_static_assets() as $asset) {
+        if ($asset['currency'] === $currency && $asset['network'] === $network) { $supportedAsset = $asset; break; }
+    }
+    if (!$supportedAsset) json_error('Unsupported OxaPay static-address asset or network.', 422);
+
     app_log("get_deposit_address: Requested currency={$currency}, network={$network}");
 
     // ===== GET OXAPAY SETTINGS =====
@@ -118,7 +127,7 @@ try {
         ], 'This is your permanent deposit address. Any amount sent here will be automatically credited to your account.');
     }
 
-    // ===== RATE LIMIT: max 5 new address creations per user per hour =====
+    // ===== RATE LIMIT: one full supported-network catalog per hour =====
     // Prevents a flood of API calls to OxaPay if someone hammers the endpoint.
     $stmt = $pdo->prepare("
         SELECT COUNT(*) FROM user_deposit_addresses
@@ -127,7 +136,8 @@ try {
     $stmt->execute([$user['id']]);
     $recentCount = (int)$stmt->fetchColumn();
 
-    if ($recentCount >= 5) {
+    $catalogueLimit = count(oxapay_static_assets()) + 2;
+    if ($recentCount >= $catalogueLimit) {
         app_log("get_deposit_address: Rate limit hit for user {$user['id']}");
         json_error('Too many address requests. Please wait before requesting a new address.', 429);
     }

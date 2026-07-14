@@ -1,33 +1,22 @@
-/*
- * public/assets/js/modal.js
- *
- * PHASE B7 — generic modal open/close utility. Behavior matches
- * admin/_layout.php's existing openModal()/closeModal() exactly (same
- * class toggled, same body-scroll-lock approach) — that file has been
- * updated to load this script instead of declaring the same two
- * functions inline, with zero behavior change.
- *
- * NOT wired into user-facing pages in Phase B: each user page
- * (dashboard/vip/tasks/withdraw/profile/recharge/team) currently
- * hand-rolls its own open/close pair for its own specific overlay IDs,
- * and several of those overlays have page-specific extra behavior
- * (e.g. profile.php's openSlide()/closeSlide() also toggles a
- * `.slide-page` class, spin_wheel.php exposes its functions via an
- * IIFE-scoped `window.` assignment). Forcing all of them onto one
- * generic helper in this phase would touch ~10 files' worth of modal
- * call sites for a purely internal-structure win — judged too risky
- * for the value in this pass. See docs/PHASE_B_REFACTOR.md.
- */
-function openModal(id) {
-  var el = document.getElementById(id);
-  if (!el) return;
-  el.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-
-function closeModal(id) {
-  var el = document.getElementById(id);
-  if (!el) return;
-  el.classList.remove('open');
-  document.body.style.overflow = '';
-}
+(function(){
+  'use strict';
+  let activeModal=null,previousFocus=null;
+  const focusable='button:not([disabled]),a[href],input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
+  window.openModal=function(id){
+    const overlay=document.getElementById(id);if(!overlay)return;
+    previousFocus=document.activeElement;activeModal=overlay;overlay.classList.add('open');overlay.setAttribute('aria-hidden','false');overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');document.body.style.overflow='hidden';
+    requestAnimationFrame(()=>overlay.querySelector(focusable)?.focus());
+  };
+  window.closeModal=function(id){
+    const overlay=document.getElementById(id);if(!overlay)return;
+    overlay.classList.remove('open');overlay.setAttribute('aria-hidden','true');document.body.style.overflow='';if(activeModal===overlay)activeModal=null;if(previousFocus instanceof HTMLElement)previousFocus.focus();
+  };
+  document.addEventListener('keydown',event=>{
+    if(!activeModal)return;
+    if(event.key==='Escape'){event.preventDefault();closeModal(activeModal.id);return;}
+    if(event.key!=='Tab')return;
+    const items=[...activeModal.querySelectorAll(focusable)].filter(item=>item.offsetParent!==null);if(!items.length)return;
+    const first=items[0],last=items[items.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
+  });
+  document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('.modal-overlay').forEach(modal=>modal.setAttribute('aria-hidden',modal.classList.contains('open')?'false':'true')));
+})();

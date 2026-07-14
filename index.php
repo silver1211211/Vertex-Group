@@ -9,9 +9,7 @@ if (!empty($_GET['ref'])) {
     setcookie('ref_code', $ref, time() + (30 * 24 * 3600), '/', '', false, true);
 }
 
-if (is_logged_in()) {
-    header('Location: user/dashboard.php'); exit;
-}
+$homepage_logged_in = is_logged_in();
 
 $register_url = 'user/register.php';
 if (!empty($_SESSION['ref_code'])) {
@@ -94,6 +92,13 @@ a { color:inherit; }
 .nav-links a { text-decoration:none; font-size:14px; font-weight:700; color:var(--ink-2); transition:color .18s; }
 .nav-links a:hover { color:var(--blue); }
 .nav-cta { display: flex; align-items: center; gap: 12px; }
+.nav-menu-btn { display:none; width:40px; height:40px; border:1px solid var(--border); border-radius:9px; background:var(--surface); color:var(--ink); cursor:pointer; font-size:17px; }
+.mobile-menu { display:none; position:fixed; top:68px; left:0; right:0; z-index:190; padding:12px 16px 16px; background:var(--surface); border-bottom:1px solid var(--border); box-shadow:0 12px 28px rgba(15,23,42,.09); }
+.mobile-menu.open { display:block; }
+.mobile-menu a { display:flex; align-items:center; min-height:44px; padding:0 12px; border-radius:8px; color:var(--ink-2); font-size:14px; font-weight:700; text-decoration:none; }
+.mobile-menu a:hover { background:var(--bg); color:var(--blue); }
+.mobile-menu .mobile-menu-primary { margin-top:6px; justify-content:center; background:var(--blue); color:#fff; }
+.mobile-menu .mobile-menu-primary:hover { background:var(--blue-dk); color:#fff; }
 .btn-nav-signin {
   text-decoration: none; color: var(--ink-2);
   font-size: 14px; font-weight: 700;
@@ -481,13 +486,23 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 }
 @media (max-width: 720px) {
   .nav-links { display:none; }
+  .nav-menu-btn { display:inline-flex; align-items:center; justify-content:center; }
 }
 @media (max-width: 600px) {
   .navbar { padding: 0 16px; }
-  .btn-nav-signin { display: none; }
-  .hero { padding: 108px 16px 64px; }
-  .lp-section { padding:64px 16px; }
-  .stats-section { padding: 0 16px 64px; }
+  .nav-brand .vg-wordmark { font-size:16px; }
+  .nav-cta { gap:6px; }
+  .btn-nav-signin { display:inline-flex; padding:8px 7px; }
+  .nav-start-link { display:none; }
+  .btn-nav-start { padding:9px 11px; font-size:12px; }
+  .hero { padding:100px 16px 48px; }
+  .hero-eyebrow { margin-bottom:18px; padding:6px 12px; font-size:10px; }
+  .hero-headline { font-size:38px; margin-bottom:16px; }
+  .hero-sub { font-size:15px; line-height:1.6; margin-bottom:24px; }
+  .hero-trust { display:none; }
+  .hero-art { display:none; }
+  .lp-section { padding:48px 16px; }
+  .stats-section { padding:0 16px 48px; }
   .stats-grid { grid-template-columns:repeat(2,1fr); gap:10px; }
   .stat-card { padding:18px 10px; }
   .feature-card { padding: 24px 20px; }
@@ -498,6 +513,11 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
   .footer-bottom { flex-direction:column; align-items:flex-start; }
   .flow-track { min-width:560px; }
 }
+
+.compact-remove { display:none!important; }
+.lp-blob,.hero-art-chip { display:none; }
+.lp-section { padding-top:64px; padding-bottom:64px; }
+.feature-grid,.timeline { gap:16px; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -521,11 +541,27 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
       <a href="#faq">FAQ</a>
     </div>
     <div class="nav-cta">
+      <?php if ($homepage_logged_in): ?>
+      <a href="user/dashboard.php" class="btn-nav-start nav-session-link lp-ripple">Dashboard</a>
+      <?php else: ?>
       <a href="user/login.php" class="btn-nav-signin">Sign In</a>
-      <a href="<?php echo htmlspecialchars($register_url); ?>" class="btn-nav-start lp-ripple">Get Started</a>
+      <a href="<?php echo htmlspecialchars($register_url); ?>" class="btn-nav-start nav-start-link lp-ripple">Get Started</a>
+      <?php endif; ?>
+      <button class="nav-menu-btn" id="navMenuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileMenu"><i class="fa-solid fa-bars"></i></button>
     </div>
   </div>
 </nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#why">Why Vertex</a>
+  <a href="#vip">VIP Levels</a>
+  <a href="#networks">Networks</a>
+  <a href="#faq">FAQ</a>
+  <?php if ($homepage_logged_in): ?>
+  <a href="user/dashboard.php">Go to Dashboard</a>
+  <?php else: ?>
+  <a href="<?php echo htmlspecialchars($register_url); ?>" class="mobile-menu-primary">Create Account</a>
+  <?php endif; ?>
+</div>
 
 <!-- HERO -->
 <section class="hero">
@@ -534,16 +570,22 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
   <div class="lp-blob lp-blob-3"></div>
   <div class="hero-grid">
     <div class="hero-copy">
-      <div class="hero-eyebrow"><span class="lp-dot"></span> Trusted by 50,000+ members worldwide</div>
+      <div class="hero-eyebrow"><span class="lp-dot"></span> Trusted by 16,000+ members worldwide</div>
       <h1 class="hero-headline">One Platform.<br>Multiple <span class="hl-blue">Income Opportunities.</span></h1>
       <p class="hero-sub">Vertex Group brings deposits, VIP investment tiers, daily tasks, and referral rewards into a single secure account — built for clarity and consistent growth.</p>
       <div class="hero-actions">
+        <?php if ($homepage_logged_in): ?>
+        <a href="user/dashboard.php" class="btn-hero-primary lp-ripple">
+          Go to Dashboard <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <?php else: ?>
         <a href="<?php echo htmlspecialchars($register_url); ?>" class="btn-hero-primary lp-ripple">
           Create Account <i class="fa-solid fa-arrow-right"></i>
         </a>
         <a href="user/login.php" class="btn-hero-secondary">
           <i class="fa-regular fa-circle-user"></i> Sign In
         </a>
+        <?php endif; ?>
       </div>
       <div class="hero-trust"><i class="fa-solid fa-shield-halved"></i> Encrypted balances · Automatic on-chain verification</div>
     </div>
@@ -584,22 +626,22 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
   <div class="stats-grid">
     <div class="stat-card lp-reveal">
       <div class="stat-card-ic"><i class="fa-solid fa-users"></i></div>
-      <div class="stat-num2" data-count-to="50000" data-suffix="+">0</div>
+      <div class="stat-num2" data-count-to="16000" data-suffix="+">0</div>
       <div class="stat-lbl2">Registered Members</div>
     </div>
     <div class="stat-card lp-reveal d1">
       <div class="stat-card-ic"><i class="fa-solid fa-crown"></i></div>
-      <div class="stat-num2" data-count-to="8400" data-suffix="+">0</div>
+      <div class="stat-num2" data-count-to="1900" data-suffix="+">0</div>
       <div class="stat-lbl2">Active VIP Members</div>
     </div>
     <div class="stat-card lp-reveal d2">
       <div class="stat-card-ic"><i class="fa-solid fa-money-bill-transfer"></i></div>
-      <div class="stat-num2" data-prefix="$" data-count-to="18900000" data-suffix="+" data-compact="1">0</div>
+      <div class="stat-num2" data-prefix="$" data-count-to="310000" data-suffix="+">0</div>
       <div class="stat-lbl2">Total Withdrawals</div>
     </div>
     <div class="stat-card lp-reveal d3">
       <div class="stat-card-ic"><i class="fa-solid fa-vault"></i></div>
-      <div class="stat-num2" data-prefix="$" data-count-to="22600000" data-suffix="+" data-compact="1">0</div>
+      <div class="stat-num2" data-prefix="$" data-count-to="509000" data-suffix="+">0</div>
       <div class="stat-lbl2">Total Deposits</div>
     </div>
     <div class="stat-card lp-reveal d4">
@@ -609,7 +651,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
     </div>
     <div class="stat-card lp-reveal d5">
       <div class="stat-card-ic"><i class="fa-solid fa-list-check"></i></div>
-      <div class="stat-num2" data-count-to="15300" data-suffix="+">0</div>
+      <div class="stat-num2" data-count-to="2600" data-suffix="+">0</div>
       <div class="stat-lbl2">Daily Completed Tasks</div>
     </div>
   </div>
@@ -695,18 +737,18 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
   <p class="lp-sub lp-reveal">Every tier scales together — investment, daily task limit, and earning potential all increase as you move up.</p>
   <div class="vip-points lp-reveal">
     <span class="vip-point"><i class="fa-solid fa-arrow-up-right-dots"></i> Higher investment tiers</span>
-    <span class="vip-point"><i class="fa-solid fa-list-check"></i> Higher daily task limits</span>
+    <span class="vip-point"><i class="fa-regular fa-clock"></i> 18-hour duration</span>
     <span class="vip-point"><i class="fa-solid fa-coins"></i> Higher earning potential</span>
-    <span class="vip-point"><i class="fa-solid fa-rotate"></i> Automatic upgrades</span>
+    <span class="vip-point"><i class="fa-solid fa-chart-line"></i> Clear total returns</span>
   </div>
   <div class="vip-strip-wrap lp-reveal">
     <div class="vip-strip" id="vipStrip"></div>
-    <p class="vip-disclaimer">Example figures shown for illustration. Sign in to view live VIP rates.</p>
+    <p class="vip-disclaimer">Choose a plan and sign in to activate your 18-hour earning cycle.</p>
   </div>
 </section>
 
 <!-- EARNINGS PROCESS -->
-<section class="lp-section">
+<section class="lp-section compact-remove">
   <div class="lp-tag lp-reveal">Earnings Process</div>
   <h2 class="lp-title lp-reveal">How your balance grows.</h2>
   <p class="lp-sub lp-reveal">A simple, repeating cycle from deposit to withdrawal.</p>
@@ -746,7 +788,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 </section>
 
 <!-- AUTOMATIC WITHDRAWALS -->
-<section class="lp-section withdraw-section">
+<section class="lp-section withdraw-section compact-remove">
   <div class="withdraw-grid">
     <div class="withdraw-copy">
       <div class="lp-tag lp-reveal">Automatic Withdrawals</div>
@@ -847,7 +889,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
     <div class="network-card2 lp-reveal d3">
       <div class="network-card2-ic"><i class="fa-solid fa-circle-nodes" style="color:#8B5CF6"></i></div>
       <div class="network-card2-name">Polygon</div>
-      <div class="network-card2-chain">MATIC</div>
+      <div class="network-card2-chain">Polygon PoS · POL gas</div>
       <div class="network-badges">
         <span class="net-badge">USDT</span><span class="net-badge">Fast</span><span class="net-badge">Automatic</span>
       </div>
@@ -856,7 +898,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 </section>
 
 <!-- REFERRAL SYSTEM -->
-<section class="lp-section">
+<section class="lp-section compact-remove">
   <div class="lp-tag lp-reveal">Referral System</div>
   <h2 class="lp-title lp-reveal">Build your team. Grow your income.</h2>
   <p class="lp-sub lp-reveal">Invite others and earn commission across three levels of your network — fully tracked in your dashboard.</p>
@@ -894,13 +936,13 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
   </div>
 </section>
 
-<!-- LIVE WITHDRAWAL FEED -->
-<section class="lp-section feed-section">
-  <div class="lp-tag lp-reveal">Live Activity</div>
-  <h2 class="lp-title lp-reveal">Withdrawals happening right now.</h2>
-  <p class="lp-sub lp-reveal">A live sample of member withdrawal activity across the platform.</p>
+<!-- HOMEPAGE-ONLY PLATFORM ACTIVITY -->
+<section class="lp-section feed-section compact-remove">
+  <div class="lp-tag lp-reveal">Recent Platform Activity</div>
+  <h2 class="lp-title lp-reveal">A platform that stays active.</h2>
+  <p class="lp-sub lp-reveal">Privacy-safe sample activity illustrating withdrawals, VIP tasks, deposits, and referral rewards.</p>
   <div class="feed-card lp-reveal">
-    <div class="feed-head"><span class="feed-live-dot"></span><span class="feed-head-title">Recent Withdrawals</span></div>
+    <div class="feed-head"><span class="feed-live-dot"></span><span class="feed-head-title">Recent Platform Activity</span></div>
     <div class="feed-viewport">
       <div class="feed-track" id="feedTrack"></div>
     </div>
@@ -908,7 +950,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 </section>
 
 <!-- COMMUNITY -->
-<section class="lp-section">
+<section class="lp-section compact-remove">
   <div class="lp-tag lp-reveal">Community</div>
   <h2 class="lp-title lp-reveal">You're never on your own.</h2>
   <p class="lp-sub lp-reveal">Connect with other members, get help fast, and stay up to date.</p>
@@ -937,7 +979,7 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 </section>
 
 <!-- SECURITY -->
-<section class="lp-section security-section">
+<section class="lp-section security-section compact-remove">
   <div class="security-grid2">
     <div>
       <div class="lp-tag on-dark lp-reveal">Security</div>
@@ -1011,13 +1053,19 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 <!-- CTA -->
 <section class="cta-section">
   <div class="cta-card lp-reveal">
-    <h2 class="cta-title">Ready to start growing?</h2>
+    <h2 class="cta-title">Ready to Start Your Journey?</h2>
     <p class="cta-sub">Create your Vertex Group account in minutes and manage your activity with confidence.</p>
     <div class="cta-actions">
+      <?php if ($homepage_logged_in): ?>
+      <a href="user/dashboard.php" class="btn-cta lp-ripple">
+        Go to Dashboard <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <?php else: ?>
       <a href="<?php echo htmlspecialchars($register_url); ?>" class="btn-cta lp-ripple">
         Create Account <i class="fa-solid fa-arrow-right"></i>
       </a>
       <a href="user/login.php" class="btn-cta-outline">Sign In</a>
+      <?php endif; ?>
     </div>
   </div>
 </section>
@@ -1054,6 +1102,25 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 </footer>
 
 <script>
+/* MOBILE NAVIGATION */
+(function(){
+  var button=document.getElementById('navMenuBtn');
+  var menu=document.getElementById('mobileMenu');
+  if(!button||!menu)return;
+  function closeMenu(){
+    menu.classList.remove('open');
+    button.setAttribute('aria-expanded','false');
+    button.querySelector('i').className='fa-solid fa-bars';
+  }
+  button.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    button.setAttribute('aria-expanded',open?'true':'false');
+    button.querySelector('i').className=open?'fa-solid fa-xmark':'fa-solid fa-bars';
+  });
+  menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',closeMenu);});
+  window.addEventListener('resize',function(){if(window.innerWidth>720)closeMenu();});
+})();
+
 /* ── SCROLL REVEAL ── */
 (function(){
   var els = document.querySelectorAll('.lp-reveal');
@@ -1102,10 +1169,12 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
 /* ── VIP SHOWCASE STRIP (sample values only — illustrative, not live rates) ── */
 (function(){
   var tiers = [
-    [1,'50','3','3'],[2,'100','4','7'],[3,'250','5','18'],[4,'500','6','38'],
-    [5,'1,000','7','80'],[6,'2,500','8','200'],[7,'5,000','9','410'],[8,'10,000','10','830'],
-    [9,'20,000','11','1,700'],[10,'35,000','12','2,950'],[11,'60,000','13','5,100'],
-    [12,'100,000','14','8,600'],[13,'150,000','15','13,000'],[14,'250,000','16','22,000']
+    [1,'17','0.68','17.68'],[2,'45','2.25','47.25'],[3,'95','5.70','100.70'],
+    [4,'185','12.95','197.95'],[5,'350','28.00','378.00'],[6,'650','58.50','708.50'],
+    [7,'1,150','115.00','1,265.00'],[8,'2,100','231.00','2,331.00'],[9,'4,200','546.00','4,746.00'],
+    [10,'8,000','1,200.00','9,200.00'],[11,'15,000','2,700.00','17,700.00'],
+    [12,'30,000','6,000.00','36,000.00'],[13,'60,000','13,800.00','73,800.00'],
+    [14,'150,000','39,000.00','189,000.00']
   ];
   var wrap = document.getElementById('vipStrip');
   if (!wrap) return;
@@ -1115,40 +1184,44 @@ footer { background:var(--ink); color:rgba(255,255,255,.5); padding:64px 24px 28
       '<div class="vip-card-lvl">VIP</div>' +
       '<div class="vip-card-name">' + t[0] + '</div>' +
       '<div class="vip-card-row"><span>Investment</span><b>$' + t[1] + '</b></div>' +
-      '<div class="vip-card-row"><span>Tasks/Day</span><b>' + t[2] + '</b></div>' +
-      '<div class="vip-card-row"><span>Up to</span><b>$' + t[3] + '/day</b></div>' +
+      '<div class="vip-card-row"><span>Earnings</span><b>$' + t[2] + '</b></div>' +
+      '<div class="vip-card-row"><span>Total Return</span><b>$' + t[3] + '</b></div>' +
+      '<div class="vip-card-row"><span>Duration</span><b>18 Hours</b></div>' +
     '</div>';
   }).join('');
 })();
 
 /* ── LIVE WITHDRAWAL FEED (frontend sample only — not connected to any database) ── */
 (function(){
-  var names = ['James','Sarah','Michael','Emma','David','Olivia','Daniel','Sophia','Liam','Ava','Noah','Grace','Ethan','Chloe','Lucas'];
-  var countries = ['UK','Canada','Nigeria','Australia','Germany','Kenya','USA','India','Brazil','Philippines','South Africa','UAE'];
+  var users=['jo***@gmail.com','ab***@outlook.com','mi***@gmail.com','sa***@yahoo.com','ch***@icloud.com','da***@gmail.com','gr***@outlook.com','ol***@gmail.com','em***@yahoo.com','no***@gmail.com'];
+  var actions=[['withdrew','money-bill-transfer'],['deposited','circle-plus'],['completed a VIP task','list-check'],['earned a referral bonus','users'],['completed an 18-hour cycle','clock']];
   function rand(a,b){ return Math.floor(Math.random()*(b-a+1))+a; }
   function initials(n){ return n.charAt(0); }
   function sample(count){
     var out = [];
     for (var i=0;i<count;i++){
-      var name = names[rand(0,names.length-1)];
-      var country = countries[rand(0,countries.length-1)];
-      var amt = rand(40,2400);
-      out.push({name:name, country:country, amt:amt});
+      var action=actions[rand(0,actions.length-1)];
+      out.push({user:users[rand(0,users.length-1)],action:action[0],icon:action[1],amount:action[0].indexOf('task')>-1?'VIP '+rand(1,14):'$'+rand(20,2400).toLocaleString()});
     }
     return out;
   }
   var track = document.getElementById('feedTrack');
   if (!track) return;
-  var entries = sample(10);
+  var entries = sample(500);
   function rowHtml(e){
     return '<div class="feed-row">' +
-      '<span class="feed-avatar">' + initials(e.name) + '</span>' +
-      '<span class="feed-txt"><b>' + e.name + '</b> (' + e.country + ') withdrew</span>' +
-      '<span class="feed-amt">$' + e.amt.toLocaleString() + '</span>' +
+      '<span class="feed-avatar"><i class="fa-solid fa-' + e.icon + '"></i></span>' +
+      '<span class="feed-txt"><b>' + e.user + '</b> ' + e.action + '</span>' +
+      '<span class="feed-amt">' + e.amount + '</span>' +
     '</div>';
   }
-  var html = entries.map(rowHtml).join('');
-  track.innerHTML = html + html; /* duplicated once for a seamless loop */
+  var cursor=0,visible=12;
+  function renderActivityChunk(){
+    var chunk=[];for(var i=0;i<visible;i++)chunk.push(entries[(cursor+i)%entries.length]);
+    var html=chunk.map(rowHtml).join('');track.innerHTML=html+html;
+  }
+  renderActivityChunk();
+  track.addEventListener('animationiteration',function(){cursor=(cursor+visible)%entries.length;renderActivityChunk();});
 })();
 
 /* ── FAQ ACCORDION ── */

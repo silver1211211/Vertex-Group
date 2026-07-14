@@ -1,4 +1,6 @@
 <?php
+require_once __DIR__ . '/install/bootstrap.php';
+vertex_install_bootstrap();
 // config.php — Compatibility entry point.
 //
 // PHASE B: this file used to contain the entire application bootstrap
@@ -32,10 +34,15 @@ require_once __DIR__ . '/app/helpers/auth.php';
 require_once __DIR__ . '/app/helpers/formatting.php';
 require_once __DIR__ . '/app/helpers/svip.php';
 require_once __DIR__ . '/app/helpers/settings.php';
+require_once __DIR__ . '/app/helpers/admin_security.php';
 require_once __DIR__ . '/app/helpers/referrals.php';
 require_once __DIR__ . '/app/helpers/response.php';
 require_once __DIR__ . '/app/helpers/security.php';
 require_once __DIR__ . '/app/helpers/url.php';
 require_once __DIR__ . '/app/helpers/blockchain.php';
+require_once __DIR__ . '/app/helpers/payments.php';
+require_once __DIR__ . '/app/services/ledger.php';
+require_once __DIR__ . '/app/services/account_security.php';
+require_once __DIR__ . '/app/services/oxapay_callback_security.php';
 
 app_log("Config loaded successfully");

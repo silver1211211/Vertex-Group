@@ -1,27 +1,24 @@
 <?php
-// Creates a reserved pending request only. Blockchain broadcast always requires admin approval.
-require_once __DIR__.'/../config.php'; require_login(); require_method('POST');
-header('Content-Type: application/json; charset=utf-8');
-if(get_setting('withdrawals_enabled','1')==='0') json_error('Withdrawals are temporarily disabled.',503);
-$in=json_decode(file_get_contents('php://input'),true)?:[];
-if(!csrf_validate('withdrawal_csrf',$in['csrf_token']??null)) json_error('Invalid request. Refresh and try again.',419);
-$amount=(float)($in['amount']??0);$address=trim($in['wallet_address']??$in['destination_address']??'');
-$network=strtoupper(trim($in['network']??''));$asset=strtoupper(trim($in['currency']??($network==='BNB'?'BNB':'USDT')));
-if($network==='BSC')$network='BEP20'; if($network==='BNB')$asset='BNB';
-if(!in_array($asset,['USDT','BNB'],true)||!in_array($network,['BEP20','ERC20','POLYGON','BNB'],true)||($asset==='USDT'&&!in_array($network,['BEP20','ERC20','POLYGON'],true))) json_error('Select a supported EVM withdrawal network.',422);
-if(!preg_match('/^0x[0-9a-fA-F]{40}$/',$address)) json_error('Enter a valid EVM wallet address.',422);
-if(!is_finite($amount)||$amount<=0) json_error('Enter a valid withdrawal amount.',422);
-$user=get_logged_in_user();$uid=(int)$user['id'];$min=max(0.01,(float)get_setting('min_withdrawal_amount',0.01));
-if($amount<$min) json_error('Amount is below the minimum withdrawal.',422);
-$feePct=(float)get_setting('withdrawal_fee_percentage',16);$fee=round($amount*$feePct/100,8);$net=$amount-$fee;if($net<=0)json_error('Withdrawal amount does not cover the platform fee.',422);
+// Creates a reserved pending request only. Blockchain broadcast always requires Admin approval.
+require_once __DIR__.'/../config.php';require_login();require_method('POST');header('Content-Type: application/json; charset=utf-8');
+if(get_setting('withdrawals_enabled','1')==='0'||get_setting('emergency_treasury_freeze','0')==='1')json_error('Withdrawals are temporarily disabled.',503);
+$in=json_decode(file_get_contents('php://input'),true)?:[];if(!csrf_validate('withdrawal_csrf',$in['csrf_token']??null))json_error('Invalid request. Refresh and try again.',419);
+try{$amount=money_normalize((string)($in['amount']??'0'));}catch(Throwable){json_error('Enter a valid withdrawal amount.',422);}
+$address=trim($in['wallet_address']??$in['destination_address']??'');$network=strtoupper(trim($in['network']??''));$asset=strtoupper(trim($in['currency']??($network==='BNB'?'BNB':'USDT')));if($network==='BSC')$network='BEP20';if($network==='BNB')$asset='BNB';
+if(!in_array($asset,['USDT','BNB'],true)||!in_array($network,['BEP20','ERC20','POLYGON','BNB'],true)||($asset==='USDT'&&!in_array($network,['BEP20','ERC20','POLYGON'],true)))json_error('Select a supported EVM withdrawal network.',422);
+if(!preg_match('/^0x[0-9a-fA-F]{40}$/',$address))json_error('Enter a valid EVM wallet address.',422);if(money_cmp($amount,'0')<=0)json_error('Enter a valid withdrawal amount.',422);
+$user=get_logged_in_user();$uid=(int)$user['id'];$min=money_normalize((string)get_setting('min_withdrawal_amount','0.01'));if(money_cmp($amount,$min)<0)json_error('Amount is below the minimum withdrawal.',422);
+$maxSingle=money_normalize((string)get_setting('withdrawal_max_single','0'));if(money_cmp($maxSingle,'0')>0&&money_cmp($amount,$maxSingle)>0)json_error('Amount exceeds the maximum single withdrawal.',422);
+$feePct=money_normalize((string)get_setting('withdrawal_fee_percentage','2'));$fee=bcdiv(money_mul($amount,$feePct),'100',LEDGER_SCALE);$net=money_sub($amount,$fee);if(money_cmp($net,'0')<=0)json_error('Withdrawal amount does not cover the platform fee.',422);
 global $pdo;
-try{
- $pdo->beginTransaction();$s=$pdo->prepare('SELECT balance,daily_withdrawal_count,last_withdrawal_date FROM users WHERE id=? FOR UPDATE');$s->execute([$uid]);$u=$s->fetch();
- $today=date('Y-m-d');$count=($u['last_withdrawal_date']??null)===$today?(int)$u['daily_withdrawal_count']:0;
- if($count>=(int)get_setting('daily_withdrawal_limit',1))throw new DomainException('Daily withdrawal limit reached.');
- if((float)$u['balance']<$amount)throw new DomainException('Insufficient balance.');
- $pdo->prepare('UPDATE users SET balance=balance-?,daily_withdrawal_count=?,last_withdrawal_date=? WHERE id=?')->execute([$amount,$count+1,$today,$uid]);
- $s=$pdo->prepare("INSERT INTO withdrawals(user_id,amount,withdrawal_fee,net_amount,currency,network,destination_address,status,asset_symbol,payout_mode,requested_at) VALUES(?,?,?,?,?,?,?,'pending',?,'direct_evm',NOW())");
- $s->execute([$uid,$amount,$fee,$net,$asset,$network,$address,$asset]);$id=(int)$pdo->lastInsertId();$pdo->commit();
+try{$pdo->beginTransaction();$s=$pdo->prepare('SELECT balance,daily_withdrawal_count,last_withdrawal_date,svip_level,withdrawal_min_vip_level FROM users WHERE id=? FOR UPDATE');$s->execute([$uid]);$u=$s->fetch(PDO::FETCH_ASSOC);if(!$u)throw new DomainException('Account unavailable.');
+ if((int)$u['withdrawal_min_vip_level']>0&&(int)$u['svip_level']<(int)$u['withdrawal_min_vip_level']){
+   log_activity($uid,'withdrawal_eligibility_blocked','Withdrawal blocked pending minimum VIP 2 eligibility');
+   throw new DomainException('Your account does not currently meet the withdrawal eligibility requirements. A minimum VIP 2 membership is required under the platform\'s withdrawal policy. Please contact support for more information.');
+ }
+ $ownership=assert_withdrawal_address_available($pdo,$uid,$network,$address);$address=$ownership['address'];
+ $today=date('Y-m-d');$count=($u['last_withdrawal_date']??null)===$today?(int)$u['daily_withdrawal_count']:0;$maxDaily=money_normalize((string)get_setting('withdrawal_max_daily','0'));if(money_cmp($maxDaily,'0')>0){$q=$pdo->prepare("SELECT COALESCE(SUM(amount),0) FROM withdrawals WHERE user_id=? AND requested_at>=CURDATE() AND status NOT IN ('rejected','refunded')");$q->execute([$uid]);if(money_cmp(money_add((string)$q->fetchColumn(),$amount),$maxDaily)>0)throw new DomainException('Daily withdrawal amount limit reached.');}
+ if($count>=(int)get_setting('daily_withdrawal_limit',1))throw new DomainException('Daily withdrawal limit reached.');if(money_cmp((string)$u['balance'],$amount)<0){ledger_alert($pdo,$uid,'withdrawal_exceeds_available','warning','withdrawal-request',['requested'=>$amount]);$pdo->prepare('UPDATE user_financial_accounts SET risk_counter=risk_counter+1 WHERE user_id=?')->execute([$uid]);throw new DomainException('Insufficient balance.');}
+ $pdo->prepare('UPDATE users SET balance=balance-?,daily_withdrawal_count=?,last_withdrawal_date=? WHERE id=?')->execute([$amount,$count+1,$today,$uid]);$s=$pdo->prepare("INSERT INTO withdrawals(user_id,amount,withdrawal_fee,net_amount,currency,network,destination_address,status,asset_symbol,payout_mode,requested_at) VALUES(?,?,?,?,?,?,?,'pending',?,'direct_evm',NOW())");$s->execute([$uid,$amount,$fee,$net,$asset,$network,$address,$asset]);$id=(int)$pdo->lastInsertId();$reservation=ledger_reserve_withdrawal($pdo,$uid,$id,$amount,$fee);$pdo->prepare('UPDATE withdrawals SET reservation_ledger_reference=? WHERE id=?')->execute([$reservation['credit']['entry_reference'],$id]);$pdo->commit();
  log_activity($uid,'withdrawal_requested',"Withdrawal #$id requested for admin approval");json_success(['withdrawal_id'=>$id,'status'=>'pending','amount'=>$amount,'net_amount'=>$net,'currency'=>$asset,'network'=>$network],'Withdrawal request submitted for administrator approval.');
 }catch(DomainException $e){if($pdo->inTransaction())$pdo->rollBack();json_error($e->getMessage(),422);}catch(Throwable $e){if($pdo->inTransaction())$pdo->rollBack();app_log('Withdrawal request failed for user '.$uid,'ERROR');json_error('Withdrawal request could not be created.',500);}

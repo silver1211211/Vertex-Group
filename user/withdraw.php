@@ -42,12 +42,13 @@ $csrf_token     = $_SESSION['withdrawal_csrf'];
 $totalDeposited = (float)$user['total_deposited'];
 $balance        = (float)$user['balance'];
 $commBal        = (float)$user['commission_balance'];
-$totalBalance   = $balance + $commBal;
+$totalBalance   = $balance;
 $crawMode       = (int)($user['craw_mode']            ?? 0);
 $crawDone       = (int)($user['craw_completed_today'] ?? 0);
 $crawStep       = (int)($user['craw_task_step']       ?? 0);
-$withdrawalFeePct = (float)get_setting('withdrawal_fee_percentage', 16);
+$withdrawalFeePct = (float)get_setting('withdrawal_fee_percentage', 2);
 $minWithdrawal = max(0.01, (float)get_setting('min_withdrawal_amount', 0.01));
+$withdrawalVipRestricted = (int)($user['withdrawal_min_vip_level'] ?? 0) > (int)($user['svip_level'] ?? 0);
 ?>
 
 <!DOCTYPE html>
@@ -63,6 +64,7 @@ $minWithdrawal = max(0.01, (float)get_setting('min_withdrawal_amount', 0.01));
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <!-- PHASE B11: shared bottom-nav CSS, extracted verbatim from this file's <style> block below -->
 <link rel="stylesheet" href="../public/assets/css/user-navigation.css">
+<link rel="stylesheet" href="../public/assets/css/vertex-app-shell.css?v=3">
 <style>
 /* ══════════════════════════════════════════
    ALICORE — FLAT DESIGN SYSTEM
@@ -194,7 +196,7 @@ body::before, body::after { display:none; }
 }
 
 /* ── PAGE WRAP ── */
-.page-wrap { max-width:560px; margin:0 auto; padding:0 18px; }
+.page-wrap { max-width:640px; margin:0 auto; padding:0 18px; }
 
 /* ── CRAW WALL ── */
 .craw-wall {
@@ -520,19 +522,24 @@ select.field-input:focus {
 /* PHASE B11: .bnav/.nav-item/.ni bottom-nav rules moved to public/assets/css/user-navigation.css */
 </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
+<style>
+/* Vertex withdrawal presentation layer — IDs and behavior remain unchanged */
+:root{--bg:#f5f7fb;--sf:#fff;--sf2:#eef2f7;--tp:#0f172a;--ts:#475569;--tl:#64748b;--bd:#e2e8f0;--bdl:#eef2f7;--rp:#2563eb;--dp:#0f2a63;--white:#fff;--black:#0f2a63;--green:#15803d;--green-bg:#ecfdf3;--amber:#b45309;--amber-bg:#fffbeb;--amber-border:#fde68a;--sh-sm:0 1px 2px rgba(15,23,42,.06);--sh:0 10px 28px rgba(15,23,42,.08);--sh-md:0 20px 45px rgba(15,23,42,.12)}
+body{font-family:'Urbane','Barlow',sans-serif;background:var(--bg);color:var(--tp);padding-top:var(--top-h);padding-bottom:calc(var(--nav-h) + 28px)}
+.topbar{display:none}.page-wrap{max-width:640px;padding:0 16px}.balance-hero{max-width:608px;margin:20px auto 0;padding:27px 25px;border-radius:24px;background:linear-gradient(145deg,#0f2a63,#173b7a);box-shadow:0 18px 40px rgba(15,42,99,.18)}.bh-label{font-size:10px;color:rgba(255,255,255,.6)}.bh-amount{font-size:44px}.bh-tag{background:rgba(134,239,172,.12);border-color:rgba(134,239,172,.2);color:#86efac;border-radius:9px}.bh-tag-comm{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.13);color:#bfdbfe;border-radius:9px}
+.form-card,.rules-card,.craw-wall{background:#fff;border:1px solid var(--bd);border-radius:20px;box-shadow:var(--sh-sm);margin-top:16px;overflow:hidden}.form-header,.rules-header{padding:18px 20px;border-bottom:1px solid var(--bdl);background:#fff}.fh-icon,.rh-icon{background:#eff6ff;color:var(--rp);border:1px solid #dbeafe}.fh-title,.rh-title{color:var(--tp)}.form-body{padding:20px}.field-label{color:var(--ts)}.field-label i{color:var(--rp)}.field-input{background:#fff;border:1.5px solid var(--bd);color:var(--tp);border-radius:12px}.field-input:focus{border-color:var(--rp);box-shadow:0 0 0 3px rgba(37,99,235,.1)}.quick-btn{background:#eff6ff;border:1px solid #dbeafe;color:var(--rp);border-radius:9px}.quick-btn.max{background:var(--rp);color:#fff;border-color:var(--rp)}.amount-unit{color:var(--rp)}.fee-row{background:#f8fafc;border:1px solid var(--bd);border-radius:12px;padding:13px 15px}.submit-btn{background:var(--rp);border-radius:12px;box-shadow:0 9px 22px rgba(37,99,235,.22)}.submit-btn:hover{background:#1d4ed8;transform:translateY(-1px)}
+.withdraw-network-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.withdraw-network{position:relative;text-align:left;background:#fff;border:1.5px solid var(--bd);border-radius:13px;padding:13px 11px;cursor:pointer;transition:.18s var(--ease);min-width:0}.withdraw-network:hover{border-color:#93c5fd;transform:translateY(-1px)}.withdraw-network.active{border-color:var(--rp);background:#eff6ff;box-shadow:0 0 0 3px rgba(37,99,235,.08)}.wn-top{display:flex;align-items:center;gap:8px;margin-bottom:7px}.wn-icon{width:30px;height:30px;border-radius:9px;background:var(--rp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;flex:none}.wn-name{display:block;font-size:12px;font-weight:850;color:var(--tp)}.wn-chain{display:block;font-size:8.5px;color:var(--tl);font-weight:750;text-transform:uppercase;letter-spacing:.03em;margin-top:2px}.wn-state{display:flex;align-items:center;gap:5px;font-size:8.5px;font-weight:800;margin-top:8px;color:var(--green)}.wn-state .dot{width:6px;height:6px;border-radius:50%;background:currentColor}.wn-state.setup{color:var(--amber)}
+.withdraw-network:disabled{cursor:not-allowed;opacity:.68;background:#f8fafc}.withdraw-network:disabled:hover{transform:none;border-color:var(--bd)}
+.rules-list{padding:5px 18px 14px}.rule-item{border-bottom:1px solid var(--bdl);padding:13px 0}.rule-num{background:#eff6ff;color:var(--rp);border:1px solid #dbeafe}.rule-text{color:var(--ts)}.rule-text strong{color:var(--tp)}
+.modal-overlay,.support-overlay{background:rgba(15,23,42,.52);backdrop-filter:blur(3px)}.modal,.support-modal{border-radius:24px;background:#fff;box-shadow:var(--sh-md)}.modal-icon,.sm-icon-wrap{background:#eff6ff;color:var(--rp)}.modal-detail{background:#f8fafc;border-color:var(--bd)}.modal-confirm,.sm-link{background:var(--rp)}.modal-cancel,.sm-close{background:#fff;border-color:var(--bd);color:var(--ts)}
+.craw-wall-header{background:var(--amber)}.craw-wall-header.green-hdr{background:var(--green)}.cw-btn{background:var(--rp);border-radius:11px}.cw-btn-support{background:#229ed9}
+@media(max-width:640px){.balance-hero{margin:12px 14px 0;border-radius:20px;padding:23px 20px}.bh-amount{font-size:38px}.form-body{padding:17px}.form-card,.rules-card,.craw-wall{border-radius:17px}.withdraw-network-grid{grid-template-columns:1fr}.withdraw-network{display:grid;grid-template-columns:1fr auto;align-items:center}.wn-top{margin:0}.wn-state{margin:0}}
+</style>
 <link rel="icon" type="image/svg+xml" href="../public/assets/images/brand/favicon.svg">
 </head>
 <body>
 
-<!-- TOPBAR -->
-<div class="topbar anim" style="--d:0s">
-  <a href="dashboard.php" class="back-btn"><i class="fa-solid fa-chevron-left"></i></a>
-  <div class="tb-info">
-    <div class="tb-title">Withdraw</div>
-    <div class="tb-sub">Instant USDT withdrawal</div>
-  </div>
-  <div class="tb-badge"><i class="fa-solid fa-shield-halved"></i>Secure</div>
-</div>
+<?php require __DIR__ . '/../app/views/user/topbar.php'; ?>
 
 <!-- BALANCE HERO -->
 <div class="balance-hero anim" style="--d:0.04s">
@@ -548,7 +555,7 @@ select.field-input:focus {
     <div class="bh-tags">
       <span class="bh-tag"><i class="fa-solid fa-shield-halved"></i> Funds Secured</span>
       <?php if($commBal > 0): ?>
-        <span class="bh-tag-comm"><i class="fa-solid fa-coins"></i> +$<?php echo number_format($commBal,2); ?> commission</span>
+        <span class="bh-tag-comm"><i class="fa-solid fa-coins"></i> $<?php echo number_format($commBal,2); ?> commission earned</span>
       <?php endif; ?>
     </div>
   </div>
@@ -622,12 +629,12 @@ select.field-input:focus {
 
       <div class="field">
         <div class="field-label"><i class="fa-solid fa-network-wired"></i> Network</div>
-        <select class="field-input" id="network" onchange="updateAssetUi();updateFee()">
-          <option value="BEP20">USDT — BEP-20 (BNB Smart Chain)</option>
-          <option value="ERC20">USDT — ERC-20 (Ethereum)</option>
-          <option value="POLYGON">USDT — Polygon</option>
-          <option value="BNB">BNB — Native BNB Smart Chain</option>
-        </select>
+        <input type="hidden" id="network" value="BEP20">
+        <div class="withdraw-network-grid" role="radiogroup" aria-label="Withdrawal network">
+          <button type="button" class="withdraw-network active" data-network="BEP20" onclick="selectWithdrawalNetwork(this)"><span class="wn-top"><span class="wn-icon"><i class="fa-solid fa-link"></i></span><span><span class="wn-name">USDT</span><span class="wn-chain">BEP20 · BSC</span></span></span><span class="wn-state"><span class="dot"></span>Connected</span></button>
+          <button type="button" class="withdraw-network" disabled data-network="ERC20" onclick="selectWithdrawalNetwork(this)"><span class="wn-top"><span class="wn-icon"><i class="fa-brands fa-ethereum"></i></span><span><span class="wn-name">USDT</span><span class="wn-chain">ERC20 · Ethereum</span></span></span><span class="wn-state setup"><span class="dot"></span>Setup required</span></button>
+          <button type="button" class="withdraw-network" disabled data-network="POLYGON" onclick="selectWithdrawalNetwork(this)"><span class="wn-top"><span class="wn-icon"><i class="fa-solid fa-circle-nodes"></i></span><span><span class="wn-name">USDT</span><span class="wn-chain">Polygon PoS</span></span></span><span class="wn-state setup"><span class="dot"></span>Setup required</span></button>
+        </div>
       </div>
 
       <div class="field">
@@ -652,8 +659,17 @@ select.field-input:focus {
       </div>
 
       <div class="fee-row">
+        <span class="fee-lbl">Requested amount</span>
+        <span class="fee-val" id="requestedVal">—</span>
+      </div>
+      <div class="fee-row">
         <span class="fee-lbl">Platform fee (<?php echo htmlspecialchars((string)$withdrawalFeePct);?>%)</span>
         <span class="fee-val" id="feeVal">—</span>
+      </div>
+
+      <div class="fee-row">
+        <span class="fee-lbl">You will receive</span>
+        <span class="fee-val" id="receiveVal">—</span>
       </div>
 
       <button class="submit-btn" id="submitBtn" onclick="openConfirm()">
@@ -673,7 +689,7 @@ select.field-input:focus {
     <div class="rules-list">
       <div class="rule-item">
         <div class="rule-num">1</div>
-        <div class="rule-text">Minimum withdrawal is <strong>$12 USDT</strong>.</div>
+        <div class="rule-text">Minimum withdrawal is <strong><?php echo number_format($minWithdrawal,2);?> USDT</strong>.</div>
       </div>
       <div class="rule-item">
         <div class="rule-num">2</div>
@@ -681,7 +697,7 @@ select.field-input:focus {
       </div>
       <div class="rule-item">
         <div class="rule-num">3</div>
-        <div class="rule-text">Withdrawals are processed automatically within <strong>1–3 minutes</strong>.</div>
+        <div class="rule-text">Approved withdrawals are broadcast automatically and completed after blockchain confirmation.</div>
       </div>
     </div>
   </div>
@@ -691,7 +707,7 @@ select.field-input:focus {
   <!-- SECURITY NOTE -->
   <div style="display:flex;align-items:center;justify-content:center;gap:6px;padding:14px 0 4px;font-size:11px;color:var(--tl);font-weight:700;" class="anim" style="--d:0.22s">
     <i class="fa-solid fa-lock" style="font-size:10px;color:var(--green);"></i>
-    256-bit encrypted · Funds protected · Instant processing
+    Secure request · Address validation · Blockchain confirmation
   </div>
 
 </div><!-- /page-wrap -->
@@ -707,7 +723,7 @@ select.field-input:focus {
       <div class="md-row"><span class="md-lbl">Network</span><span class="md-val" id="mNet">—</span></div>
       <div class="md-row"><span class="md-lbl">Wallet Address</span><span class="md-val md-val addr" id="mAddr">—</span></div>
       <div class="md-row"><span class="md-lbl">Amount</span><span class="md-val" id="mAmt">—</span></div>
-      <div class="md-row"><span class="md-lbl">Platform Fee (16%)</span><span class="md-val" id="mFee">—</span></div>
+      <div class="md-row"><span class="md-lbl">Platform Fee (<?php echo htmlspecialchars((string)$withdrawalFeePct);?>%)</span><span class="md-val" id="mFee">—</span></div>
       <div class="md-row"><span class="md-lbl" style="font-weight:800;color:var(--tp);">You receive</span><span class="md-val green" id="mReceive">—</span></div>
     </div>
     <div style="font-size:11px;color:var(--tl);text-align:center;margin-bottom:16px;display:flex;align-items:center;justify-content:center;gap:5px;">
@@ -718,6 +734,16 @@ select.field-input:focus {
       <button class="modal-cancel" onclick="closeModal()">Cancel</button>
       <button class="modal-confirm" onclick="submitWithdrawal()">Submit</button>
     </div>
+  </div>
+</div>
+
+<!-- WITHDRAWAL ELIGIBILITY MODAL -->
+<div class="support-overlay" id="eligibilityOverlay" role="dialog" aria-modal="true" aria-labelledby="eligibilityTitle" onclick="if(event.target===this)closeEligibilityModal()">
+  <div class="support-modal" style="text-align:center;">
+    <div class="sm-icon-wrap" style="margin-left:auto;margin-right:auto;"><i class="fa-solid fa-lock"></i></div>
+    <div class="sm-title" id="eligibilityTitle">Withdrawal unavailable</div>
+    <div class="sm-sub">Your account does not currently meet the withdrawal eligibility requirements. A minimum VIP 2 membership is required under the platform's withdrawal policy. Please contact support for more information.</div>
+    <button class="sm-close" onclick="closeEligibilityModal()">Close</button>
   </div>
 </div>
 
@@ -753,13 +779,14 @@ const CSRF_TOKEN  = '<?php echo addslashes($csrf_token); ?>';
 const token       = '<?php echo addslashes($user['auth_token'] ?? ''); ?>';
 const MAX_BALANCE = <?php echo floatval($user['balance']); ?>;
 const COMM_BAL    = <?php echo floatval($user['commission_balance']); ?>;
-const TOTAL_BAL   = MAX_BALANCE + COMM_BAL;
+const TOTAL_BAL   = MAX_BALANCE;
 const TOTAL_DEP   = <?php echo floatval($user['total_deposited']); ?>;
 const CRAW_MODE   = <?php echo $crawMode ? 'true' : 'false'; ?>;
 const CRAW_DONE   = <?php echo $crawDone ? 'true' : 'false'; ?>;
 const DAILY_LIMIT = 500;
 const FEE_PERCENT = <?php echo json_encode($withdrawalFeePct); ?>;
 const MIN_USDT = <?php echo json_encode($minWithdrawal); ?>;
+const WITHDRAWAL_VIP_RESTRICTED = <?php echo $withdrawalVipRestricted ? 'true' : 'false'; ?>;
 const CRAW_THRESHOLD = 0.10;
 let usedToday = 0;
 
@@ -782,7 +809,17 @@ async function loadLimits(){
 function updateFee(){
   var amt=parseFloat(document.getElementById('amount').value)||0;
   var fee=amt*FEE_PERCENT/100,asset=document.getElementById('network').value==='BNB'?'BNB':'USDT';
+  var digits=asset==='BNB'?6:2;
+  document.getElementById('requestedVal').textContent=amt>0?amt.toFixed(digits)+' '+asset:'—';
   document.getElementById('feeVal').textContent=amt>0?fee.toFixed(asset==='BNB'?6:2)+' '+asset:'—';
+  document.getElementById('receiveVal').textContent=amt>0?Math.max(0,amt-fee).toFixed(digits)+' '+asset:'—';
+}
+function selectWithdrawalNetwork(button){
+  document.querySelectorAll('.withdraw-network').forEach(function(el){el.classList.remove('active');el.setAttribute('aria-checked','false');});
+  button.classList.add('active');button.setAttribute('aria-checked','true');
+  document.getElementById('network').value=button.dataset.network;
+  updateAssetUi();updateFee();
+  document.getElementById('walletAddr').placeholder='Enter destination address for '+button.querySelector('.wn-chain').textContent;
 }
 function updateAssetUi(){var a=document.getElementById('network').value==='BNB'?'BNB':'USDT';document.getElementById('assetLabel').textContent=a;document.getElementById('amountUnit').textContent=a;}
 function setAmount(v){ document.getElementById('amount').value=v; updateFee(); }
@@ -795,8 +832,11 @@ function setMax(){
 function closeModal(){ document.getElementById('modalOverlay').classList.remove('open'); document.body.style.overflow=''; }
 function openSupportModal(){ document.getElementById('supportOverlay').classList.add('open'); document.body.style.overflow='hidden'; }
 function closeSupportModal(){ document.getElementById('supportOverlay').classList.remove('open'); document.body.style.overflow=''; }
+function openEligibilityModal(){ document.getElementById('eligibilityOverlay').classList.add('open'); document.body.style.overflow='hidden'; }
+function closeEligibilityModal(){ document.getElementById('eligibilityOverlay').classList.remove('open'); document.body.style.overflow=''; }
 
 async function openConfirm(){
+  if(WITHDRAWAL_VIP_RESTRICTED){ openEligibilityModal(); return; }
   var addr=document.getElementById('walletAddr').value.trim();
   var rawVal=document.getElementById('amount').value.trim();
   var amt=rawVal===''?NaN:Number(rawVal);
@@ -850,7 +890,8 @@ async function submitWithdrawal(){
       showOverlayToast('✅','Withdrawal submitted successfully!');
       setTimeout(function(){ window.location.href='dashboard.php'; },2800);
     }else{
-      showOverlayToast('❌',d.message||'Withdrawal failed. Please try again.');
+      if((d.message||'').indexOf('minimum VIP 2 membership')!==-1) openEligibilityModal();
+      else showOverlayToast('❌',d.message||'Withdrawal failed. Please try again.');
     }
   }catch(e){
     showOverlayToast('❌','Network error. Please try again.');
@@ -876,7 +917,7 @@ function showOverlayToast(icon,msg){
 
 
 document.addEventListener('DOMContentLoaded',function(){ loadLimits(); updateFee(); });
-document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeModal(); closeSupportModal(); } });
+document.addEventListener('keydown',function(e){ if(e.key==='Escape'){ closeModal(); closeSupportModal(); closeEligibilityModal(); } });
 </script>
 
 <?php include 'support-widget.php'; ?>

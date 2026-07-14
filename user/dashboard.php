@@ -7,7 +7,7 @@ $page_title = t('home','Home');
 $svip_tier = get_svip_tier($user['svip_level']);
 
 global $pdo;
-$stmt = $pdo->query("SELECT * FROM svip_tiers WHERE status='active' ORDER BY svip_level ASC");
+$stmt = $pdo->query("SELECT * FROM svip_tiers WHERE status='active' AND svip_level > 0 ORDER BY svip_level ASC");
 $tiers = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
 $today_earned = 0.0;
@@ -290,9 +290,10 @@ main { display:block; }
 .btn-copy:hover { opacity:.9; }
 
 /* ── NOTIFICATION MODAL ── */
-.n-overlay { position:fixed; inset:0; z-index:100; background:rgba(26,26,26,.45); display:none; align-items:flex-end; justify-content:center; }
-.n-overlay.open { display:flex; animation:fadeIn .2s; }
-.n-modal { width:100%; max-width:520px; background:var(--surface); border-radius:24px 24px 0 0; box-shadow:0 -8px 40px rgba(0,0,0,.18); display:flex; flex-direction:column; max-height:85vh; animation:slideUp .3s cubic-bezier(.16,1,.3,1); }
+.n-overlay { position:fixed; inset:0; z-index:200; background:transparent; display:none; }
+.n-overlay.open { display:block; }
+.n-modal { position:fixed;top:calc(var(--top-h) + 8px);right:16px;z-index:201;width:100%;max-width:360px;max-height:min(480px,70vh);background:var(--surface);border:1px solid var(--border);border-radius:18px;box-shadow:var(--sh-lg);display:flex;flex-direction:column;overflow:hidden;transform-origin:top right;animation:nDropIn .18s var(--spring); }
+@media(max-width:480px){.n-modal{right:12px;left:12px;max-width:none;width:auto}}
 .n-head { padding:16px 20px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; background:var(--surface); z-index:2; }
 .n-title { font-size:18px; font-weight:800; color:var(--ink); }
 .n-close { background:var(--bg); border:1px solid var(--border); border-radius:10px; width:32px; height:32px; font-size:14px; color:var(--ink-2); cursor:pointer; }
@@ -363,6 +364,8 @@ main { display:block; }
 
 /* ── CONFIRM MODAL ── */
 .confirm-overlay { position:fixed; inset:0; z-index:700; background:rgba(26,26,26,.5); display:none; align-items:center; justify-content:center; padding:24px; }
+.balance-notice { position:fixed; top:50%; left:50%; z-index:800; transform:translate(-50%,-50%) scale(.96); width:max-content; max-width:calc(100vw - 40px); padding:10px 14px; border:1px solid rgba(255,255,255,.18); border-radius:10px; background:rgba(15,23,42,.86); backdrop-filter:blur(8px); color:#fff; box-shadow:0 8px 24px rgba(0,0,0,.18); font-size:12px; font-weight:700; text-align:center; opacity:0; pointer-events:none; transition:opacity .16s,transform .16s; }
+.balance-notice.show { opacity:1; transform:translate(-50%,-50%) scale(1); }
 .confirm-overlay.open { display:flex; animation:fadeIn .2s; }
 .confirm-modal { background:var(--surface); border-radius:20px; width:100%; max-width:360px; box-shadow:var(--sh-lg); animation:popIn .3s var(--spring); overflow:hidden; }
 .cm-head { padding:28px 24px 0; text-align:center; }
@@ -389,27 +392,13 @@ main { display:block; }
 
 <?php
 $topbarTag = '';
+$topbarOwnNotifications = false;
 $topbarRight = '<button class="vx-bell" onclick="openNotif()" aria-label="Notifications">'
   . '<i class="fa-regular fa-bell"></i>'
   . '<span class="badge" id="bell-badge" style="display:none;"></span>'
   . '</button>';
 require __DIR__ . '/../app/views/user/topbar.php';
 ?>
-
-<!-- NOTIFICATION MODAL -->
-<div class="n-overlay" id="nOverlay" onclick="if(event.target===this)closeNotif()">
-  <div class="n-modal">
-    <div class="n-head">
-      <span class="n-title">Notifications</span>
-      <button class="n-close" onclick="closeNotif()" aria-label="Close notifications"><i class="fa-solid fa-xmark"></i></button>
-    </div>
-    <div class="n-body" id="nm-body-content">
-      <div id="nm-loading" style="padding:40px;text-align:center;color:var(--muted);">
-        <i class="fa-solid fa-spinner fa-spin"></i>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- MAIN -->
 <main>
@@ -418,7 +407,7 @@ require __DIR__ . '/../app/views/user/topbar.php';
   <!-- BALANCE OVERVIEW -->
   <section class="vx-hero">
     <div class="vx-hero-card animate-up">
-      <div class="vx-eyebrow"><i class="fa-solid fa-wallet"></i> Available Balance</div>
+      <div class="vx-eyebrow"><i class="fa-solid fa-wallet"></i> Withdrawable Balance</div>
       <div class="vx-balance"><span class="vx-cur">$</span><span id="bi">0</span><span class="vx-dec">.<span id="bd">00</span></span></div>
       <div class="vx-hero-today">
         <span class="vx-today-dot"></span>
@@ -469,11 +458,11 @@ require __DIR__ . '/../app/views/user/topbar.php';
     <div class="vx-vip-card">
       <div class="vx-vip-top">
         <div>
-          <div class="vx-vip-badge"><i class="fa-solid fa-crown"></i> VIP <?php echo $user['svip_level']; ?></div>
-          <div class="vx-vip-name"><?php echo htmlspecialchars($svip_tier['name'] ?? 'Standard'); ?></div>
+          <div class="vx-vip-badge"><i class="fa-solid fa-crown"></i> <?php echo (int)$user['svip_level'] > 0 ? 'VIP '.(int)$user['svip_level'] : 'No active VIP'; ?></div>
+          <div class="vx-vip-name"><?php echo (int)$user['svip_level'] > 0 ? htmlspecialchars($svip_tier['name'] ?? ('VIP '.(int)$user['svip_level'])) : 'Choose a VIP plan'; ?></div>
           <?php
             $cur_group_idx = floor(($user['svip_level']) / 5);
-            $cur_group = isset($group_names[$cur_group_idx]) ? $group_names[$cur_group_idx] : 'Master Tier';
+            $cur_group = (int)$user['svip_level'] > 0 ? (isset($group_names[$cur_group_idx]) ? $group_names[$cur_group_idx] : 'Master Tier') : 'No plan purchased';
           ?>
           <div class="vx-vip-group"><?php echo $cur_group; ?></div>
         </div>
@@ -596,6 +585,7 @@ require __DIR__ . '/../app/views/user/topbar.php';
 
 <!-- TOAST -->
 <div class="toast" id="toast"></div>
+<div class="balance-notice" id="balanceNotice" role="status" aria-live="polite"></div>
 
 <!-- RECHARGE SHEET -->
 <div class="recharge-overlay" id="rechargeOverlay" onclick="if(event.target===this)closeRecharge()">
@@ -704,7 +694,7 @@ document.addEventListener('DOMContentLoaded',function(){
 var _notifData=null,_notifLoaded=false;
 function applyBadges(total){
   var bell=document.getElementById('bell-badge');
-  bell.style.display=total>0?'block':'none';
+  if(bell)bell.hidden=!(total>0);
 }
 function timeAgo(ds){
   if(!ds)return'Just now';
@@ -736,15 +726,17 @@ function loadNotif(){
       _notifData=d;_notifLoaded=true;
       document.getElementById('nm-body-content').innerHTML=renderNotifHTML(d);
       var total=(d.announcements.length||0)+(d.messages.length||0)+(d.deposits.length||0)+(d.withdrawals.length||0);
-      applyBadges(total);
+      var seen='';try{seen=localStorage.getItem('vertex_notifications_seen')||'';}catch(e){}
+      if(_notifOpen)markNotificationsSeen();else applyBadges(total>0&&notifSignature(d)!==seen?1:0);
     }
   }).catch(()=>{
     document.getElementById('nm-loading').style.display='none';
     document.getElementById('nm-body-content').innerHTML='<div style="padding:20px;text-align:center;">Connection Error</div>';
   });
 }
-function openNotif(){document.getElementById('nOverlay').classList.add('open');if(!_notifLoaded)loadNotif();}
-function closeNotif(){document.getElementById('nOverlay').classList.remove('open');}
+function openNotif(){_notifOpen=true;var el=document.getElementById('nOverlay');el.hidden=false;el.style.display='';el.classList.add('open');applyBadges(0);if(!_notifLoaded)loadNotif();else markNotificationsSeen();}
+function closeNotif(){_notifOpen=false;document.getElementById('nOverlay').classList.remove('open');}
+loadNotif();
 
 /* ── REFERRAL COPY ── */
 function copyRef(){
@@ -764,13 +756,13 @@ function copyRef(){
 var pendingLevel=null,pendingAmount=null;
 
 function showRecharge(level,required,shortfall){
-  document.getElementById('rs-level').textContent=level;
-  document.getElementById('rs-required').textContent=required.toLocaleString('en',{minimumFractionDigits:2,maximumFractionDigits:2})+' USDT';
-  document.getElementById('rs-shortfall').textContent=shortfall.toLocaleString('en',{minimumFractionDigits:2,maximumFractionDigits:2});
-  document.getElementById('rechargeOverlay').classList.add('open');
-  document.body.style.overflow='hidden';
+  var el=document.getElementById('balanceNotice');
+  el.textContent='Balance not enough. Need '+shortfall.toLocaleString('en',{minimumFractionDigits:2,maximumFractionDigits:2})+' more USDT.';
+  el.classList.add('show');
+  clearTimeout(window._balanceNoticeTimer);
+  window._balanceNoticeTimer=setTimeout(function(){el.classList.remove('show');},2400);
 }
-function closeRecharge(){document.getElementById('rechargeOverlay').classList.remove('open');document.body.style.overflow='';}
+function closeRecharge(){document.getElementById('balanceNotice').classList.remove('show');}
 
 function confirmUnlock(level,amount){
   pendingLevel=level;pendingAmount=amount;

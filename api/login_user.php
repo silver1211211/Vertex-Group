@@ -99,6 +99,7 @@ try {
     
     app_log("✅ Login successful: User {$user['id']} ({$user['username']})");
     log_activity($user['id'], 'login', 'User logged in successfully');
+    record_user_login($pdo,(int)$user['id'],true);
     
     // ===== GET UPDATED USER INFO =====
     $stmt = $pdo->prepare("SELECT * FROM users WHERE id = ? LIMIT 1");

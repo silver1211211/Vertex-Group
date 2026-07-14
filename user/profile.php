@@ -13,11 +13,7 @@ $totalWithdrawn = (float) $stmt->fetchColumn();
 
 $referral_link = rtrim(PLATFORM_URL, '/') . '/user/register.php?ref=' . rawurlencode($user['referral_code']);
 
-$avatarSource = $user['username'] ?: ($user['email'] ?? '');
-$avatarLetter = 'U';
-if (preg_match('/[\p{L}\p{N}]/u', $avatarSource, $m)) {
-    $avatarLetter = mb_strtoupper($m[0]);
-}
+$registeredAt = $user['created_at'] ?? $user['registration_date'] ?? null;
 ?>
 
 <!DOCTYPE html>
@@ -32,6 +28,7 @@ if (preg_match('/[\p{L}\p{N}]/u', $avatarSource, $m)) {
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="stylesheet" href="../public/assets/css/user-navigation.css">
+<link rel="stylesheet" href="../public/assets/css/vertex-app-shell.css?v=2">
 <style>
 /* ══════════════════════════════════════════════════════════
    VERTEX GROUP — ACCOUNT PAGE
@@ -86,7 +83,7 @@ body {
 
 .vx-shell { max-width:520px; margin:0 auto; }
 @media (min-width:641px)  { .vx-shell { max-width:600px; } :root{ --pad:24px; } }
-@media (min-width:1024px) { .vx-shell { max-width:900px; } }
+@media (min-width:641px) { .vx-shell { width:100%; max-width:640px !important; } }
 
 /* ── TOPBAR ── */
 .topbar { position:fixed; top:0; left:0; right:0; z-index:50; height:var(--top-h); background:var(--surface); border-bottom:1px solid var(--border); }
@@ -109,6 +106,8 @@ body {
   display:flex; align-items:center; justify-content:center;
   font-family:'Barlow',sans-serif; font-size:22px; font-weight:800;
 }
+.avatar{background:linear-gradient(145deg,#1d4ed8,#0f2a63);font-size:0;box-shadow:0 10px 24px rgba(37,99,235,.22)}.avatar::before{content:'V';font-size:23px;font-weight:900;color:#fff}.identity-name{font-size:15px}.identity-email{font-size:12px;color:var(--ink-2);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.identity-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:9px;font-size:10px;color:var(--muted)}
+.ov-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.ov-stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:15px}.ov-stat .ov-lbl{display:block;font-size:10px;text-transform:uppercase;font-weight:750;letter-spacing:.04em;color:var(--muted);margin-bottom:5px}.ov-stat .ov-val{font-size:17px}.fr-timeline{position:relative;padding-left:13px}.fr-timeline:before{content:'';position:absolute;left:18px;top:20px;bottom:20px;width:1px;background:var(--border)}.fr-timeline .fr-item{position:relative;margin-left:13px}.fr-description{font-size:10.5px;color:var(--ink-2);margin-top:3px}
 .identity-info { min-width:0; flex:1; }
 .identity-name { font-family:'Barlow',sans-serif; font-size:16px; font-weight:800; color:var(--ink); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
 .identity-id { font-size:11.5px; color:var(--muted); margin-top:2px; }
@@ -174,7 +173,7 @@ body {
 .sp-topbar { height:var(--top-h); background:var(--surface); display:flex; align-items:center; gap:12px; padding:0 16px; border-bottom:1px solid var(--border); flex-shrink:0; }
 .sp-back { width:38px; height:38px; border:none; background:var(--bg); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:15px; color:var(--ink-2); cursor:pointer; flex-shrink:0; }
 .sp-title { font-family:'Barlow',sans-serif; font-size:16.5px; font-weight:800; color:var(--ink); flex:1; }
-.sp-body { flex:1; overflow-y:auto; padding:16px; }
+.sp-body { flex:1; overflow-y:auto; padding:16px; width:100%; max-width:640px; margin:0 auto; }
 
 .ov-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--r-lg); padding:18px; box-shadow:var(--sh-sm); margin-bottom:16px; }
 .ov-row { display:flex; justify-content:space-between; align-items:center; padding:11px 0; border-bottom:1px solid var(--border-2); }
@@ -196,7 +195,7 @@ body {
 .fr-amt { font-family:'Barlow',sans-serif; font-size:14.5px; font-weight:800; color:var(--green); flex-shrink:0; }
 .fr-amt.out { color:var(--red); }
 .status-pill { display:inline-flex; align-items:center; padding:1px 7px; border-radius:999px; font-size:9.5px; font-weight:800; text-transform:capitalize; margin-left:6px; }
-.sp-completed { background:var(--green-bg); color:var(--green); }
+.sp-completed { background:#eff6ff; color:var(--blue-dk); }
 .sp-pending { background:#fffbeb; color:#b45309; }
 .sp-failed { background:var(--red-bg); color:var(--red); }
 .sp-other { background:var(--bg); color:var(--muted); }
@@ -261,12 +260,7 @@ body {
 </head>
 <body>
 
-<div class="topbar anim">
-  <div class="vx-tb-inner">
-    <span class="vg-wordmark">Vertex Group</span>
-    <span class="vx-tb-sub">Account</span>
-  </div>
-</div>
+<?php require __DIR__ . '/../app/views/user/topbar.php'; ?>
 
 <main>
   <div class="vx-shell">
@@ -275,10 +269,10 @@ body {
     <section class="vx-section anim">
       <div class="identity-card">
         <div class="identity-top">
-          <div class="avatar" role="img" aria-label="Account avatar for <?php echo htmlspecialchars($user['username']); ?>"><?php echo htmlspecialchars($avatarLetter); ?></div>
+          <div class="avatar" role="img" aria-label="Vertex account avatar"></div>
           <div class="identity-info">
-            <div class="identity-name"><?php echo htmlspecialchars($user['username']); ?></div>
-            <div class="identity-id">User ID: <?php echo (int)$user['id']; ?></div>
+            <div class="identity-name"><?php echo htmlspecialchars($user['username']); ?></div><div class="identity-email"><?php echo htmlspecialchars($user['email']??''); ?></div>
+            <div class="identity-meta"><span>Member ID: <?php echo (int)$user['id']; ?></span><span>Joined: <?php echo $registeredAt?date('M Y',strtotime($registeredAt)):'—';?></span></div>
           </div>
         </div>
         <div class="identity-badges">
@@ -289,8 +283,8 @@ body {
           <span class="id-badge vip none" id="identityVipBadge">No active VIP</span>
         </div>
         <div class="balance-grid">
-          <div class="bal-cell"><div class="bal-val">$<?php echo number_format($user['balance'], 2); ?></div><div class="bal-lbl">Available Balance</div></div>
-          <div class="bal-cell"><div class="bal-val">$<?php echo number_format($user['commission_balance'] ?? 0, 2); ?></div><div class="bal-lbl">Commission Balance</div></div>
+          <div class="bal-cell"><div class="bal-val">$<?php echo number_format($user['balance'], 2); ?></div><div class="bal-lbl">Withdrawable Balance</div></div>
+          <div class="bal-cell"><div class="bal-val">$<?php echo number_format($user['commission_balance'] ?? 0, 2); ?></div><div class="bal-lbl">Commission Earned</div></div>
           <div class="bal-cell"><div class="bal-val">$<?php echo number_format($user['total_deposited'] ?? 0, 2); ?></div><div class="bal-lbl">Total Deposited</div></div>
           <div class="bal-cell"><div class="bal-val">$<?php echo number_format($totalWithdrawn, 2); ?></div><div class="bal-lbl">Total Withdrawn</div></div>
         </div>
@@ -367,11 +361,14 @@ body {
   </div>
   <div class="sp-body">
     <div class="ov-card">
-      <div class="ov-row"><span class="ov-lbl">Available Balance</span><span class="ov-val">$<?php echo number_format($user['balance'], 2); ?></span></div>
-      <div class="ov-row"><span class="ov-lbl">Commission Balance</span><span class="ov-val">$<?php echo number_format($user['commission_balance'] ?? 0, 2); ?></span></div>
+      <div class="ov-row"><span class="ov-lbl">Withdrawable Balance</span><span class="ov-val">$<?php echo number_format($user['balance'], 2); ?></span></div>
+      <div class="ov-row"><span class="ov-lbl">Commission Earned</span><span class="ov-val">$<?php echo number_format($user['commission_balance'] ?? 0, 2); ?></span></div>
       <div class="ov-row"><span class="ov-lbl">Total Deposited</span><span class="ov-val">$<?php echo number_format($user['total_deposited'] ?? 0, 2); ?></span></div>
       <div class="ov-row"><span class="ov-lbl">Total Withdrawn</span><span class="ov-val">$<?php echo number_format($totalWithdrawn, 2); ?></span></div>
       <div class="ov-row"><span class="ov-lbl">Account Status</span><span class="ov-val"><?php echo htmlspecialchars(ucfirst($user['account_status'] ?? 'active')); ?></span></div>
+      <div class="ov-row"><span class="ov-lbl">Current VIP</span><span class="ov-val"><?php echo (int)($user['svip_level']??0) > 0 ? 'VIP '.(int)$user['svip_level'] : 'None';?></span></div>
+      <div class="ov-row"><span class="ov-lbl">Registration Date</span><span class="ov-val"><?php echo $registeredAt?date('M d, Y',strtotime($registeredAt)):'—';?></span></div>
+      <div class="ov-row"><span class="ov-lbl">Member ID</span><span class="ov-val">#<?php echo (int)$user['id'];?></span></div>
     </div>
     <div class="qa-row">
       <a href="recharge.php" class="qa-btn primary"><i class="fa-solid fa-circle-plus"></i> Deposit</a>
@@ -387,16 +384,7 @@ body {
     <span class="sp-title">Financial Records</span>
   </div>
   <div class="sp-body">
-    <div class="fr-tabbar" role="tablist">
-      <button class="fr-tab active" id="frTab-deposits" onclick="switchFRTab('deposits')">Deposits</button>
-      <button class="fr-tab" id="frTab-withdrawals" onclick="switchFRTab('withdrawals')">Withdrawals</button>
-      <button class="fr-tab" id="frTab-activity" onclick="switchFRTab('activity')">Activity</button>
-      <button class="fr-tab" id="frTab-commissions" onclick="switchFRTab('commissions')">Commissions</button>
-    </div>
-    <div class="fr-pane" id="frPane-deposits"><div class="vx-loading"><i class="fa-solid fa-spinner"></i></div></div>
-    <div class="fr-pane" id="frPane-withdrawals" hidden><div class="vx-loading"><i class="fa-solid fa-spinner"></i></div></div>
-    <div class="fr-pane" id="frPane-activity" hidden><div class="vx-loading"><i class="fa-solid fa-spinner"></i></div></div>
-    <div class="fr-pane" id="frPane-commissions" hidden><div class="vx-loading"><i class="fa-solid fa-spinner"></i></div></div>
+    <div class="fr-timeline" id="financialTimeline"><div class="vx-loading"><i class="fa-solid fa-spinner"></i></div></div>
   </div>
 </div>
 
@@ -490,7 +478,23 @@ function switchFRTab(tab){
   loadFRTab(tab);
 }
 
-function loadAllRecords(){ loadFRTab('deposits'); }
+async function loadAllRecords(){
+  const pane=document.getElementById('financialTimeline');
+  pane.innerHTML='<div class="vx-loading"><i class="fa-solid fa-spinner"></i></div>';
+  try{
+    const response=await fetch('../api/get_ledger.php',{credentials:'same-origin',cache:'no-store'});
+    const ledger=await response.json();let rows=[];
+    (ledger.data||[]).forEach(x=>rows.push({type:(x.entry_type||'Financial activity').replaceAll('_',' '),amount:(x.direction==='debit'?-1:1)*parseFloat(x.amount||0),status:x.status||'posted',date:x.created_at||'',icon:x.direction==='debit'?'arrow-up':'receipt',out:x.direction==='debit',desc:(x.description||'')+' · '+(x.account_bucket||'')}));
+    const data=[{data:[]},{data:[]},{data:{history:[]}},{data:[]},{data:[]}];
+    (data[0].data||[]).forEach(x=>rows.push({type:'Deposit',amount:parseFloat(x.detected_amount||x.amount||0),status:x.status||'pending',date:x.completed_at||x.created_at||'',icon:'circle-arrow-down',out:false,desc:'USDT deposit'+(x.network?' · '+x.network:'')}));
+    (data[1].data||[]).forEach(x=>rows.push({type:'Withdrawal',amount:-parseFloat(x.amount||0),status:x.status||'pending',date:((x.withdrawal_date||'')+' '+(x.withdrawal_time||'')).trim(),icon:'circle-arrow-up',out:true,desc:'Withdrawal request'+(x.network?' · '+x.network:'')}));
+    ((data[2].data&&data[2].data.history)||[]).forEach(x=>rows.push({type:'Investment Profit',amount:parseFloat(x.total_claim_amount||0),status:'completed',date:x.claimed_at||'',icon:'chart-line',out:false,desc:'VIP '+x.svip_level+' investment claim'}));
+    (data[3].data||[]).forEach(x=>rows.push({type:'Task Reward',amount:parseFloat(x.earnings||0),status:'completed',date:x.completed_at||'',icon:'list-check',out:false,desc:x.task_type||'Completed task'}));
+    (data[4].data||[]).forEach(x=>rows.push({type:'Referral Commission',amount:parseFloat(x.commission_amount||0),status:'completed',date:x.created_at||'',icon:'users',out:false,desc:'Reward from '+(x.referee_username||'team activity')}));
+    rows.sort((a,b)=>Date.parse((b.date||'').replace(' ','T'))-Date.parse((a.date||'').replace(' ','T')));
+    pane.innerHTML=rows.length?rows.map(x=>'<div class="fr-item"><div class="fr-ic '+(x.out?'out':'')+'"><i class="fa-solid fa-'+x.icon+'"></i></div><div class="fr-info"><div class="fr-type">'+escHtml(x.type)+' '+statusPill(x.status)+'</div><div class="fr-date">'+escHtml(x.date)+'</div><div class="fr-description">'+escHtml(x.desc)+'</div></div><div class="fr-amt '+(x.out?'out':'')+'">'+(x.amount>=0?'+':'-')+money(Math.abs(x.amount))+'</div></div>').join(''):'<div class="vx-empty"><div class="vx-empty-title">No financial records</div><div class="vx-empty-sub">Your account activity will appear here.</div></div>';
+  }catch(e){pane.innerHTML='<div class="vx-error">We couldn\'t load your financial history. Please try again.</div>';}
+}
 
 function loadFRTab(tab){
   if (frLoaded[tab]) return;
@@ -502,7 +506,7 @@ function loadFRTab(tab){
 }
 
 function statusPill(status){
-  const cls = { completed:'sp-completed', approved:'sp-completed', pending:'sp-pending', processing:'sp-pending', failed:'sp-failed', rejected:'sp-failed', cancelled:'sp-other', expired:'sp-other' };
+  const cls = { completed:'sp-completed', approved:'sp-completed', pending:'sp-pending', processing:'sp-pending', failed:'sp-failed', rejected:'sp-other', cancelled:'sp-other', expired:'sp-other' };
   return '<span class="status-pill ' + (cls[status] || 'sp-other') + '">' + escHtml(status) + '</span>';
 }
 
@@ -682,7 +686,7 @@ function copyRef(){
     const btn = document.getElementById('refCopyBtn');
     const orig = btn.innerHTML;
     btn.innerHTML = '<i class="fa-solid fa-check"></i> Copied';
-    showToast('Copied', 'ok');
+    showToast('Copied successfully.', 'ok');
     setTimeout(function(){ btn.innerHTML = orig; }, 1500);
   });
 }

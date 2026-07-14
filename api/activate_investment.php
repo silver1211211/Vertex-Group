@@ -129,6 +129,8 @@ try {
     ");
     $insStmt->execute([$user_id, $requested_level, $principal, $rate, $profit, $totalClaim, $startedAt, $maturesAt]);
     $investmentId = $pdo->lastInsertId();
+    $principalLedger=ledger_reserve_investment($pdo,$user_id,(int)$investmentId,(string)$tier['unlock_amount']);
+    $pdo->prepare('UPDATE investments SET principal_ledger_entry_id=? WHERE id=?')->execute([(int)$principalLedger['debit']['id'],(int)$investmentId]);
 
     // Legacy mirror only — not read for eligibility anywhere.
     $pdo->prepare("UPDATE users SET svip_level = ?, svip_activated_at = NOW() WHERE id = ?")

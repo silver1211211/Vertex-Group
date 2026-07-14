@@ -1,0 +1,54 @@
+ServerSignature Off
+
+<IfModule mod_mime.c>
+  AddType text/css .css
+  AddType application/javascript .js
+  AddType font/woff2 .woff2
+  AddType font/woff .woff
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "DENY"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  SetEnvIfExpr "%{HTTPS} == 'on' || req('X-Forwarded-Proto') == 'https'" vertex_https
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=vertex_https
+</IfModule>
+
+ErrorDocument 400 /error.php
+ErrorDocument 401 /error.php
+ErrorDocument 402 /error.php
+ErrorDocument 403 /error.php
+ErrorDocument 404 /error.php
+ErrorDocument 405 /error.php
+ErrorDocument 408 /error.php
+ErrorDocument 409 /error.php
+ErrorDocument 410 /error.php
+ErrorDocument 413 /error.php
+ErrorDocument 422 /error.php
+ErrorDocument 429 /error.php
+ErrorDocument 500 /error.php
+ErrorDocument 501 /error.php
+ErrorDocument 502 /error.php
+ErrorDocument 503 /error.php
+ErrorDocument 504 /error.php
+
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  Header always set Server "Web Server"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^install/?$ install/index.php [END,QSA]
+  RewriteRule ^install/report/?$ install/report.php [END,QSA]
+  RewriteRule ^admin(?:/.*)?$ admin-not-found.php [END]
+  RewriteRule ^silver-7fA92k(?:/.*)?$ admin-not-found.php [END]
+
+  # Keep every missing application URL inside the branded error renderer.
+  # This relative rewrite works both at a domain root and in /Vertex Group/.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ error.php?status=404 [END]
+</IfModule>

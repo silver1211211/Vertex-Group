@@ -1,0 +1,2 @@
+<?php
+if(PHP_SAPI!=='cli'||$argc<3)exit(1);require_once dirname(__DIR__,2).'/config.php';global $pdo;$uid=(int)$argv[1];$key=$argv[2];try{$r=ledger_post($pdo,['idempotency_key'=>$key,'user_id'=>$uid,'account_bucket'=>'memorandum','entry_type'=>'concurrency_verification','direction'=>'credit','amount'=>'0.000000000000000001','description'=>'Ledger concurrency verification marker','created_by_type'=>'system']);echo $r['duplicate']?'DUPLICATE':'CREATED';}catch(Throwable $e){echo 'FAILED';exit(2);}

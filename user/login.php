@@ -1,12 +1,16 @@
 <?php
 // user/login.php
 require_once __DIR__ . '/../config.php';
+security_headers(true);
 if (is_logged_in()) { header('Location: dashboard.php'); exit; }
+$loginCsrf=csrf_token('user_login_csrf');
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if(!csrf_validate('user_login_csrf',$_POST['csrf_token']??null)){$error='Your session changed. Refresh and try again.';}
     $login_method = $_POST['login_method'] ?? 'email';
     $identifier   = trim($_POST['identifier'] ?? '');
     $password     = $_POST['password'] ?? '';
-    global $pdo;
+    global $pdo;$identifierHash=hash('sha256',strtolower($identifier));$rate=$pdo->prepare('SELECT COUNT(*) FROM user_login_attempts WHERE ip_address=? AND identifier_hash=? AND succeeded=0 AND attempted_at>=DATE_SUB(NOW(),INTERVAL ? SECOND)');$rate->execute([get_client_ip(),$identifierHash,LOGIN_ATTEMPT_WINDOW]);if((int)$rate->fetchColumn()>=MAX_LOGIN_ATTEMPTS)$error='Too many attempts. Please try again later.';
+    if(!empty($error)){$loginCsrf=csrf_token('user_login_csrf');}else{
     $stmt = $login_method === 'email'
         ? $pdo->prepare("SELECT * FROM users WHERE email = ? LIMIT 1")
         : $pdo->prepare("SELECT * FROM users WHERE phone = ? LIMIT 1");
@@ -16,9 +20,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($user['account_status'] !== 'active') {
             $error = 'Your account is ' . $user['account_status'] . '.';
         } else {
+            session_regenerate_id(true);
             $_SESSION['user_id']  = $user['id'];
             $_SESSION['username'] = $user['username'];
             $_SESSION['is_admin'] = (bool)$user['is_admin'];
+            $_SESSION['user_session_started_at']=time();$_SESSION['user_last_activity']=time();
+            $_SESSION['user_session_version']=(int)($user['session_version']??1);
+            $pdo->prepare('INSERT INTO user_login_attempts(ip_address,identifier_hash,user_id,succeeded,user_agent,attempted_at) VALUES(?,?,?,?,?,NOW())')->execute([get_client_ip(),$identifierHash,$user['id'],1,substr($_SERVER['HTTP_USER_AGENT']??'',0,255)]);
             $stmt = $pdo->prepare("UPDATE users SET last_login_at = NOW(), last_login_ip = ? WHERE id = ?");
             $stmt->execute([get_client_ip(), $user['id']]);
             $today = date('Y-m-d');
@@ -27,9 +35,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $stmt->execute([$today, $user['id']]);
             }
             log_activity($user['id'], 'login', 'User logged in');
+            record_user_login($pdo,(int)$user['id'],true);
             header('Location: dashboard.php'); exit;
         }
-    } else { $error = 'Invalid credentials. Please try again.'; }
+    } else { $pdo->prepare('INSERT INTO user_login_attempts(ip_address,identifier_hash,user_id,succeeded,user_agent,attempted_at) VALUES(?,?,?,?,?,NOW())')->execute([get_client_ip(),$identifierHash,$user['id']??null,0,substr($_SERVER['HTTP_USER_AGENT']??'',0,255)]);if($user){record_user_login($pdo,(int)$user['id'],false);$failures=$pdo->prepare('SELECT COUNT(*) FROM user_login_attempts WHERE user_id=? AND succeeded=0 AND attempted_at>=DATE_SUB(NOW(),INTERVAL ? SECOND)');$failures->execute([$user['id'],LOGIN_ATTEMPT_WINDOW]);if((int)$failures->fetchColumn()===MAX_LOGIN_ATTEMPTS){increment_user_risk($pdo,(int)$user['id'],10);account_security_alert($pdo,(int)$user['id'],'excessive_login_failures','warning',['window_seconds'=>LOGIN_ATTEMPT_WINDOW]);}}$error = 'Invalid credentials. Please try again.'; }
+    }
+    $loginCsrf=csrf_token('user_login_csrf');
 }
 ?>
 <!DOCTYPE html>
@@ -401,6 +412,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
     </style>
 <link rel="stylesheet" href="../public/assets/css/vertex-design-system.css?v=1">
+<link rel="stylesheet" href="../public/assets/css/auth-lite.css?v=1">
 <link rel="icon" type="image/svg+xml" href="../public/assets/images/brand/favicon.svg">
 </head>
 <body>
@@ -452,7 +464,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <!-- EMAIL -->
             <div id="email" class="pane active">
-                <form method="POST" action="">
+                <form method="POST" action=""><input type="hidden" name="csrf_token" value="<?=htmlspecialchars($loginCsrf)?>">
                     <input type="hidden" name="login_method" value="email">
                     <div class="input-group">
                         <label class="input-label">Email Address</label>
@@ -481,7 +493,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <!-- PHONE -->
             <div id="phone" class="pane">
-                <form method="POST" action="">
+                <form method="POST" action=""><input type="hidden" name="csrf_token" value="<?=htmlspecialchars($loginCsrf)?>">
                     <input type="hidden" name="login_method" value="phone">
                     <div class="input-group">
                         <label class="input-label">Phone Number</label>

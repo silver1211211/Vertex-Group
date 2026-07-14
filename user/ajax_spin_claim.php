@@ -77,6 +77,7 @@ if ($chances <= 0) {
 // ── 6. Atomic update ─────────────────────────────────────────────────
 try {
     $pdo->beginTransaction();
+    $spinEvent=bin2hex(random_bytes(16));
 
     $upd = $pdo->prepare("
         UPDATE users
@@ -93,6 +94,7 @@ try {
         echo json_encode(['success' => false, 'error' => 'Race condition — no rows updated']);
         exit;
     }
+    ledger_credit_bonus($pdo,(int)$user_id,'spin:'.$spinEvent,money_normalize((string)$prize),'Spin reward credited');
 
     $pdo->commit();
 

@@ -90,6 +90,8 @@ try {
 
     $pdo->prepare("UPDATE users SET balance = balance + ? WHERE id = ?")
         ->execute([$totalClaim, $user_id]);
+    $completionLedger=ledger_complete_investment($pdo,$user_id,$investment_id,(string)$inv['principal_amount'],(string)$inv['profit_amount']);
+    $pdo->prepare('UPDATE investments SET completion_ledger_reference=? WHERE id=?')->execute([$completionLedger['principalCredit']['entry_reference'],$investment_id]);
 
     log_activity($user_id, 'investment_claimed', "Investment #{$investment_id} claimed: principal {$inv['principal_amount']} + profit {$inv['profit_amount']} = {$totalClaim} USDT");
 
